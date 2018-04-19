@@ -5,6 +5,7 @@
 | **14/04/2018** | 0.1 | Elaboração do Documento | Carlos Aragon |
 | **15/04/2018** | 0.2 | Contextualização das Questões | Carlos Aragon |
 | **15/04/2018** | 0.3 | Contextualização das métricas | Gabriel Ziegler |
+| **15/04/2018** | 0.4 | Metrica M.1.1.5 | Bruno Matias Casas |
 
 # GQM (_Goal, Question, Metric_)
 
@@ -95,3 +96,23 @@ o objetivo.</p>
 |**Procedimentos**||
 |**Análise**||
 |**Providências**||
+
+|Métrica|M.1.1.5 - Facilidade de Entendimento das atividades do processo |
+|---|---|
+|**Objetivo da Medição**| Verificar se as descrições das atividades do processo estão compreensíveis aos usuários |
+|**Descrição**| Indica se a descrição das atividades permite que o usuário entenda qual a
+finalidade e/ou a importância da atividade do processo e como executá-la . |
+|**Fórmula**| X = EA/n <br> Onde X é a facilidade de entendimento <br> n = número de avaliadores <br> EA = 
+Somatório de A(médias de entendimento de cada avaliador), Onde A = EAtv/m <br> m = número de atividades do processo <br> EAtv = somatório da nota atribuída pelo coordenador para a definição dada pelo
+avaliador para a i-ésima atividade  |
+|**Escala da Medição**||
+|**Coleta**|Responsável: Equipe de gerência(devem ser capaz de identificar todas as atividades do processo que
+será avaliado ) <br> Avaliador: deve ser capaz de identificar as atividades do processo e registrar ou
+expressar o que entendeu sobre cada atividade .
+Periodicidade ou Evento: |
+|**Procedimentos**| <br>PASSO 1:<br> peça ao avaliador do processo que descreva, verbalmente ou por escrito, a finalidade e o resultado de cada atividade por ele identificada <br>PASSO 2:<br> atribua uma nota de 0 a 100 para a descrição feita para cada atividade, indicando quão correta está a definição dada pelo avaliador <br>PASSO 3:<br> calcule a média aritmética de cada avaliador utilizando as notas atribuídas no passo 2 <br>PASSO 4:<br> estime a facilidade de entendimento por meio da média das notas atribuídas ao entendimento dos avaliadores, calculada no passo 3 |
+|**Análise**| Quão mais próximo X estiver de 100 melhor |
+|**Providências**| Caso X seja um valor baixo identifique as atividades que foram menos
+compreendidas pelos avaliadores analisando as menores notas atribuídas a cada
+avaliador pela definição dada para as atividades, melhore a descrição destas
+atividades e aplique a métrica novamente  |
