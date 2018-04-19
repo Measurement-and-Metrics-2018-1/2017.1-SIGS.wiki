@@ -27,7 +27,7 @@ uma linguagem natural, podendo-se formular uma ou mais questões para
 cada categoria de questões; quanto à resposta, deve estar de acordo com
 o objetivo.</p>
 
-|**Foco na qualidade**|**Fatores de variação**|
+|**Foco na usabilidade**|**Fatores de variação**|
 |:---:|:---:|
 |**Q.1.1 :** O usuário percebe que o sistema é adequado para suas necessidades? <br/>| - Os usuários não entenderem o motivo da implantação do sistema; <br/> - O sistema não realizar sua atividade principal de forma orgânica;|
 |**Q.1.2 :** O quão fácil é para o usuário aprender a utilizar o sistema? <br/>| - O grau de familiaridade dos usuários com computadores; <br/> - O sistema não realizar sua atividade principal de forma orgânica;|
