@@ -26,9 +26,6 @@ O.1 - Boa Usabilidade
 uma linguagem natural, podendo-se formular uma ou mais questões para
 cada categoria de questões; quanto à resposta, deve estar de acordo com
 o objetivo.</p>
-<p align="justify">
-O abstraction sheet facilita a comunicação entre a equipe de GQM e a equipe de projeto
-durante o processo e a revisão do plano GQM representando uma visão simplificada do plano.</p>
 
 |**Foco na qualidade**|**Fatores de variação**|
 |:---:|:---:|
