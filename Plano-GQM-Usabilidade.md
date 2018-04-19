@@ -82,3 +82,16 @@ o objetivo.</p>
 |**Procedimentos**||
 |**Análise**||
 |**Providências**||
+
+***
+
+|Métrica|M.1.1.4 - Proteção contra erros|
+|---|---|
+|**Objetivo da Medição**|Garantir que o _software_ tenha boa proteção contra possíveis erros gerados pelo usuário|
+|**Descrição**|Grau com o qual o sistema protege o usuário de produzir erros|
+|**Fórmula**||
+|**Escala da Medição**||
+|**Coleta**||
+|**Procedimentos**||
+|**Análise**||
+|**Providências**||
