@@ -4,6 +4,7 @@
 | :---: | :---: | --- | :---: |
 | **14/04/2018** | 0.1 | Elaboração do Documento | Carlos Aragon |
 | **15/04/2018** | 0.2 | Contextualização das Questões | Carlos Aragon |
+| **15/04/2018** | 0.3 | Contextualização das métricas | Gabriel Ziegler |
 
 # GQM (_Goal, Question, Metric_)
 
