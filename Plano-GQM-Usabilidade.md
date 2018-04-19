@@ -35,11 +35,7 @@ durante o processo e a revisão do plano GQM representando uma visão simplifica
 
 |:---:|:---:|
 |**Foco na usabilidade** <br/> **- Q.1.1** O usuário percebe que o sistema é adequado para suas necessidades? <br/>|**Fatores de variação** <br/> - Os usuários não entenderem o motivo da implantação do sistema; <br/> - O sistema não realizar sua atividade principal de forma organica;|
-
-|:---:|:---:|
 |**Foco na usabilidade** <br/> **- Q.1.2** O quão fácil é para o usuário aprender a utilizar o sistema? <br/>|**Fatores de variação** <br/> - O grau de familiaridade dos usuários com computadores; <br/> - O sistema não realizar sua atividade principal de forma organica;|
-
-|:---:|:---:|
 |**Foco na usabilidade** <br/> **- Q.1.3** O sistema é de fácil operação e controle? <br/>|**Fatores de variação** <br/> - O grau de familiaridade dos usuários com computadores; <br/> - O sistema não realizar suas atividades de forma simples;|
 
 ## MÉTRICAS
