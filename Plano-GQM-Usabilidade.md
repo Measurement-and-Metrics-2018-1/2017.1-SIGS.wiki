@@ -69,3 +69,16 @@ o objetivo.</p>
 |**Procedimentos**||
 |**Análise**||
 |**Providências**||
+
+***
+
+|Métrica|M.1.1.3 - Operabilidade do sistema|
+|---|---|
+|**Objetivo da Medição**|Garantir que o _software_ tenha boa operabilidade|
+|**Descrição**|Grau com o qual o sistema possui atributos que o fazem mais fácil de operar e controlar|
+|**Fórmula**||
+|**Escala da Medição**||
+|**Coleta**||
+|**Procedimentos**||
+|**Análise**||
+|**Providências**||
