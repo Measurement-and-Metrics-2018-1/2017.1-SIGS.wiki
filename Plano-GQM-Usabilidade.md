@@ -33,9 +33,9 @@ o objetivo.</p>
 O abstraction sheet facilita a comunicação entre a equipe de GQM e a equipe de projeto
 durante o processo e a revisão do plano GQM representando uma visão simplificada do plano.</p>
 
-|||
+|**Foco na qualidade**|**Fatores de variação**|
 |:---:|:---:|
-|**Foco na usabilidade** <br/> **- Q.1.1** O usuário percebe que o sistema é adequado para suas necessidades? <br/>|**Fatores de variação** <br/> - Os usuários não entenderem o motivo da implantação do sistema; <br/> - O sistema não realizar sua atividade principal de forma organica;|
+|** Q.1.1** O usuário percebe que o sistema é adequado para suas necessidades? <br/>| Os usuários não entenderem o motivo da implantação do sistema; <br/> - O sistema não realizar sua atividade principal de forma organica;|
 |**Foco na usabilidade** <br/> **- Q.1.2** O quão fácil é para o usuário aprender a utilizar o sistema? <br/>|**Fatores de variação** <br/> - O grau de familiaridade dos usuários com computadores; <br/> - O sistema não realizar sua atividade principal de forma organica;|
 |**Foco na usabilidade** <br/> **- Q.1.3** O sistema é de fácil operação e controle? <br/>|**Fatores de variação** <br/> - O grau de familiaridade dos usuários com computadores; <br/> - O sistema não realizar suas atividades de forma simples;|
 
