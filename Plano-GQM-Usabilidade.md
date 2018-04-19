@@ -44,10 +44,25 @@ o objetivo.</p>
 <p align="justify">Essa seção descreve as métricas que serão aplicadas ao projeto como padrão de qualidade.<br/>Para cada métrica será dada uma descrição do que é a métrica, seus respectivos indicadores interpretativos, os resultados esperados para o projeto e as melhorias propostas para reverter quadros desfavoráveis, isto é, possíveis medidas que a equipe deve tomar para obter índices positivos quando estes estiverem comprometidos.
 </p>
 
+***
+
 |Métrica|M.1.1.1 - Adequabilidade do Sistema|
 |---|---|
 |**Objetivo da Medição**|Garantir que o _software_ seja adequado às necessidades dos usuários|
 |**Descrição**|Grau com o qual o usuário consegue reconhecer que o sistema é apropriado para suas necessidades|
+|**Fórmula**||
+|**Escala da Medição**||
+|**Coleta**||
+|**Procedimentos**||
+|**Análise**||
+|**Providências**||
+
+***
+
+|Métrica|M.1.1.2 - Aprendizagem do sistema|
+|---|---|
+|**Objetivo da Medição**|Garantir que o _software_ tenha uma curva baixa de aprendizagem para seu uso|
+|**Descrição**|Grau com o qual o sistema pode ser utilizado por usuários específicos para atingir objetivos específicos de aprendizagem de uso do sistema com efetividade, eficiência, livre de riscos e com satisfação em um determinado contexto de uso|
 |**Fórmula**||
 |**Escala da Medição**||
 |**Coleta**||
