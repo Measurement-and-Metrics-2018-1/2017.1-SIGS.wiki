@@ -7,6 +7,8 @@
 | **15/04/2018** | 0.3 | Contextualização das métricas | Gabriel Ziegler |
 | **15/04/2018** | 0.4 | Métrica M.1.1.5 | Bruno Matias Casas |
 | **22/04/2018** | 0.5 | Métricas M.1.4.1, M.1.5.1 | Gabriel Ziegler |
+| **22/04/2018** | 0.6 | Métricas M.1.2.1, M.1.6.1 | Bruno Matias Casas |
+| **22/04/2018** | 0.7 | Ajeitar descrição do objetivo 1 | Bruno Matias Casas |
 
 # GQM (_Goal, Question, Metric_)
 
