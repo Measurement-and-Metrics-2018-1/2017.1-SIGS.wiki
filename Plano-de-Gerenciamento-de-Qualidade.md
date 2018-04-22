@@ -8,9 +8,10 @@
 |**30/03/2017** |  0.4   | Métricas    | Vinicius Carvalho |
 |**31/03/2017** | 0.5    | Descrição das ferramentas| Caio Nunes |
 |**03/03/2017**| 1.0     | Revisão do documento de qualidade| Caio Nunes, Vinicius Carvalho |
+|**22/04/2018**| 1.1     | Introdução de conceitos de usabilidade e adequação funcional ao documento| Gabriel Ziegler |
 -----
 
-[1. Introdução](#1-introdução)  
+[1. Introdução](#1-introdução)
 
 [2. Processo de qualidade](#2-processo-de-qualidade)
 
@@ -29,7 +30,9 @@
 
 ### 1. Introdução
 
-O gerenciamento de qualidade tem como objetivo assegurar que o projeto satisfaça as necessidades do cliente durante todo seu ciclo de vida. Qualidade está relacionada à conformidade com os requisitos e adequação ao uso. Logo, a qualidade é definida pelo cliente. Este documento tem por objetivo descrever o planejamento e gerenciamento de qualidade que irá ocorrer durante a execução do projeto.
+<p align="justify">
+O gerenciamento de qualidade tem como objetivo assegurar que o projeto satisfaça as necessidades do cliente durante todo seu ciclo de vida. Qualidade está relacionada à conformidade com os requisitos e adequação ao uso. Logo, a qualidade é definida pelo cliente. Este documento tem por objetivo descrever o planejamento e gerenciamento de qualidade que irá ocorrer durante a execução do projeto levando em conta como principais atributos de qualidade os aspectos de manutenabilidade, usabilidade e adequação funcional
+</p>
 
 #### 1.1 Objetivo do documento
 O plano de gerenciamento de qualidade define requisitos e padrões aplicáveis ao projeto e as suas entregas, descrevendo como será verificado a conformidade das mesmas e respeitando a política de qualidade definida pela empresa.
@@ -111,8 +114,8 @@ Saída: na pasta tmp/rubycritic, arquivo "overview.html" que mostra a análise d
 
 2. Rubocop
 
-Comando: rubocop --format html -o <nome_desejado>.html.  
-Saída: Arquivo "<nome_desejado>.html" no diretório onde o comando foi executado.  
+Comando: rubocop --format html -o <nome_desejado>.html.
+Saída: Arquivo "<nome_desejado>.html" no diretório onde o comando foi executado.
 
 3. Brakeman
 Comando: brakeman -o <nome_desejado>.html
