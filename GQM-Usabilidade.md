@@ -10,6 +10,7 @@
 | **22/04/2018** | 0.6 | Métricas M.1.2.1, M.1.6.1 e Ajeitar objetivo 1 | Bruno Matias Casas |
 | **22/04/2018** | 0.7 | Hipóteses e impactos de Baseline | Bruno Matias Casas |
 | **22/04/2018** | 0.8 | Métricas M.1.3.1, M.1.3.2, M.1.3.3, M.1.3.4 | Thiago Ferreira |
+| **22/04/2018** | 0.9 | Métrica M.1.1.1, M.1.1.2 | Carlos Aragon |
 
 
 # GQM (_Goal, Question, Metric_)
