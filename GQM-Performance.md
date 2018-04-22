@@ -30,8 +30,8 @@ Dado que o sistema proposto deverá alocar turmas para a universidade de brasíl
 
 |**Foco na qualidade**|**Fatores de variação**|
 |:---:|:---:|
-|**Q.2.1 :** Os tempos de resposta e processamento e as taxas de rendimento atendem aos requisitos? <br/>| - ; <br/> - |
-|**Q.2.2 :** As quantidades e tipos de recursos utilizados atendem aos requisitos? <br/>| - ; <br/> - |
-|**Q.2.3 :** Os limites do sistema atendem aos requisitos <br/>| - ; <br/> - |
+|**Q.1.1 :** Os tempos de resposta e processamento e as taxas de rendimento atendem aos requisitos? <br/>| - ; <br/> - |
+|**Q.1.2 :** As quantidades e tipos de recursos utilizados atendem aos requisitos? <br/>| - ; <br/> - |
+|**Q.1.3 :** Os limites do sistema atendem aos requisitos <br/>| - ; <br/> - |
 |**Hipóteses de BASELINE**|**Impactos nas hipóteses de Baseline**|
 | | |
