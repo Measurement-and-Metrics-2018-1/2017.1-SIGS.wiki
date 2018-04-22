@@ -56,8 +56,8 @@ Essa seção descreve as métricas que serão aplicadas ao projeto como padrão 
 |**Elementos de Medição**|A = Numero funções (ou tipos de função) descritas de forma compreensível <br> B = Número total de funções (ou tipos de função) <br> X = Resultado|
 |**Fórmula**|X = A/B|
 |**Escala da Medição**|Racional|
-|**Coleta**||
-|**Procedimentos**||
+|**Coleta**|Responsável: Equipe de gerência <br> Periodicidade ou Evento: A cada iteração|
+|**Procedimentos**|Avaliadores relatam o número de funções que são descritas de forma compreensível na documentação, assim os resultados serão analisados|
 |**Análise**|Quanto mais próximo X está de 1.0, melhor o resultado.|
 |**Providências**|Caso X seja um valor baixo(abaixo de 0.7), deve-se tomar providências para tornar-lo mais alto e depois executar a medição novamente.|
 
@@ -69,9 +69,9 @@ Essa seção descreve as métricas que serão aplicadas ao projeto como padrão 
 |**Descrição**|Grau de funções que precisam de demonstração possuem tal capacidade|
 |**Elementos de Medição**|A = Número de funções implementadas com capacidade de demosntração <br> B = Número total de funções que necessitam de capacidade de demonstração <br> X = Resultado|
 |**Fórmula**|X = A/B|
-|**Escala da Medição**||
-|**Coleta**||
-|**Procedimentos**||
+|**Escala da Medição**|Racional|
+|**Coleta**|Responsável: Equipe de gerência <br> Periodicidade ou Evento: A cada iteração|
+|**Procedimentos**|Avaliadores relatam o número de funções que possem demonstração, assim os resultados serão analisados|
 |**Análise**|Quanto mais próximo X está de 1.0, melhor o resultado.|
 |**Providências**|Caso X seja um valor baixo(abaixo de 0.7), deve-se tomar providências para tornar-lo mais alto e depois executar a medição novamente.|
 
