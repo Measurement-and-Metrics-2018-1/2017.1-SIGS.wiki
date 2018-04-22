@@ -74,6 +74,8 @@ Essa seção descreve as métricas que serão aplicadas ao projeto como padrão 
 |**Análise**| Quanto mais próximo X estiver de 1 melhor |
 |**Providências**| Caso X seja próximo ao valor alocado para determinada tarefa, um valor acima da metade, deve-se tomar providencias para otimizar o espaço de memoria alocado e depois executar a medição novamente. |
 
+***
+
 |Métrica|M.1.3.1 - Número máximo de requisições|
 |---|---|
 |**Objetivo da Medição**|Garantir que o _software_ consiga lidar com o número de requisições que poderá ter sem derrubar o sistema ou perder performance|
