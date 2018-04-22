@@ -6,6 +6,7 @@
 | **15/04/2018** | 0.2 | Contextualização das Questões | Carlos Aragon |
 | **15/04/2018** | 0.3 | Contextualização das métricas | Gabriel Ziegler |
 | **15/04/2018** | 0.4 | Metrica M.1.1.5 | Bruno Matias Casas |
+| **22/04/2018** | 0.5 | Metrica M.1.4.1 | Gabriel Ziegler |
 
 # GQM (_Goal, Question, Metric_)
 
@@ -87,7 +88,7 @@ Essa seção descreve as métricas que serão aplicadas ao projeto como padrão 
 
 ***
 
-|Métrica|M.1.1.4 - Proteção contra erros|
+|Métrica|M.1.4.1 - Proteção contra erros|
 |---|---|
 |**Objetivo da Medição**|Garantir que o _software_ tenha boa proteção contra possíveis erros gerados pelo usuário|
 |**Descrição**|Grau com o qual o sistema protege o usuário de produzir erros|
