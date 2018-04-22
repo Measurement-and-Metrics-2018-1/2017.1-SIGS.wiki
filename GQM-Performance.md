@@ -40,6 +40,9 @@ Dado que o sistema proposto deverá alocar turmas para a universidade de brasíl
 |**Q.1.3 :** Os limites máximos do sistema atendem aos requisitos? <br/>| -Hardware do servidor de hospedagem do sistema; <br/> -Limitações da linguagem de programação utilizada na construção do sistema|
 |**Hipóteses de BASELINE**|**Impactos nas hipóteses de Baseline**|
 |-A quantidade de memoria alocada para cada recurso em sua maioria não é condizente | -Baixa Performance|
+|-O tempo de duração que o sistema leva desde iniciar um conjunto de tarefas até receber o primeira resposta é alto | -Baixa Performance|
+|-O número de requisições que podem ser processadas em um intervalo de tempo é baixo | -Baixa Performance|
+
 
 ***
 
