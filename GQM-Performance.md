@@ -60,3 +60,15 @@ Essa seção descreve as métricas que serão aplicadas ao projeto como padrão 
 |**Providências**|Checar a complexidade do comando executado e avaliar se existem providências a serem tomadas para torná-lo mais otimizado|
 
 ***
+
+|Métrica|M.1.3.1 - Número máximo de requisições|
+|---|---|
+|**Objetivo da Medição**|Garantir que o _software_ consiga lidar com o número de requisições que poderá ter sem derrubar o sistema ou perder performance|
+|**Descrição**|Número máximo de requisições que podem ser processadas em um intervalo de tempo|
+|**Elementos de Medição**|A = Tempo de operação <br> B = Número máximo de requisições processadas <br> X = Resultado|
+|**Fórmula**|X = B/A|
+|**Escala da Medição**|Racional|
+|**Coleta**||
+|**Procedimentos**|Executar máximo número de possível de uma requisição em um intervalo de tempo e pegar esse valor máximo|
+|**Análise**|Quanto maior X for, maior a capacidade do sistema de processar um grande número de requisições|
+|**Providências**|Checar o resultado da medição e se o sistema não possuir boa capacidade para lidar com o número de requisições que deveria lidar, mudar formas com que as requisições são processadas e/ou sistemas utilizados para processá-las.|
