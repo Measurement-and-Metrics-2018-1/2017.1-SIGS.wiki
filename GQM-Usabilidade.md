@@ -111,3 +111,16 @@ Essa seção descreve as métricas que serão aplicadas ao projeto como padrão 
 |**Procedimentos**| <br>PASSO 1:<br> peça ao avaliador do processo que descreva, verbalmente ou por escrito, a finalidade e o resultado de cada atividade por ele identificada <br>PASSO 2:<br> atribua uma nota de 0 a 100 para a descrição feita para cada atividade, indicando quão correta está a definição dada pelo avaliador <br>PASSO 3:<br> calcule a média aritmética de cada avaliador utilizando as notas atribuídas no passo 2 <br>PASSO 4:<br> estime a facilidade de entendimento por meio da média das notas atribuídas ao entendimento dos avaliadores, calculada no passo 3 |
 |**Análise**| Quão mais próximo X estiver de 100 melhor |
 |**Providências**| Caso X seja um valor baixo identifique as atividades que foram menos compreendidas pelos avaliadores analisando as menores notas atribuídas a cada avaliador pela definição dada para as atividades, melhore a descrição destas atividades e aplique a métrica novamente  |
+
+***
+
+|Métrica|M.1.5.1 - Medição de acessibilidade|
+|---|---|
+|**Objetivo da Medição**|Garantir que o _software_ possa ser utilizado pelo maior número de pessoas com características  e capacidades diferentes para atingir um objetivo em um contexto de uso específico|
+|**Descrição**|Grau com o qual o sistema é acessível a diferentes usuários com diferentes características e capacidades.|
+|**Elementos de Medição**|A = Número de funções acessíveis à pessoas com algum tipo de deficiência <br> B = Número total de funções implementadas <br> X = Resultado|
+|**Fórmula**|X = A/B|
+|**Escala da Medição**|Racional|
+|**Procedimentos**|Checar proporção de funções que são acessíveis às pessoas com algum nível de deficiência|
+|**Análise**|Quanto mais próximo X está de 1.0, melhor o resultado.|
+|**Providências**|Caso X seja um valor baixo(abaixo de 0.7), deve-se tomar providências para tornar o sistema mais acessível e depois executar a medição novamente.|
