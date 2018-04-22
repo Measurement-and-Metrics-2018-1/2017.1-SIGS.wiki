@@ -17,8 +17,8 @@ Dado que o sistema proposto deverá alocar turmas para a universidade de brasíl
 |**Analisar**|Performance do sistema SIGS|
 |:---:|:---:|
 |**Com o propósito de**|Melhorar|
-|**Com respeito a**    |Perfomance da interface|
-|**Sobre o ponto de vista do**|Coordenador|
+|**Com respeito a**    |Perfomance do sistema|
+|**Sobre o ponto de vista do**|Desenvolvedor|
 |**No contexto do**   |Projeto SIGS|
 
 ------------------------------------
