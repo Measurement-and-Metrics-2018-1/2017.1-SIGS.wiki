@@ -42,7 +42,7 @@ o objetivo.</p>
 |**Q.1.5 :** O sistema possui acessibilidade para os diversos tipos de usuários do contexto? <br/>| - O tamanho da fonte utilizada nos textos; <br/> - Linguagem utilizada|
 |**Q.1.6 :** A interface é agradável ao usuário? <br/>| - A fonte utilizada nos textos; <br/> - Padrão de cores utilizado no sistema|
 |**Hipóteses de BASELINE**|**Impactos nas hipóteses de Baseline**|
-| | |
+| - Proporção de funções descritas de forma compreensível na documentação do produto próximo de 1.0<br>- Proporção de funções implementadas com capacidade de demonstração próximo de 1.0<br>- Proporção de funções que estão corretamente descritas na documentação do usuário e / ou na facilidade de ajuda próximo de 1.0<br>- Proporção de itens de entrada checados para a validação dos dados próximo de 1.0<br>- Proporção de funções acessíveis à pessoas com algum tipo de deficiência próximo de 1.0<br>- Proporção de elementos da interface do usuário que podem ser personalizados na aparência próximo de 0.0 | - Boa Usabilidade |
 
 ***
 
@@ -92,7 +92,7 @@ Essa seção descreve as métricas que serão aplicadas ao projeto como padrão 
 |**Escala da Medição**|Racional|
 |**Coleta**|Responsável: Equipe de gerência. Periodicidade ou Evento: A cada iteração.|
 |**Procedimentos**|Avaliadores selecionados descrevem as funções para a equipe de gerência, assim as descrições são analisadas.|
-|**Análise**|Quanto mais próximo X estiver de 1 melhor.|
+|**Análise**|Quanto mais próximo X estiver de 1.0 melhor.|
 |**Providências**|Caso X seja um valor baixo, identifique as funções que foram menos compreendidas pelos avaliadores analisando suas descrições, melhore a descrição destas funções e aplique a métrica novamente.|
 
 ***
@@ -145,5 +145,5 @@ Essa seção descreve as métricas que serão aplicadas ao projeto como padrão 
 |**Escala da Medição**|Racional|
 |**Coleta**|Responsável: Equipe de gerência. Periodicidade ou Evento: A cada iteração.|
 |**Procedimentos**|Avaliadores selecionados citam elementos da interface do usuário que podem ser personalizados na aparência para a equipe de gerência, assim os elementos são analisados.|
-|**Análise**|Quanto mais próximo X estiver de 1 pior.|
+|**Análise**|Quanto mais próximo X estiver de 1.0 pior.|
 |**Providências**|Caso X seja um valor alto há a necessidade de personalização da aparência da interface do usuário. Identifique os elementos escolhidos pelos avaliadores analisando-os, melhore-os e aplique a métrica novamente.|
