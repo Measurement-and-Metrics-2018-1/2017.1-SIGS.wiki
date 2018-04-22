@@ -32,6 +32,30 @@ Dado que o sistema proposto deverá alocar turmas para a universidade de brasíl
 |:---:|:---:|
 |**Q.1.1 :** Os tempos de resposta e processamento e as taxas de rendimento atendem aos requisitos? <br/>| - ; <br/> - |
 |**Q.1.2 :** As quantidades e tipos de recursos utilizados atendem aos requisitos? <br/>| - ; <br/> - |
-|**Q.1.3 :** Os limites do sistema atendem aos requisitos <br/>| - ; <br/> - |
+|**Q.1.3 :** Os limites máximos do sistema atendem aos requisitos? <br/>| - ; <br/> - |
 |**Hipóteses de BASELINE**|**Impactos nas hipóteses de Baseline**|
 | | |
+
+***
+
+## MÉTRICAS
+
+<p align="justify">
+Essa seção descreve as métricas que serão aplicadas ao projeto como padrão de qualidade.<br/>Para cada métrica será dada uma descrição do que é a métrica, seus respectivos indicadores interpretativos, os resultados esperados para o projeto e as melhorias propostas para reverter quadros desfavoráveis, isto é, possíveis medidas que a equipe deve tomar para obter índices positivos quando estes estiverem comprometidos.
+</p>
+
+***
+
+|Métrica|M.1.1.1 - Integralidade da descrição|
+|---|---|
+|**Objetivo da Medição**|Garantir que o _software_ seja |
+|**Descrição**|Grau com |
+|**Elementos de Medição**||
+|**Fórmula**||
+|**Escala da Medição**||
+|**Coleta**||
+|**Procedimentos**||
+|**Análise**||
+|**Providências**||
+
+***
