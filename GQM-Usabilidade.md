@@ -7,32 +7,24 @@
 | **15/04/2018** | 0.3 | Contextualização das métricas | Gabriel Ziegler |
 | **15/04/2018** | 0.4 | Métrica M.1.1.5 | Bruno Matias Casas |
 | **22/04/2018** | 0.5 | Métricas M.1.4.1, M.1.5.1 | Gabriel Ziegler |
+| **22/04/2018** | 0.6 | Métricas M.1.2.1, M.1.6.1 | Bruno Matias Casas |
+| **22/04/2018** | 0.7 | Ajeitar objetivo 1 | Bruno Matias Casas |
 
 # GQM (_Goal, Question, Metric_)
 
 ## OBJETIVOS ESTRATÉGICOS
 
-1.0 - Usabilidade
+1.0 - Melhorar Usabilidade
 
-<p align="justify">Dado que o sistema proposto deverá abranger as localidades da Universidade de Brasília e seus funcionários deverão utilizar posteriormente. O _software_ em produção será mantido pela equipe do CPD - Centro de Informática da UnB, e existe a necessidade de se assegurar questões a respeito da usabilidade, para que o cliente não tenha problemas com a sua implantação e utilização. Isto é, um produto de software adequado ao contexto do sistema, possui rápida curva de aprendizagem, boa operabilidade, alto grau de proteção de erros, acessibilidade e uma interface agradável ao usuário. Maior foco será na parte de usabilidade. Desta forma, os objetivos do GQM são:</p>
+<p align="justify">Dado que o sistema proposto deverá alocar turmas para a universidade de brasília(UnB) e por esse fato tem-se uma certa criticidade, deve-se garantir a satisfação do cliente em relação a sua interface. O software será mantido pela equipe do CPD - Centro de Informática da UnB, e existe a necessidade de se assegurar questões a respeito da usabilidade, para que o cliente não tenha problemas com a sua utilização. Isto é, uma interface adequada ao contexto do sistema, possui rápida curva de aprendizagem, boa operabilidade, alto grau de proteção de erros, acessibilidade e uma interface agradável ao usuário. Os objetivos do GQM são:</p>
 
-|**Analisar**|Sistema|
+|**Analisar**|Interface do sistema SIGS|
 |:---:|:---:|
-|**Com o propósito de**|Garantir|
-|**Com respeito a**    |Usabilidade do _software_|
-|**Sobre o ponto de vista do**|desenvolvedor|
-|**No contexto do**   |projeto SIGS|
+|**Com o propósito de**|Melhorar|
+|**Com respeito a**    |Usabilidade da interface|
+|**Sobre o ponto de vista do**|Coordenador|
+|**No contexto do**   |Projeto SIGS|
 
-2.0 - Eficiência de desempenho
-
-<p align="justify"></p>
-
-|**Analisar**|Sistema|
-|:---:|:---:|
-|**Com o propósito de**|Garantir|
-|**Com respeito a**    |Eficiêcia de desempenho do _software_|
-|**Sobre o ponto de vista do**|desenvolvedor|
-|**No contexto do**   |projeto SIGS|
 ------------------------------------
 
 ## QUESTÕES
@@ -49,9 +41,6 @@ o objetivo.</p>
 |**Q.1.4 :** O sistema protege o usuário contra erros? <br/>| - O padrão de cores utilizados nos botões de confirmação;|
 |**Q.1.5 :** O sistema possui acessibilidade para os diversos tipos de usuários do contexto? <br/>| - O tamanho da fonte utilizada nos textos; <br/> - Linguagem utilizada|
 |**Q.1.6 :** A interface é agradável ao usuário? <br/>| - A fonte utilizada nos textos; <br/> - Padrão de cores utilizado no sistema|
-|**Q.2.1 :** Os tempos de resposta e processamento e as taxas de rendimento atendem aos requisitos? <br/>| - ; <br/> - |
-|**Q.2.2 :** As quantidades e tipos de recursos utilizados atendem aos requisitos? <br/>| - ; <br/> - |
-|**Q.2.3 :** Os limites do sistema atendem aos requisitos <br/>| - ; <br/> - |
 
 ***
 
