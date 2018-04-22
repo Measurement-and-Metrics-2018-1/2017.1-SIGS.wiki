@@ -60,3 +60,15 @@ Essa seção descreve as métricas que serão aplicadas ao projeto como padrão 
 |**Providências**|Checar a complexidade do comando executado e avaliar se existem providências a serem tomadas para torná-lo mais otimizado|
 
 ***
+
+|Métrica|M.1.2.1 - Utilização de memoria|
+|---|---|
+|**Objetivo da Medição**| Garantir que o espaço alocado das tarefas condiz com o que realmente foi utilizado |
+|**Descrição**| Quanto espaço de memória é usado para executar uma dada tarefa |
+|**Elementos de Medição**| A = quantidade total de espaços de memória alocado para dada tarefa <br>B = a quantidade de espaços de memória realmente usadas para executar a dada tarefa<br>X = Resultado |
+|**Fórmula**|X = A/B|
+|**Escala da Medição**| Racional |
+|**Coleta**|  |
+|**Procedimentos**| Verificar espaço total de memoria utilizado e quanto de memoria foi gasta para uma dada tarefa |
+|**Análise**| Quanto mais próximo X estiver de 1 melhor |
+|**Providências**| Caso X seja próximo ao valor alocado para determinada tarefa, um valor acima da metade, deve-se tomar providencias para otimizar o espaço de memoria alocado.  |
