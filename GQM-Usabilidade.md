@@ -89,16 +89,16 @@ Essa seção descreve as métricas que serão aplicadas ao projeto como padrão 
 
 ***
 
-|Métrica|M.1.2.1 - Aprendizagem do sistema|
+|Métrica|M.1.2.1 - Completude da documentação do usuário e / ou facilitação de ajuda |
 |---|---|
 |**Objetivo da Medição**|Garantir que o _software_ tenha uma curva baixa de aprendizagem para seu uso|
-|**Descrição**|Grau com o qual o sistema pode ser utilizado por usuários específicos para atingir objetivos específicos de aprendizagem de uso do sistema com efetividade, eficiência, livre de riscos e com satisfação em um determinado contexto de uso|
-|**Fórmula**||
-|**Escala da Medição**||
-|**Coleta**||
-|**Procedimentos**||
-|**Análise**||
-|**Providências**||
+|**Descrição**|Qual a proporção de funções que estão corretamente descritas na documentação do usuário e / ou na facilidade de ajuda?|
+|**Fórmula**|A= Números de funções descritas corretamente<br>B= Total de função implementadas<br>X=  Proporção de funções está corretamente descrita<br><br>X =  A/B|
+|**Escala da Medição**|Racional|
+|**Coleta**|Responsável: Equipe de gerência. Periodicidade ou Evento: A cada iteração.|
+|**Procedimentos**|Avaliadores selecionados descrevem as funções para a equipe de gerência, assim as descrições são analisadas.|
+|**Análise**|Quão mais próximo X estiver de 1 melhor.|
+|**Providências**|Caso X seja um valor baixo, identifique as funções que foram menos compreendidas pelos avaliadores analisando suas descrições, melhore a descrição destas funções e aplique a métrica novamente.|
 
 ***
 
