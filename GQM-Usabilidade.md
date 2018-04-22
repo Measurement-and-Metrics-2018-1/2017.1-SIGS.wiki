@@ -45,9 +45,9 @@ o objetivo.</p>
 |**Q.1.6 :** A interface é agradável ao usuário? <br/>| - A fonte utilizada nos textos; <br/> - Padrão de cores utilizado no sistema|
 |**Hipóteses de BASELINE**|**Impactos nas hipóteses de Baseline**|
 |- Proporção de funções descritas de forma compreensível na documentação do produto próximo de 0.5|- Baixa Usabilidade |
-|- Proporção de funções implementadas com capacidade de demonstração próximo de 0.7|- Baixa Usabilidade |
+|- Proporção de funções implementadas com capacidade de demonstração próximo de 0.6|- Baixa Usabilidade |
 |- Proporção de funções que estão corretamente descritas na documentação do usuário e / ou na facilidade de ajuda próximo de 0.5|- Baixa Usabilidade |
-|- Proporção de itens de entrada checados para a validação dos dados próximo de 0.6|- Baixa Usabilidade |
+|- Proporção de itens de entrada checados para a validação dos dados próximo de 0.5|- Baixa Usabilidade |
 |- Proporção de funções acessíveis à pessoas com algum tipo de deficiência próximo de 0.1|- Baixa Usabilidade |
 |- Proporção de elementos da interface do usuário que podem ser personalizados na aparência próximo de 0.7 |- Baixa Usabilidade |
 |- Proporção de clareza das mensagens enviadas pelo sistema próximo de 0.9 |- Baixa Usabilidade |
