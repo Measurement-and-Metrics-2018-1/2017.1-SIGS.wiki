@@ -5,6 +5,7 @@
 | **22/04/2018** | 0.1 | Elaboração inicial do documento | Gabriel Ziegler |
 | **22/04/2018** | 0.2 | Retocando alguns pontos | Bruno Matias Casas |
 | **22/04/2018** | 0.3 | Métrica M.1.1.1 | Gabriel Ziegler |
+| **22/04/2018** | 0.4 | Métrica M.1.1.1 | Bruno Matias Casas |
 
 # GQM (_Goal, Question, Metric_)
 
@@ -54,10 +55,10 @@ Essa seção descreve as métricas que serão aplicadas ao projeto como padrão 
 |**Elementos de Medição**|A = tempo de entrada de um comando <br> B = tempo de recepção da primeira resposta <br> X = Resultado|
 |**Fórmula**|X = B - A|
 |**Escala da Medição**|Racional|
-|**Coleta**||
+|**Coleta**| Responsável: Equipe de gerência <br> Periodicidade ou Evento: A cada iteração |
 |**Procedimentos**|Executar um comando e coletar os valores de tempo|
 |**Análise**|Quanto maior X for, mais tempo está levando o sistema para efetuar um comando, logo menor a performance está sendo|
-|**Providências**|Checar a complexidade do comando executado e avaliar se existem providências a serem tomadas para torná-lo mais otimizado|
+|**Providências**|Checar a complexidade do comando executado e avaliar se existem providências a serem tomadas para torná-lo mais otimizado e depois executar a medição novamente.|
 
 ***
 
@@ -68,7 +69,7 @@ Essa seção descreve as métricas que serão aplicadas ao projeto como padrão 
 |**Elementos de Medição**| A = quantidade total de espaços de memória alocado para dada tarefa <br>B = a quantidade de espaços de memória realmente usadas para executar a dada tarefa<br>X = Resultado |
 |**Fórmula**|X = A/B|
 |**Escala da Medição**| Racional |
-|**Coleta**|  |
+|**Coleta**| Responsável: Equipe de gerência <br> Periodicidade ou Evento: A cada iteração |
 |**Procedimentos**| Verificar espaço total de memoria utilizado e quanto de memoria foi gasta para uma dada tarefa |
 |**Análise**| Quanto mais próximo X estiver de 1 melhor |
-|**Providências**| Caso X seja próximo ao valor alocado para determinada tarefa, um valor acima da metade, deve-se tomar providencias para otimizar o espaço de memoria alocado.  |
+|**Providências**| Caso X seja próximo ao valor alocado para determinada tarefa, um valor acima da metade, deve-se tomar providencias para otimizar o espaço de memoria alocado e depois executar a medição novamente. |
