@@ -35,7 +35,10 @@ O gerenciamento de qualidade tem como objetivo assegurar que o projeto satisfaç
 </p>
 
 #### 1.1 Objetivo do documento
+
+<p align="justify">
 O plano de gerenciamento de qualidade define requisitos e padrões aplicáveis ao projeto e as suas entregas, descrevendo como será verificado a conformidade das mesmas e respeitando a política de qualidade definida pela empresa.
+</p>
 
 ### 2. Gerenciamento de qualidade
 Gerenciar a qualidade do projeto requer um plano de qualidade aprovado,englobando os principais processos definidos abaixo. Este plano é desenvolvido e aprovado durante a fase de planejamento do projeto.
@@ -123,3 +126,4 @@ Saída: Arquivo "<nome_desejado> .html" no diretório onde o comando foi executa
 
 ### 6. Referências Bibliográficas
 * PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: Project Management Institute, 2013.
+* [ISO/IEC 25010 - Software product quality](http://iso25000.com/index.php/en/iso-25000-standards/iso-25010?limit=3&limitstart=0)
