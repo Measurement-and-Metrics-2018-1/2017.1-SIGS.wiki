@@ -5,8 +5,8 @@
 | **14/04/2018** | 0.1 | Elaboração do Documento | Carlos Aragon |
 | **15/04/2018** | 0.2 | Contextualização das Questões | Carlos Aragon |
 | **15/04/2018** | 0.3 | Contextualização das métricas | Gabriel Ziegler |
-| **15/04/2018** | 0.4 | Metrica M.1.1.5 | Bruno Matias Casas |
-| **22/04/2018** | 0.5 | Metrica M.1.4.1 | Gabriel Ziegler |
+| **15/04/2018** | 0.4 | Métrica M.1.1.5 | Bruno Matias Casas |
+| **22/04/2018** | 0.5 | Métricas M.1.4.1, M.1.5.1 | Gabriel Ziegler |
 
 # GQM (_Goal, Question, Metric_)
 
