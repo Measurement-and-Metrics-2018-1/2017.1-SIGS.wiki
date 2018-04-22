@@ -46,16 +46,16 @@ Essa seção descreve as métricas que serão aplicadas ao projeto como padrão 
 
 ***
 
-|Métrica|M.1.1.1 - Integralidade da descrição|
+|Métrica|M.1.1.1 - Tempo de resposta|
 |---|---|
 |**Objetivo da Medição**|Garantir que o _software_ seja |
-|**Descrição**|Grau com |
-|**Elementos de Medição**||
-|**Fórmula**||
-|**Escala da Medição**||
+|**Descrição**|Tempo de duração que o sistema leva desde iniciar um conjunto de tarefas até receber o primeira resposta|
+|**Elementos de Medição**|A = tempo de entrada de um comando <br> B = tempo de recepção da primeira resposta <br> X = Resultado|
+|**Fórmula**|X = B - A|
+|**Escala da Medição**|Racional|
 |**Coleta**||
-|**Procedimentos**||
-|**Análise**||
-|**Providências**||
+|**Procedimentos**|Executar um comando e coletar os valores de tempo|
+|**Análise**|Quanto maior X for, mais tempo está levando o sistema para efetuar um comando, logo menor a performance está sendo|
+|**Providências**|Checar a complexidade do comando executado e avaliar se existem providências a serem tomadas para torná-lo mais otimizado|
 
 ***
