@@ -9,7 +9,7 @@
 | **22/04/2018** | 0.5 | Métricas M.1.4.1, M.1.5.1 | Gabriel Ziegler |
 | **22/04/2018** | 0.6 | Métricas M.1.2.1, M.1.6.1 e Ajeitar objetivo 1 | Bruno Matias Casas |
 | **22/04/2018** | 0.7 | Hipóteses e impactos de Baseline | Bruno Matias Casas |
-
+| **22/04/2018** | 0.8 | Métricas M.1.1.1, M.1.1.2 | Carlos Aragon |
 
 # GQM (_Goal, Question, Metric_)
 
@@ -108,6 +108,47 @@ Essa seção descreve as métricas que serão aplicadas ao projeto como padrão 
 |**Procedimentos**||
 |**Análise**||
 |**Providências**||
+
+***
+
+|Métrica|M.1.3.2 - Clareza de mensagem|
+|---|---|
+|**Objetivo da Medição**|Medir a facilidade de assimilação das mensagens do sistema|
+|**Descrição**|Quão facilmente podem mensagem de um sistema serem assimiladas?|
+|**Fórmula**|A= número de mensagens que assimiladas<br>B = Número total de mensagens implementadas<br>X = A/B|
+|**Escala da Medição**|Racional|
+|**Coleta**|Responsável: Equipe de gerência.<br>Periodicidade ou Evento: A cada iteração.|
+|**Procedimentos**|Avaliadores levantam a quantidade de mensagens compreendidas pela equipe, do total de mensagens enviadas pelo software|
+|**Análise**|Quanto mais próximo X estiver de 1 melhor.|
+|**Providências**|Caso X seja baixo, há necessidade de reavaliação e reconstrução das mensagens enviadas pelo o sistema, para melhoria da usabilidade do sistema|
+
+***
+
+|Métrica|M.1.3.3 - Possibilidade de customização|
+|---|---|
+|**Objetivo da Medição**|Medir capacidade de customização de funcionalidades|
+|**Descrição**|Quantas Funções e operações procedurais pode um usuário, customizar para sua preferência?|
+|**Fórmula**|A = Número de funções implementadas que podem ser customizadas durante a operação<br>B = Número de funções que requerem a capacidade de customização<br>X=Resultado|
+|**Fórmula**|X = A/B|
+|**Escala da Medição**|Racional|
+|**Coleta**|Responsável: Equipe de gerência.<br>Periodicidade ou Evento: A cada iteração.|
+|**Procedimentos**|Avaliadores levantam a quantidade de funções que podem ser customizadas, através do uso da plataforma, e, através desta análise, levantam as que não podem ser customizadas mas deveriam poder, somando as e realizando a operação de X|
+|**Análise**|Quanto mais próximo X estiver de 1 melhor.|
+|**Providências**|Levantar a quantidade de funções e, de preferência, adaptar todas para a customização, caso o X seja muito baixo, focar em adaptar as funcionalidades primárias e de necessidade maior para a customização|
+
+***
+
+|Métrica|M.1.3.4 - Consistência Operacional|
+|---|---|
+|**Objetivo da Medição**|Medir a consistência de execução de operações similares|
+|**Descrição**|O quão consistente, é a  execução de operações similares?|
+|**Fórmula**|A = Número de operações que se comportam de forma inconsistente<br>B = Número total de operações que se comportam de forma similar<br>X= Resultado da operação|
+|**Fórmula**|X = A/B|
+|**Escala da Medição**|Racional|
+|**Coleta**|Responsável: Equipe de gerência.<br>Periodicidade ou Evento: A cada iteração.|
+|**Procedimentos**|Avaliadores coletam a quantidade de operações inconsistentes do sistema, através do uso, comparando-as com o total|
+|**Análise**|Quanto mais próximo X estiver de 1 pior.|
+|**Providências**|Caso X seja alto, é necessário levar em consideração, em uma reestruturação das funções, porque estas estavam inconsistentes e arrumar estas inconsistências no sistema.|
 
 ***
 
