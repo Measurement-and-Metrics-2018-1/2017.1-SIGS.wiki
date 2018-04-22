@@ -17,7 +17,7 @@
 1.0 - Melhorar performance do sistema
 
 <p align="justify">
-Dado que o sistema proposto deverá alocar turmas para a universidade de brasília(UnB) e por esse fato tem-se uma certa criticidade, deve-se garantir a satisfação do cliente em relação a sua performance. Os objetivos do GQM de performance são:
+Dado que o sistema proposto deverá alocar turmas para a universidade de brasília(UnB), ele se torna crítico, por isso deve-se garantir a satisfação do cliente em relação a sua performance. Os objetivos do GQM de performance são:
 </p>
 
 |**Analisar**|Performance do sistema SIGS|
