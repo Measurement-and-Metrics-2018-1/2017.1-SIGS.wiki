@@ -12,7 +12,7 @@
 
 ## OBJETIVOS ESTRATÉGICOS
 
-O.1 - Boa Usabilidade
+1.0 - Boa Usabilidade
 
 <p align="justify">Dado que o sistema proposto deverá abranger as localidades da Universidade de Brasília e seus funcionários deverão utilizar posteriormente. O _software_ em produção será mantido pela equipe do CPD - Centro de Informática da UnB, e existe a necessidade de se assegurar questões a respeito da usabilidade, para que o cliente não tenha problemas com a sua implantação e utilização. Isto é, um produto de software adequado ao contexto do sistema, possui rápida curva de aprendizagem, boa operabilidade, alto grau de proteção de erros, acessibilidade e uma interface agradável ao usuário. Maior foco será na parte de usabilidade. Desta forma, os objetivos do GQM são:</p>
 
@@ -95,7 +95,7 @@ Essa seção descreve as métricas que serão aplicadas ao projeto como padrão 
 |**Elementos de Medição**|A = Número de itens de entrada checados para a validação dos dados <br> B = Número de itens de entrada que necessitam de checagem para a validação de dados <br> X = Resultado|
 |**Fórmula**|X = A/B|
 |**Escala da Medição**|Racional|
-|**Procedimentos**||
+|**Procedimentos**| Checar quantos campos precisam de validação em formulários (seja por regra de negócio ou por questões de implementação) e checar quantos estão sendo validados|
 |**Análise**|Quanto mais próximo X está de 1.0, melhor o resultado.|
 |**Providências**|Caso X seja um valor baixo(abaixo de 0.7), deve-se tomar providências para tornar-lo mais alto e depois executar a medição novamente.|
 
