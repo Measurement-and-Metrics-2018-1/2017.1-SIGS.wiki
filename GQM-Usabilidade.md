@@ -96,11 +96,12 @@ Essa seção descreve as métricas que serão aplicadas ao projeto como padrão 
 |---|---|
 |**Objetivo da Medição**|Garantir que o _software_ tenha uma curva baixa de aprendizagem para seu uso|
 |**Descrição**|Qual a proporção de funções que estão corretamente descritas na documentação do usuário e / ou na facilidade de ajuda?|
-|**Fórmula**|A= Números de funções descritas corretamente<br>B= Total de função implementadas<br>X=  Proporção de funções está corretamente descrita<br><br>X =  A/B|
+|**Elementos de Medição**|A= Números de funções descritas corretamente<br>B= Total de função implementadas<br>X=  Proporção de funções está corretamente descrita|
+|**Fórmula**|X = A/B|
 |**Escala da Medição**|Racional|
 |**Coleta**|Responsável: Equipe de gerência. Periodicidade ou Evento: A cada iteração.|
 |**Procedimentos**|Avaliadores selecionados descrevem as funções para a equipe de gerência, assim as descrições são analisadas.|
-|**Análise**|Quão mais próximo X estiver de 1 melhor.|
+|**Análise**|Quanto mais próximo X estiver de 1 melhor.|
 |**Providências**|Caso X seja um valor baixo, identifique as funções que foram menos compreendidas pelos avaliadores analisando suas descrições, melhore a descrição destas funções e aplique a métrica novamente.|
 
 ***
@@ -141,3 +142,17 @@ Essa seção descreve as métricas que serão aplicadas ao projeto como padrão 
 |**Procedimentos**|Checar proporção de funções que são acessíveis às pessoas com algum nível de deficiência|
 |**Análise**|Quanto mais próximo X está de 1.0, melhor o resultado.|
 |**Providências**|Caso X seja um valor baixo(abaixo de 0.7), deve-se tomar providências para tornar o sistema mais acessível e depois executar a medição novamente.|
+
+***
+
+|Métrica|M.1.6.1 - Personalização da aparência da interface do usuário|
+|---|---|
+|**Objetivo da Medição**|Garantir um grau em que a interface do usuário permite interação agradável e satisfatória para o usuário.|
+|**Descrição**|Qual a proporção de elementos da interface do usuário que podem ser personalizados na aparência.|
+|**Elementos de Medição**|A = Número de tipos de elementos de interface que podem ser personalizados.<br>B = Número total de tipos de elementos de interface<br>X=  Proporção de elementos da interface do usuário que podem ser personalizados|
+|**Fórmula**|X = A/B|
+|**Escala da Medição**|Racional|
+|**Coleta**|Responsável: Equipe de gerência. Periodicidade ou Evento: A cada iteração.|
+|**Procedimentos**|Avaliadores selecionados citam elementos da interface do usuário que podem ser personalizados na aparência para a equipe de gerência, assim os elementos são analisados.|
+|**Análise**|Quanto mais próximo X estiver de 1 pior.|
+|**Providências**|Caso X seja um valor alto há a necessidade de personalização da aparência da interface do usuário. Identifique os elementos escolhidos pelos avaliadores analisando-os, melhore-os e aplique a métrica novamente.|
