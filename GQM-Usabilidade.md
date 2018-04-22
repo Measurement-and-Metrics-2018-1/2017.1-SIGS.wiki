@@ -12,7 +12,7 @@
 
 ## OBJETIVOS ESTRATÉGICOS
 
-1.0 - Boa Usabilidade
+1.0 - Usabilidade
 
 <p align="justify">Dado que o sistema proposto deverá abranger as localidades da Universidade de Brasília e seus funcionários deverão utilizar posteriormente. O _software_ em produção será mantido pela equipe do CPD - Centro de Informática da UnB, e existe a necessidade de se assegurar questões a respeito da usabilidade, para que o cliente não tenha problemas com a sua implantação e utilização. Isto é, um produto de software adequado ao contexto do sistema, possui rápida curva de aprendizagem, boa operabilidade, alto grau de proteção de erros, acessibilidade e uma interface agradável ao usuário. Maior foco será na parte de usabilidade. Desta forma, os objetivos do GQM são:</p>
 
@@ -20,6 +20,17 @@
 |:---:|:---:|
 |**Com o propósito de**|Garantir|
 |**Com respeito a**    |Usabilidade do _software_|
+|**Sobre o ponto de vista do**|desenvolvedor|
+|**No contexto do**   |projeto SIGS|
+
+2.0 - Eficiência de desempenho
+
+<p align="justify"></p>
+
+|**Analisar**|Sistema|
+|:---:|:---:|
+|**Com o propósito de**|Garantir|
+|**Com respeito a**    |Eficiêcia de desempenho do _software_|
 |**Sobre o ponto de vista do**|desenvolvedor|
 |**No contexto do**   |projeto SIGS|
 ------------------------------------
