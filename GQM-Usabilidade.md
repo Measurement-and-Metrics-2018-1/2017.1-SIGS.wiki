@@ -55,9 +55,9 @@ Essa seção descreve as métricas que serão aplicadas ao projeto como padrão 
 
 ***
 
-|Métrica|M.1.1.1 - Integralidade da descrição|
+|Métrica|M.1.1.1 - Completude da descrição|
 |---|---|
-|**Objetivo da Medição**|Garantir que o _software_ seja adequado às necessidades dos usuários|
+|**Objetivo da Medição**|Garantir que o as funcionalidades do sistema sejam entendíveis|
 |**Descrição**|Grau com o qual as funções (ou tipos de função) são descritas de forma compreensível na documentação do produto|
 |**Elementos de Medição**|A = Numero funções (ou tipos de função) descritas de forma compreensível <br> B = Número total de funções (ou tipos de função) <br> X = Resultado|
 |**Fórmula**|X = A/B|
