@@ -49,20 +49,36 @@ Essa seção descreve as métricas que serão aplicadas ao projeto como padrão 
 
 ***
 
-|Métrica|M.1.1.1 - Adequabilidade do Sistema|
+|Métrica|M.1.1.1 - Integralidade da descrição|
 |---|---|
 |**Objetivo da Medição**|Garantir que o _software_ seja adequado às necessidades dos usuários|
-|**Descrição**|Grau com o qual o usuário consegue reconhecer que o sistema é apropriado para suas necessidades|
-|**Fórmula**||
-|**Escala da Medição**||
+|**Descrição**|Grau com o qual as funções (ou tipos de função) são descritas de forma compreensível na documentação do produto|
+|**Elementos de Medição**|A = Numero funções (ou tipos de função) descritas de forma compreensível <br> B = Número total de funções (ou tipos de função) <br> X = Resultado|
+|**Fórmula**|X = A/B|
+|**Escala da Medição**|Racional|
 |**Coleta**||
 |**Procedimentos**||
-|**Análise**||
-|**Providências**||
+|**Análise**|Quanto mais próximo X está de 1.0, melhor o resultado.|
+|**Providências**|Caso X seja um valor baixo(abaixo de 0.7), deve-se tomar providências para tornar-lo mais alto e depois executar a medição novamente.|
 
 ***
 
-|Métrica|M.1.1.2 - Aprendizagem do sistema|
+|Métrica|M.1.1.2 - Capacidade de demonstração|
+|---|---|
+|**Objetivo da Medição**|Garantir que o _software_ seja adequado às necessidades dos usuários|
+|**Descrição**|Grau de funções que precisam de demonstração possuem tal capacidade|
+|**Elementos de Medição**|A = Número de funções implementadas com capacidade de demosntração <br> B = Número total de funções que necessitam de capacidade de demonstração <br> X = Resultado|
+|**Fórmula**|X = A/B|
+|**Escala da Medição**||
+|**Coleta**||
+|**Procedimentos**||
+|**Análise**|Quanto mais próximo X está de 1.0, melhor o resultado.|
+|**Providências**|Caso X seja um valor baixo(abaixo de 0.7), deve-se tomar providências para tornar-lo mais alto e depois executar a medição novamente.|
+
+
+***
+
+|Métrica|M.1.2.1 - Aprendizagem do sistema|
 |---|---|
 |**Objetivo da Medição**|Garantir que o _software_ tenha uma curva baixa de aprendizagem para seu uso|
 |**Descrição**|Grau com o qual o sistema pode ser utilizado por usuários específicos para atingir objetivos específicos de aprendizagem de uso do sistema com efetividade, eficiência, livre de riscos e com satisfação em um determinado contexto de uso|
@@ -75,7 +91,7 @@ Essa seção descreve as métricas que serão aplicadas ao projeto como padrão 
 
 ***
 
-|Métrica|M.1.1.3 - Operabilidade do sistema|
+|Métrica|M.1.3.1 - Operabilidade do sistema|
 |---|---|
 |**Objetivo da Medição**|Garantir que o _software_ tenha boa operabilidade|
 |**Descrição**|Grau com o qual o sistema possui atributos que o fazem mais fácil de operar e controlar|
@@ -101,7 +117,7 @@ Essa seção descreve as métricas que serão aplicadas ao projeto como padrão 
 
 ***
 
-|Métrica|M.1.1.5 - Facilidade de Entendimento das atividades do processo |
+|Métrica|M.1.5.1 - Facilidade de Entendimento das atividades do processo |
 |---|---|
 |**Objetivo da Medição**| Verificar se as descrições das atividades do processo estão compreensíveis aos usuários |
 |**Descrição**| Indica se a descrição das atividades permite que o usuário entenda qual a finalidade e/ou a importância da atividade do processo e como executá-la . |
