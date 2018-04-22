@@ -76,6 +76,7 @@
 * [Gerenciamento de Qualidade](Plano-de-Gerenciamento-de-Qualidade)
   *  [Plano GQM](Plano-GQM)
   *  [GQM - Usabilidade](GQM-Usabilidade)
+  *  [GQM - Perfomance](GQM-Perfomance)
 * [Gerenciamento das Partes Interessadas](Plano-de-Gerenciamento-de-Partes-Interessadas)
 * [Gerenciamento de Recursos Humanos](Plano-de-Gerenciamento-de-Recursos-Humanos)
   *  [Plano de Treinamento](Plano-de-Treinamento)
