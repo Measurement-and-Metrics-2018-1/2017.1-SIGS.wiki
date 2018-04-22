@@ -25,16 +25,6 @@
 |**Sobre o ponto de vista do**|Coordenador|
 |**No contexto do**   |Projeto SIGS|
 
-2.0 - Eficiência de desempenho
-
-<p align="justify"></p>
-
-|**Analisar**|Sistema|
-|:---:|:---:|
-|**Com o propósito de**|Garantir|
-|**Com respeito a**    |Eficiêcia de desempenho do _software_|
-|**Sobre o ponto de vista do**|desenvolvedor|
-|**No contexto do**   |projeto SIGS|
 ------------------------------------
 
 ## QUESTÕES
@@ -51,9 +41,6 @@ o objetivo.</p>
 |**Q.1.4 :** O sistema protege o usuário contra erros? <br/>| - O padrão de cores utilizados nos botões de confirmação;|
 |**Q.1.5 :** O sistema possui acessibilidade para os diversos tipos de usuários do contexto? <br/>| - O tamanho da fonte utilizada nos textos; <br/> - Linguagem utilizada|
 |**Q.1.6 :** A interface é agradável ao usuário? <br/>| - A fonte utilizada nos textos; <br/> - Padrão de cores utilizado no sistema|
-|**Q.2.1 :** Os tempos de resposta e processamento e as taxas de rendimento atendem aos requisitos? <br/>| - ; <br/> - |
-|**Q.2.2 :** As quantidades e tipos de recursos utilizados atendem aos requisitos? <br/>| - ; <br/> - |
-|**Q.2.3 :** Os limites do sistema atendem aos requisitos <br/>| - ; <br/> - |
 
 ***
 
