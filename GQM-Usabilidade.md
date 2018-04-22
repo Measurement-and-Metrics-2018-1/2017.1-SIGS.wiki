@@ -65,7 +65,7 @@ Essa seção descreve as métricas que serão aplicadas ao projeto como padrão 
 |**Coleta**|Responsável: Equipe de gerência <br> Periodicidade ou Evento: A cada iteração|
 |**Procedimentos**|Avaliadores relatam o número de funções que são descritas de forma compreensível na documentação, assim os resultados serão analisados|
 |**Análise**|Quanto mais próximo X está de 1.0, melhor o resultado.|
-|**Providências**|Caso X seja um valor baixo(abaixo de 0.7), deve-se tomar providências para tornar-lo mais alto e depois executar a medição novamente.|
+|**Providências**|Caso X seja um valor baixo(abaixo de 0.7), deve-se tomar providências para torná-lo mais alto e depois executar a medição novamente.|
 
 ***
 
@@ -79,7 +79,7 @@ Essa seção descreve as métricas que serão aplicadas ao projeto como padrão 
 |**Coleta**|Responsável: Equipe de gerência <br> Periodicidade ou Evento: A cada iteração|
 |**Procedimentos**|Avaliadores relatam o número de funções que possem demonstração, assim os resultados serão analisados|
 |**Análise**|Quanto mais próximo X está de 1.0, melhor o resultado.|
-|**Providências**|Caso X seja um valor baixo(abaixo de 0.7), deve-se tomar providências para tornar-lo mais alto e depois executar a medição novamente.|
+|**Providências**|Caso X seja um valor baixo(abaixo de 0.7), deve-se tomar providências para torná-lo mais alto e depois executar a medição novamente.|
 
 
 ***
@@ -120,7 +120,7 @@ Essa seção descreve as métricas que serão aplicadas ao projeto como padrão 
 |**Escala da Medição**|Racional|
 |**Procedimentos**| Checar quantos campos precisam de validação em formulários (seja por regra de negócio ou por questões de implementação) e checar quantos estão sendo validados|
 |**Análise**|Quanto mais próximo X está de 1.0, melhor o resultado.|
-|**Providências**|Caso X seja um valor baixo(abaixo de 0.7), deve-se tomar providências para tornar-lo mais alto e depois executar a medição novamente.|
+|**Providências**|Caso X seja um valor baixo(abaixo de 0.7), deve-se tomar providências para torná-lo mais alto e depois executar a medição novamente.|
 
 ***
 
