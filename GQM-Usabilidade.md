@@ -19,7 +19,7 @@
 <p align="justify">Dado que o sistema proposto deverá alocar turmas para a universidade de brasília(UnB) e por esse fato tem-se uma certa criticidade, deve-se garantir a satisfação do cliente em relação a sua interface. O software será mantido pela equipe do CPD - Centro de Informática da UnB, e existe a necessidade de se assegurar questões a respeito da usabilidade, para que o cliente não tenha problemas com a sua utilização. Isto é, uma interface adequada ao contexto do sistema, possui rápida curva de aprendizagem, boa operabilidade, alto grau de proteção de erros, acessibilidade e uma interface agradável ao usuário. Os objetivos do GQM são:</p>
 
 |**Analisar**|Interface do sistema SIGS|
-|---|---|
+|:---:|:---:|
 |**Com o propósito de**|Melhorar|
 |**Com respeito a**    |Usabilidade da interface|
 |**Sobre o ponto de vista do**|Coordenador|
