@@ -36,7 +36,7 @@ Dado que o sistema proposto deverá alocar turmas para a universidade de brasíl
 |**Q.1.2 :** As quantidades e tipos de recursos utilizados atendem aos requisitos? <br/>| -Hardware do usuário; <br/> -Hardware do servidor de hospedagem do sistema|
 |**Q.1.3 :** Os limites máximos do sistema atendem aos requisitos? <br/>| -Hardware do servidor de hospedagem do sistema; <br/> -Limitações da linguagem de programação utilizada na construção do sistema|
 |**Hipóteses de BASELINE**|**Impactos nas hipóteses de Baseline**|
-|A quantidade de memoria alocada para cada recurso em sua maioria não é condizente | -Baixa Performance|
+|-A quantidade de memoria alocada para cada recurso em sua maioria não é condizente | -Baixa Performance|
 
 ***
 
