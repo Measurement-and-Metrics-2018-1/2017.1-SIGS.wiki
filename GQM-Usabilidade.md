@@ -9,7 +9,7 @@
 | **22/04/2018** | 0.5 | Métricas M.1.4.1, M.1.5.1 | Gabriel Ziegler |
 | **22/04/2018** | 0.6 | Métricas M.1.2.1, M.1.6.1 e Ajeitar objetivo 1 | Bruno Matias Casas |
 | **22/04/2018** | 0.7 | Hipóteses e impactos de Baseline | Bruno Matias Casas |
-| **22/04/2018** | 0.8 | Métricas M.1.1.1, M.1.1.2 | Carlos Aragon |
+
 
 # GQM (_Goal, Question, Metric_)
 
@@ -101,13 +101,13 @@ Essa seção descreve as métricas que serão aplicadas ao projeto como padrão 
 |Métrica|M.1.3.1 - Operabilidade do sistema|
 |---|---|
 |**Objetivo da Medição**|Garantir que o _software_ tenha boa operabilidade|
-|**Descrição**|Grau com o qual o sistema possui atributos que o fazem mais fácil de operar e controlar|
-|**Fórmula**||
-|**Escala da Medição**||
-|**Coleta**||
-|**Procedimentos**||
-|**Análise**||
-|**Providências**||
+|**Descrição**|Em que proporção de condição de erros, o usuário propoẽ a ação de recuperação adequada?|
+|**Fórmula**|A = Numéro de condições de erros para qual o usuário propoẽ a ação de recuperação adequada<br>Número de condições de erro testada<br>X=A/B|
+|**Escala da Medição**|Racional|
+|**Coleta**|Responsável: Equipe de gerência e usuário.<br>Periodicidade ou Evento: A cada iteração.|
+|**Procedimentos**|Será colocado um usário em frente as condições de erro, será tomada as respostas dele com relação aos erros e será coletado a quantidade de erros totais|
+|**Análise**|Quanto maior o X, melhor o resultado|
+|**Providências**|Será analisada a capacidade de recuperação com relação aos erros apresentados no sistema por parte do usuário, dependendo do resultado, o sistema terá que ser reestruturado, ou de forma a impossibilitar os erros ou tornar mais intuitivo a recuperação.|
 
 ***
 
@@ -128,8 +128,7 @@ Essa seção descreve as métricas que serão aplicadas ao projeto como padrão 
 |---|---|
 |**Objetivo da Medição**|Medir capacidade de customização de funcionalidades|
 |**Descrição**|Quantas Funções e operações procedurais pode um usuário, customizar para sua preferência?|
-|**Fórmula**|A = Número de funções implementadas que podem ser customizadas durante a operação<br>B = Número de funções que requerem a capacidade de customização<br>X=Resultado|
-|**Fórmula**|X = A/B|
+|**Fórmula**|A = Número de funções implementadas que podem ser customizadas durante a operação<br>B = Número de funções que requerem a capacidade de customização<br>X=A/B|
 |**Escala da Medição**|Racional|
 |**Coleta**|Responsável: Equipe de gerência.<br>Periodicidade ou Evento: A cada iteração.|
 |**Procedimentos**|Avaliadores levantam a quantidade de funções que podem ser customizadas, através do uso da plataforma, e, através desta análise, levantam as que não podem ser customizadas mas deveriam poder, somando as e realizando a operação de X|
