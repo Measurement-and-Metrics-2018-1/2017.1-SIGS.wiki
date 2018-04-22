@@ -33,7 +33,7 @@ uma linguagem natural, podendo-se formular uma ou mais questões para
 cada categoria de questões; quanto à resposta, deve estar de acordo com
 o objetivo.</p>
 
-|**Foco na usabilidade**|**Fatores de variação**|
+|**Foco na qualidade**|**Fatores de variação**|
 |:---:|:---:|
 |**Q.1.1 :** O usuário percebe que o sistema é adequado para suas necessidades? <br/>| - Os usuários não entenderem o motivo da implantação do sistema; <br/> - O sistema não realizar sua atividade principal de forma orgânica;|
 |**Q.1.2 :** O quão fácil é para o usuário aprender a utilizar o sistema? <br/>| - O grau de familiaridade dos usuários com computadores; <br/> - O sistema não realizar sua atividade principal de forma orgânica;|
@@ -41,6 +41,8 @@ o objetivo.</p>
 |**Q.1.4 :** O sistema protege o usuário contra erros? <br/>| - O padrão de cores utilizados nos botões de confirmação;|
 |**Q.1.5 :** O sistema possui acessibilidade para os diversos tipos de usuários do contexto? <br/>| - O tamanho da fonte utilizada nos textos; <br/> - Linguagem utilizada|
 |**Q.1.6 :** A interface é agradável ao usuário? <br/>| - A fonte utilizada nos textos; <br/> - Padrão de cores utilizado no sistema|
+|**Hipóteses de BASELINE**|**Impactos nas hipóteses de Baseline**|
+| | |
 
 ***
 
