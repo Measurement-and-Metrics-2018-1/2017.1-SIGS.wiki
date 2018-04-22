@@ -7,7 +7,7 @@
 | **22/04/2018** | 0.3 | Métrica M.1.1.1 | Gabriel Ziegler |
 | **22/04/2018** | 0.4 | Métrica M.1.2.1 | Bruno Matias Casas |
 | **22/04/2018** | 0.5 | Métrica M.1.3.1 | Gabriel Ziegler |
-| **22/04/2018** | 0.6 | Hipótese Q.1.2 | Bruno Matias Casas |
+| **22/04/2018** | 0.5 | Hipótese Q.1.2 | Bruno Matias Casas |
 
 # GQM (_Goal, Question, Metric_)
 
@@ -88,4 +88,4 @@ Essa seção descreve as métricas que serão aplicadas ao projeto como padrão 
 |**Coleta**|Responsável: Equipe de gerência <br> Periodicidade ou Evento: A cada iteração|
 |**Procedimentos**|Executar máximo número de possível de uma requisição em um intervalo de tempo e pegar esse valor máximo|
 |**Análise**|Quanto maior X for, maior a capacidade do sistema de processar um grande número de requisições|
-|**Providências**|Checar o resultado da medição e se o sistema não possuir boa capacidade para lidar com o número de requisições que deveria lidar, mudar formas com que as requisições são processadas e/ou sistemas utilizados para processá-las.|
+|**Providências**|Checar o resultado da medição e se o sistema não possuir boa capacidade para lidar com o número de requisições que deveria lidar, mudar formas com que as requisições são processadas e/ou sistemas utilizados para processá-las e depois executar a medição novamente.|
