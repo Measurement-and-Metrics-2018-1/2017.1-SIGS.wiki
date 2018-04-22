@@ -5,7 +5,8 @@
 | **22/04/2018** | 0.1 | Elaboração inicial do documento | Gabriel Ziegler |
 | **22/04/2018** | 0.2 | Retocando alguns pontos | Bruno Matias Casas |
 | **22/04/2018** | 0.3 | Métrica M.1.1.1 | Gabriel Ziegler |
-| **22/04/2018** | 0.4 | Métrica M.1.1.1 | Bruno Matias Casas |
+| **22/04/2018** | 0.4 | Métrica M.1.2.1 | Bruno Matias Casas |
+| **22/04/2018** | 0.5 | Métrica M.1.3.1 | Gabriel Ziegler |
 
 # GQM (_Goal, Question, Metric_)
 
