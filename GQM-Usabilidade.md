@@ -42,7 +42,8 @@ o objetivo.</p>
 
 ## MÉTRICAS
 
-<p align="justify">Essa seção descreve as métricas que serão aplicadas ao projeto como padrão de qualidade.<br/>Para cada métrica será dada uma descrição do que é a métrica, seus respectivos indicadores interpretativos, os resultados esperados para o projeto e as melhorias propostas para reverter quadros desfavoráveis, isto é, possíveis medidas que a equipe deve tomar para obter índices positivos quando estes estiverem comprometidos.
+<p align="justify">
+Essa seção descreve as métricas que serão aplicadas ao projeto como padrão de qualidade.<br/>Para cada métrica será dada uma descrição do que é a métrica, seus respectivos indicadores interpretativos, os resultados esperados para o projeto e as melhorias propostas para reverter quadros desfavoráveis, isto é, possíveis medidas que a equipe deve tomar para obter índices positivos quando estes estiverem comprometidos.
 </p>
 
 ***
@@ -90,12 +91,14 @@ o objetivo.</p>
 |---|---|
 |**Objetivo da Medição**|Garantir que o _software_ tenha boa proteção contra possíveis erros gerados pelo usuário|
 |**Descrição**|Grau com o qual o sistema protege o usuário de produzir erros|
-|**Fórmula**||
-|**Escala da Medição**||
-|**Coleta**||
+|**Elementos de Medição**|A = Número de itens de entrada checados para a validação dos dados <br> B = Número de itens de entrada que necessitam de checagem para a validação de dados <br> X = Resultado|
+|**Fórmula**|X = A/B|
+|**Escala da Medição**|Racional|
 |**Procedimentos**||
-|**Análise**||
-|**Providências**||
+|**Análise**|Quanto mais próximo X está de 1.0, melhor o resultado.|
+|**Providências**|Caso X seja um valor baixo(abaixo de 0.7), deve-se tomar providências para tornar-lo mais alto e depois executar a medição novamente.|
+
+***
 
 |Métrica|M.1.1.5 - Facilidade de Entendimento das atividades do processo |
 |---|---|
