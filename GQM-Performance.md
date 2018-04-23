@@ -39,7 +39,7 @@ Dado que o sistema proposto deverá alocar turmas para a universidade de brasíl
 |**Q.1.2 :** As quantidades e tipos de recursos utilizados atendem aos requisitos? <br/>| -Hardware do usuário; <br/> -Hardware do servidor de hospedagem do sistema|
 |**Q.1.3 :** Os limites máximos do sistema atendem aos requisitos? <br/>| -Hardware do servidor de hospedagem do sistema; <br/> -Limitações da linguagem de programação utilizada na construção do sistema|
 |**Hipóteses de BASELINE**|**Impactos nas hipóteses de Baseline**|
-|-A quantidade de memoria alocada para cada recurso em sua maioria não é condizente | -Baixa Performance|
+|-A quantidade de memória alocada para cada recurso em sua maioria não é condizente | -Baixa Performance|
 |-O tempo de duração que o sistema leva desde iniciar um conjunto de tarefas até receber o primeira resposta é alto | -Baixa Performance|
 |-O número de requisições que podem ser processadas em um intervalo de tempo é baixo | -Baixa Performance|
 
@@ -68,7 +68,7 @@ Essa seção descreve as métricas que serão aplicadas ao projeto como padrão 
 
 ***
 
-|Métrica|M.1.2.1 - Utilização de memoria|
+|Métrica|M.1.2.1 - Utilização de memória|
 |---|---|
 |**Objetivo da Medição**| Garantir que o espaço alocado das tarefas condiz com o que realmente foi utilizado |
 |**Descrição**| Quanto espaço de memória é usado para executar uma dada tarefa |
@@ -76,9 +76,23 @@ Essa seção descreve as métricas que serão aplicadas ao projeto como padrão 
 |**Fórmula**|X = A/B|
 |**Escala da Medição**| Racional |
 |**Coleta**| Responsável: Equipe de gerência <br> Periodicidade ou Evento: A cada iteração |
-|**Procedimentos**| Verificar espaço total de memoria utilizado e quanto de memoria foi gasta para uma dada tarefa |
+|**Procedimentos**| Verificar espaço total de memória utilizado e quanto de memória foi gasta para uma dada tarefa |
 |**Análise**| Quanto mais próximo X estiver de 1 melhor |
-|**Providências**| Caso X seja próximo ao valor alocado para determinada tarefa, um valor acima da metade, deve-se tomar providencias para otimizar o espaço de memoria alocado e depois executar a medição novamente. |
+|**Providências**| Caso X seja próximo ao valor alocado para determinada tarefa, um valor acima da metade, deve-se tomar providencias para otimizar o espaço de memória alocado e depois executar a medição novamente. |
+
+***
+
+|Métrica|M.1.2.2 - Utilização de CPU|
+|---|---|
+|**Objetivo da Medição**| Garantir que o sistema utilize os recursos da CPU sem exceder o necessário |
+|**Descrição**| Tempo em que a CPU é utilizada para executar uma tarefa |
+|**Elementos de Medição**| A = Tempo de operação <br>B = Tempo em que a CPU foi realmente utilizada durante a execução da tarefa<br>X = Resultado |
+|**Fórmula**|X = A-B|
+|**Escala da Medição**| Racional |
+|**Coleta**| Responsável: Equipe de gerência <br> Periodicidade ou Evento: A cada iteração |
+|**Procedimentos**| Verificar tempo gasto pela CPU na execução de tarefas |
+|**Análise**| Quanto mais próximo X estiver de 0 melhor. |
+|**Providências**| Caso X seja muito alto (maior que 0,5s), deverá ser analisada a tarefa em questão e a razão pelo a qual esta está tomando mais tempo que o necessário então, deverá-se medir a métrica M1.2.2 da tarefa novamente após mudanças. |
 
 ***
 
