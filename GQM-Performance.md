@@ -9,7 +9,7 @@
 | **22/04/2018** | 0.5 | Métrica M.1.2.1 | Bruno Matias Casas |
 | **22/04/2018** | 0.6 | Métrica M.1.3.1 | Gabriel Ziegler |
 | **22/04/2018** | 0.7 | Hipótese Q.1.2 | Bruno Matias Casas |
-| **23/04/2018** | 0.8 | Métrica M.1.2.2 | Gabriel Ziegler |
+| **23/04/2018** | 0.8 | Revisão e Métrica M.1.2.2 | Gabriel Ziegler |
 
 # GQM (_Goal, Question, Metric_)
 
