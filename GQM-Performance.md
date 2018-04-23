@@ -81,6 +81,13 @@ Essa seção descreve as métricas que serão aplicadas ao projeto como padrão 
 |**Procedimentos**| Verificar espaço total de memória utilizado e quanto de memória foi gasta para uma dada tarefa |
 |**Análise**| Quanto mais próximo X estiver de 1 melhor |
 |**Providências**| Caso X seja próximo ao valor alocado para determinada tarefa, um valor acima da metade, deve-se tomar providencias para otimizar o espaço de memória alocado e depois executar a medição novamente. |
+***
+
+### Tecnologias de utilização de memória
+
+1. [Sensu-plugins](https://github.com/sensu-plugins/sensu-plugins-memory-checks)
+2. [Benchmark Memory](https://github.com/michaelherold/benchmark-memory)
+3. [Memory Profiler](https://github.com/SamSaffron/memory_profiler)
 
 ***
 
