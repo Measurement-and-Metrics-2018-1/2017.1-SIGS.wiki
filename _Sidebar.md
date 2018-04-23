@@ -74,6 +74,7 @@
 * [Gerenciamento de Custos](Plano-de-Gerenciamento-de-Custo)
   * [Relatório de Custos](Relatorio-de-Custos)
 * [Gerenciamento de Qualidade](Plano-de-Gerenciamento-de-Qualidade)
+  *  [Processo de medição]
   *  [Plano GQM](Plano-GQM)
   *  [GQM - Usabilidade](GQM-Usabilidade)
   *  [GQM - Perfomance](GQM-Performance)
