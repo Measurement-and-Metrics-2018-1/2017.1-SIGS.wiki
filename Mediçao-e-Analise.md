@@ -15,3 +15,5 @@ O SIGS é um projeto de um website para UnB (Universidade de Brasília). O proje
 <p align='justify'> A escolha deste projeto como objeto de análise para o trabalho de medição se justifica quando vamos mais a fundo no que o sistema se propõe. O SIGS tem a pretensão de   inovar e automatizar o processo de alocação de salas dentro da Universidade de Brasília .  O grupo acredita que para que sua implantação seja justificada e tenha sucesso deve-se garantir alguns quesitos em relação ao funcionamento do mesmo.</p>
 <p align='justify'> Os pontos vistos como críticos pelo grupo são a usabilidade e a performance. </p><p align='justify'>A usabilidade justificados pela necessidade de o sistema ser amigável a pessoas com diferentes aptidões e familiaridade com softwares .</p>
 <p align='justify'>A performance se justifica pela necessidade de que dado o contexto as atividades realizadas pelo software devem ser mais rápidas e eficientes do que a forma como eram executadas antes de sua utilização.</p>
+# 2. Referencial Teórico
+<p align='justify'></p>
