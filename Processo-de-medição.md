@@ -2,33 +2,35 @@
 
 | Data | Versão | Descrição | Autor(es) |
 | :---: | :---: | --- | :---: |
-| **22/04/2018** | 0.1 | Elaboração do Documento | Francisco Wallacy Coutinho Braz | 
+| **22/04/2018** | 0.1 | Elaboração do Documento | Francisco Wallacy Coutinho Braz |
 |**23/04/2018**| 0.2 | Fases de planejamento e definição adicionados | Francisco Wallacy Coutinho Braz |
 |**23/04/2018**| 0.3 | Fases de coleta e interpretação adicionados | Francisco Wallacy Coutinho Braz |
 
-
-
 # 1. Introdução
 
-O presente documento tem a finalidade de estabelecer as diretrizes que deverão ser seguidas para a execução do processo de medição do SISTEMA SIGS. O processo geral foi divido em quatro subprocessos e descritos em cada uma de suas sessões. 
+<p align="justify">
+O presente documento tem a finalidade de estabelecer as diretrizes que deverão ser seguidas para a execução do processo de medição do SISTEMA SIGS. O processo geral foi divido em quatro subprocessos e descritos em cada uma de suas sessões.
+</p>
 
-1.1 Processo de medição
+### 1.1 Processo de medição
 
+<p align="justify">
 O processo de medição para o presente projeto foi desenvolvido tendo como base a abordagem GQM(Basili,1994) . A priori projetou-se um processo majoritário abrangendo todas as fases especificas por (Solingin,1999), sendo elas: Planejamento, Definição, Coleta de dados e interpretação. Tal processo pode ser visualizado no diagrama a seguir.
 
-[[/images/processo_geral.png|Processo Geral]]
+![Processo Geral](/images/processo_geral.png)
+</p>
 
 # 2. Fases do processo
 
 ## 2.1 Planejamento
 
-É durante a fase de planejamento que são definidos o time GQM e a seleção ou identificação das áreas que precisam ser melhoradas.  
+É durante a fase de planejamento que são definidos o time GQM e a seleção ou identificação das áreas que precisam ser melhoradas.
 
 * Time GQM : A equipe GQM deve assumir as responsabilidades de gerenciar o processo de medição, de prover treinamento aos envolvidos(Portanto deve ser expert em GQM), e de oferecer suporte as tarefas de medição.
 
 ## 2.2 Definição
 
-A fase de definição caracteriza-se por ser um dos processos mais críticos dentro da medição. É nesta fase que os objetivos estratégicos de medição são definidos e descritos. Como resultado dessa fase, obtém-se o plano GQM. Uma representação do processo de definição pode ser visualizado no seguinte diagrama. 
+A fase de definição caracteriza-se por ser um dos processos mais críticos dentro da medição. É nesta fase que os objetivos estratégicos de medição são definidos e descritos. Como resultado dessa fase, obtém-se o plano GQM. Uma representação do processo de definição pode ser visualizado no seguinte diagrama.
 
 [[/images/processo_definicao.png|Processo Definição]]
 
@@ -67,19 +69,19 @@ Assim que o plano de medição for estabelecido, a fase de coleta de dados está
 
 * Realizar treinamento e preparações: Afim de realizar a execução da coleta, será necessário antes realizar o treinamento da equipe responsável por realizar a coleta dos dados, além de realizar sessões de coletas de teste. Tais atividades são necessárias pois garantem que a coleta possa ser feita com o mínimo de chances de que erros humanos possam afetar a coleta final.
 
-* Realizar a coleta dos dados:  A etapa final do processo trata-se da execução da coleta de dados em si. 
+* Realizar a coleta dos dados:  A etapa final do processo trata-se da execução da coleta de dados em si.
 
 ## 2.4 Interpretação
 
-Nesta fase busca-se analisar e interpretar os dados coletados na fase anterior com a intenção de obter as respostas as questões estabelecidas na fase de Definição.  Os dados obtidos serão discutidos em sessões de _feedback_, e como resultado deverá ser gerado um relatório contendo a análise dos dados além das conclusões obtidas durante a sessão. 
+Nesta fase busca-se analisar e interpretar os dados coletados na fase anterior com a intenção de obter as respostas as questões estabelecidas na fase de Definição.  Os dados obtidos serão discutidos em sessões de _feedback_, e como resultado deverá ser gerado um relatório contendo a análise dos dados além das conclusões obtidas durante a sessão.
 
 [[/images/processo_interpretacao.png|Processo de interpretação]]
 
-* Prepara sessões de feedback:  Nesta etapa, os dados coletados devem ser organizados e representados por meio de gráficos com a finalidade de gerar apresentações que serão usados durante as sessões de feedback.  
+* Prepara sessões de feedback:  Nesta etapa, os dados coletados devem ser organizados e representados por meio de gráficos com a finalidade de gerar apresentações que serão usados durante as sessões de feedback.
 
-* Executar sessões de feedback: As sessões de feedback deverão ser feitas com o objetivo de discutir, analisar e gerar conclusões a cerca dos dados coletados. O explanamento dos dados deve ser direcionado a responder as questões definidas no modelo GQM. 
+* Executar sessões de feedback: As sessões de feedback deverão ser feitas com o objetivo de discutir, analisar e gerar conclusões a cerca dos dados coletados. O explanamento dos dados deve ser direcionado a responder as questões definidas no modelo GQM.
 
-* Gerar relatórios : Como resultado das sessões, relatórios devem ser feitos. Tais relatórios deverão conter as análises, discussões e as conclusões feitas. 
+* Gerar relatórios : Como resultado das sessões, relatórios devem ser feitos. Tais relatórios deverão conter as análises, discussões e as conclusões feitas.
 
 
 
