@@ -10,7 +10,11 @@
 # 1. Introdução
 
 <p align="justify">
-O presente documento tem a finalidade de estabelecer as diretrizes que deverão ser seguidas para a execução do processo de medição do SISTEMA SIGS. O processo geral foi divido em quatro subprocessos e descritos em cada uma de suas sessões.
+O SIGS é um projeto de um website para UnB (Universidade de Brasília). O projeto tem como finalidade facilitar e automatizar o processo de alocação de salas da universidade pelos funcionários da prefeitura, coordenadores e demais interessados.
+
+Este sistema é desenvolvido por graduandos da Universidade de Brasília, do curso de Bacharelado em Engenharia de Software. O projeto é a consolidação de ideias de professores, coordenadores, decanos e da comunidade acadêmica visando o desenvolvimento das áreas envolvidas.
+
+O presente documento tem a finalidade de estabelecer as diretrizes que deverão ser seguidas para a execução do processo de medição do SISTEMA SIGS. O processo geral foi divido em quatro subprocessos e descritos nas sessões abaixo.
 </p>
 
 ## 1.1 Processo de medição
