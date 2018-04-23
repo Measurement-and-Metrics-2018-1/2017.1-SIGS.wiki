@@ -5,7 +5,7 @@
 | **22/04/2018** | 0.1 | Elaboração do Documento | Francisco Wallacy Coutinho Braz |
 |**23/04/2018**| 0.2 | Fases de planejamento e definição adicionados | Francisco Wallacy Coutinho Braz |
 |**23/04/2018**| 0.3 | Fases de coleta e interpretação adicionados | Francisco Wallacy Coutinho Braz |
-|**24/04/2018**| 0.4 | Revisão do documento | Gabriel Ziegler |
+|**23/04/2018**| 0.4 | Revisão do documento | Gabriel Ziegler |
 
 # 1. Introdução
 
