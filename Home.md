@@ -10,8 +10,8 @@
 
 ## Equipe de Medição e Análise
 
-| Nome |  Disciplina  |  E-mail  |   Github  |  
-|---|:---:|---|--- |
+| Nome |  Disciplina  |  Github  |  
+|---|:---:|---|
 |Gabriel Gomes Ziegler|gabrielziegler3@gmail.com|[@gabrielziegler3](https://github.com/gabrielziegler3)|
 |Thiago Ferreira|thiagoiferreira@outlook.com|[@TPFChaos](https://github.com/TPFChaos)|
 |Bruno Matias Casas |brunomatiascasas@hotmail.com|[@Matias0422](https://github.com/Matias0422)|  
