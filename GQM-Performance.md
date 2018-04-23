@@ -10,6 +10,8 @@
 | **22/04/2018** | 0.6 | Métrica M.1.3.1 | Gabriel Ziegler |
 | **22/04/2018** | 0.7 | Hipótese Q.1.2 | Bruno Matias Casas |
 | **23/04/2018** | 0.8 | Revisão, Métrica M.1.2.2 e Hipótese 1.2.2 | Gabriel Ziegler |
+| **23/04/2018** | 0.9 | Ferramentas de mémoria | Gabriel Ziegler|
+
 
 # GQM (_Goal, Question, Metric_)
 
@@ -83,11 +85,16 @@ Essa seção descreve as métricas que serão aplicadas ao projeto como padrão 
 |**Providências**| Caso X seja próximo ao valor alocado para determinada tarefa, um valor acima da metade, deve-se tomar providencias para otimizar o espaço de memória alocado e depois executar a medição novamente. |
 ***
 
-### Tecnologias de utilização de memória
+### Ferramentas de utilização de memória
 
 1. [Sensu-plugins](https://github.com/sensu-plugins/sensu-plugins-memory-checks)
+Sensu-plugins ...
+
 2. [Benchmark Memory](https://github.com/michaelherold/benchmark-memory)
+Benchmark Memory...
+
 3. [Memory Profiler](https://github.com/SamSaffron/memory_profiler)
+Memory Profiler...
 
 ***
 
