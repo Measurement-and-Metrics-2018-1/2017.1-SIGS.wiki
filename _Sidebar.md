@@ -74,7 +74,7 @@
 * [Gerenciamento de Custos](Plano-de-Gerenciamento-de-Custo)
   * [Relatório de Custos](Relatorio-de-Custos)
 * [Plano GQM](Plano-GQM)
-* Medição e análise
+* **Medição e análise**
   * [Cronograma](Cronograma)
   * [Processo de medição](Processo-de-medição)
   * [GQM - Usabilidade](GQM-Usabilidade)
