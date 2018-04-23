@@ -2,7 +2,8 @@
 
 | Data | Versão | Descrição | Autor(es) |
 | :---: | :---: | --- | :---: |
-| **14/04/2018** | 0.1 | Elaboração do Documento | Francisco Wallacy Coutinho Braz |
+| **22/04/2018** | 0.1 | Elaboração do Documento | Francisco Wallacy Coutinho Braz | 
+|**23/04/2018**| 0.2 | Fases de planejamento e definição adicionados | Francisco Wallacy Coutinho Braz |
 
 
 # Processo de medição
@@ -25,7 +26,36 @@ A fase de definição caracteriza-se por ser um dos processos mais críticos den
 
 [[/images/processo_definicao.png|Processo Definição]]
 
-* Definir objetivos de medição
+* Definir objetivos de medição : Nesta etapa, são definidos os objetivos de medição. Tais objetivos devem ser derivados dos objetivos de aprimoramento definidos na fase de planejamento. O objetivo deve seguir o seguinte modelo.
+
+|Caracteristica| Exemplo |
+|:------------|:----------------------------------|
+|Analisar| O objeto sobre medição|
+|Com o propósito de | Entender, controlar ou melhorar o objeto|
+|Com respeito a | O foco de qualidade do objeto que a medição se concentra|
+| Do ponto de vista de | Das pessoas que medem o objeto |
+| No contexto de | O ambiente que a medição acontece |
+
+* Revisão de objetivos: Ao final da etapa de definição dos objetivos de aprimoramento, será feito uma revisão buscando verificar se os objetivos foram definidos de acordo com as necessidades dos envolvidos.
+
+* Selecionar modelos:  Durante esta etapa, modelos que descrevem o dado objeto dentro do contexto adotado deverão ser selecionados. Tais modelos irão dar suporte para as etapas seguintes.
+
+* Revisão de modelos: Assim como os objetivos, os modelos deverão também ser revisados a fim de garantir que os mesmos encontram-se completos e adequados ao contexto da medição.
+
+* Definir questões: Baseado nos modelos do objeto selecionados na etapa anterior, busca-se elaborar questões que caracterizem o objeto de medição segundo o aspecto que deseja-se melhoramento sobre o respectivo ponto de vista.
+
+* Revisão de questões: Ao final da etapa de definição de questões deverá existir uma revisão com o objetivo de verificar se as questões se encontram completas e corretas.
+
+* Definir métricas: Como última etapa deste processo, métricas devem ser selecionadas e definidas a fim de prover as respostas necessárias para a resolução das questões formuladas na etapa anterior.
+
+* Revisão das métricas: As métricas deverão ser verificadas a fim de checar se estão completas, ou seja, fornecem todos os dados necessários para responder todas as questões estabelecidas, além de consistentes.
+
+
+
+
+
+
+
 
 
  
