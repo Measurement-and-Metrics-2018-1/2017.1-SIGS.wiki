@@ -8,6 +8,8 @@
 | **07/04/2017** | 1.3 | Revisão | Vinícius Carvalho |
 | **17/04/2017** | 1.4 | Alteração da rastreabilidade GQM | Vinícius Carvalho |
 
+***
+
 # GQM (_Goal, Question, Metric_)
 
 ## OBJETIVOS ESTRATÉGICOS
@@ -37,6 +39,8 @@ durante o processo e a revisão do plano GQM representando uma visão simplifica
 |:---:|:---:|
 |**Foco na qualidade** <br/> **- Q.1.1** O produto apresenta uma boa manutenibilidade? <br/>|**Fatores de variação** <br/> - A produtividade não atender a expectativa; <br/> - Conhecimento da equipe limitado;|
 |**Hipótese de baseline** <br/> - 30% de cobertura de teste até a primeira _release_; <br/> - 90% de cobertura de teste até a segunda _release_;|**Impacto das hipóteses de _baseline_**<br/> - Baixa qualidade do produto de _softwar_e;<br/> - Baixa manutenibilidade.|
+
+***
 
 ## MÉTRICAS
 
@@ -110,8 +114,12 @@ durante o processo e a revisão do plano GQM representando uma visão simplifica
 |**Análise e indicadores**| A ferramenta _Brakeman_ oferece as seguintes diretrizes:<br/><br/> **Alto**: Muito provável que a entrada do usuário seja usada de forma insegura. <br/> **Médio**:Uso inseguro de uma variável, podendo ou não ser entrada do usuário. <br/>**Fraca**:Normalmente significa que a entrada do usuário foi indiretamente usada de uma maneira potencialmente insegura. <br/><br/> O considerado ideal para este projeto é o indicador **Alta**. |
 |**Providências**| Mitigação de vulnerabilidades.|
 
+***
+
 ## INDICADORES
+
 ---------------------------------
+
 |Indicador|I.1 - Turbulência |
 |---|---|
 |**Objetivo**| Verificar partes de código que necessitam de refatoração.|
