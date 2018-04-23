@@ -91,3 +91,4 @@ Nesta fase busca-se analisar e interpretar os dados coletados na fase anterior c
 
 1. Basili, Victor; Gianluigi Caldiera; H. Dieter Rombach (1994). "The Goal Question Metric Approach".
 2. Solingen, Rini van; Berghout, Egon(1999). "The Goal/Question/Metric Method: a practial guide for quality improvement of sotware development".
+3. [ISO/IEC WD 25023.](https://www.iso.org/standard/35747.html)
