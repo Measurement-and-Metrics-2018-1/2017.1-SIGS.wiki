@@ -25,6 +25,9 @@
 
 ### 23 de Abril
 
+* Documentos GQM de usabilidade - Gabriel Ziegler, Carlos Aragon, Bruno Mathias, Thiago Ferreira - **90%**
+* Documentos GQM de performance - Gabriel Ziegler, Carlos Aragon, Bruno Mathias, Thiago Ferreira - **90%**
+* Levantar ferramentas de análise das métricas levantadas - Gabriel Ziegler, Bruno Mathias - **30%**
 * Revisar documentos - Gabriel Ziegler - **60%**
 * Cronograma - Gabriel Ziegler - **80%**
 
