@@ -9,7 +9,7 @@
 | **22/04/2018** | 0.5 | Métrica M.1.2.1 | Bruno Matias Casas |
 | **22/04/2018** | 0.6 | Métrica M.1.3.1 | Gabriel Ziegler |
 | **22/04/2018** | 0.7 | Hipótese Q.1.2 | Bruno Matias Casas |
-| **23/04/2018** | 0.8 | Revisão e Métrica M.1.2.2 | Gabriel Ziegler |
+| **23/04/2018** | 0.8 | Revisão, Métrica M.1.2.2 e Hipótese 1.2.2 | Gabriel Ziegler |
 
 # GQM (_Goal, Question, Metric_)
 
@@ -41,6 +41,7 @@ Dado que o sistema proposto deverá alocar turmas para a universidade de brasíl
 |**Q.1.3 :** Os limites máximos do sistema atendem aos requisitos? <br/>| -Hardware do servidor de hospedagem do sistema; <br/> -Limitações da linguagem de programação utilizada na construção do sistema|
 |**Hipóteses de BASELINE**|**Impactos nas hipóteses de Baseline**|
 |-A quantidade de memória alocada para cada recurso em sua maioria não é condizente | -Baixa Performance|
+|-O tempo de CPU utilizado para execução de processos é maior que o necessário | -Baixa Performance|
 |-O tempo de duração que o sistema leva desde iniciar um conjunto de tarefas até receber o primeira resposta é alto | -Baixa Performance|
 |-O número de requisições que podem ser processadas em um intervalo de tempo é baixo | -Baixa Performance|
 
