@@ -16,4 +16,5 @@ O SIGS é um projeto de um website para UnB (Universidade de Brasília). O proje
 <p align='justify'> Os pontos vistos como críticos pelo grupo são a usabilidade e a performance. </p><p align='justify'>A usabilidade justificados pela necessidade de o sistema ser amigável a pessoas com diferentes aptidões e familiaridade com softwares .</p>
 <p align='justify'>A performance se justifica pela necessidade de que dado o contexto as atividades realizadas pelo software devem ser mais rápidas e eficientes do que a forma como eram executadas antes de sua utilização.</p>
 # 2. Referencial Teórico
-<p align='justify'></p>
+<p align='justify'>
+</p>
