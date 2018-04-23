@@ -10,7 +10,7 @@
 # 1. Introdução
 
 <p align="justify">
-O presente documento tem a finalidade de estabelecer as diretrizes que deverão ser seguidas para a execução do processo de medição do SISTEMA SIGS. O processo geral foi divido em quatro subprocessos e descritos em cada uma de suas sessões.
+O presente documento tem a finalidade de estabelecer as diretrizes que deverão ser seguidas para a execução do processo de medição do SISTEMA SIGS. O processo geral foi divido em quatro subprocessos e descritos nas sessões abaixo.
 </p>
 
 ## 1.1 Processo de medição
