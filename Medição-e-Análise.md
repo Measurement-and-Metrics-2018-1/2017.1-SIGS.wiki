@@ -1,0 +1,17 @@
+## Equipe de Medição e Análise
+
+| Nome |  Disciplina  |  Github  |  
+|---|:---:|---|
+|Gabriel Gomes Ziegler|gabrielziegler3@gmail.com|[@gabrielziegler3](https://github.com/gabrielziegler3)|
+|Thiago Ferreira|thiagoiferreira@outlook.com|[@TPFChaos](https://github.com/TPFChaos)|
+|Bruno Matias Casas |brunomatiascasas@hotmail.com|[@Matias0422](https://github.com/Matias0422)|  
+|Carlos Enrique Rodrigues Aragon|carlosaragon3@hotmail.com|[@carlosaragon](https://github.com/carlosaragon)| 
+|Francisco Wallacy Coutinho Braz|z.wallacy@gmail.com|[@wallacybraz](https://github.com/wallacybraz)|
+
+# 1. Introdução
+<p align="justify">
+O SIGS é um projeto de um website para UnB (Universidade de Brasília). O projeto tem como finalidade facilitar e automatizar o processo de alocação de salas da universidade pelos funcionários da prefeitura, coordenadores e demais interessados.</p>
+<p align='justify'>Este sistema é desenvolvido por graduandos da Universidade de Brasília, do curso de Bacharelado em Engenharia de Software. O projeto é a consolidação de ideias de professores, coordenadores, decanos e da comunidade acadêmica visando o desenvolvimento das áreas envolvidas.</p>
+<p align='justify'> A escolha deste projeto como objeto de análise para o trabalho de medição se justifica quando vamos mais a fundo no que o sistema se propõe. O SIGS tem a pretensão de   inovar e automatizar o processo de alocação de salas dentro da Universidade de Brasília .  O grupo acredita que para que sua implantação seja justificada e tenha sucesso deve-se garantir alguns quesitos em relação ao funcionamento do mesmo.</p>
+<p align='justify'> Os pontos vistos como críticos pelo grupo são a usabilidade e a performance. </p><p align='justify'>A usabilidade justificados pela necessidade de o sistema ser amigável a pessoas com diferentes aptidões e familiaridade com softwares .</p>
+<p align='justify'>A performance se justifica pela necessidade de que dado o contexto as atividades realizadas pelo software devem ser mais rápidas e eficientes do que a forma como eram executadas antes de sua utilização.</p>
