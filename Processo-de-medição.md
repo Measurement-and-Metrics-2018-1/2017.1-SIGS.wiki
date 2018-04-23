@@ -18,7 +18,7 @@ O presente documento tem a finalidade de estabelecer as diretrizes que deverão 
 <p align="justify">
 O processo de medição para o presente projeto foi desenvolvido tendo como base a abordagem GQM(Basili,1994) . A priori projetou-se um processo majoritário abrangendo todas as fases especificas por (Solingin,1999), sendo elas: Planejamento, Definição, Coleta de dados e interpretação. Tal processo pode ser visualizado no diagrama a seguir.
 
-[[/images/processo_geral.png]Processo Geral]
+[[/images/processo_geral.png|Processo Geral]]
 </p>
 
 # 2. Fases do processo
