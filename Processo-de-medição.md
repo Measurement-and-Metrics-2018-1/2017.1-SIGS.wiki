@@ -50,8 +50,18 @@ A fase de definição caracteriza-se por ser um dos processos mais críticos den
 
 * Revisão das métricas: As métricas deverão ser verificadas a fim de checar se estão completas, ou seja, fornecem todos os dados necessários para responder todas as questões estabelecidas, além de consistentes.
 
+### Coleta de dados
+
+Assim que o plano de medição for estabelecido, a fase de coleta de dados está pronta para ser iniciada. Ao projetar esta fase, deve-se ter atenção especial ao planejamento e métodos da coleta, pois erros ocorridos durante a execução podem afetar a qualidade do resultado final do processo. A Coleta é também descrita em termos de fases menores como mostra o seguinte diagrama.
+
+[[/images/processo_coleta.png|Processo de coleta]]
 
 
+* Definir mecanismos mecanismos e formas de coleta de dados: Nesta etapa deve-se decidir quais serão as formas que os dados vão ser coletados. Podem ser manuais, tais como um formulário, ou eletrônicos. Além disso, é nesta etapa que os respectivos mecanismos e ferramentas de coletas são selecionados.
+
+* Realizar treinamento e preparações: Afim de realizar a execução da coleta, será necessário antes realizar o treinamento da equipe responsável por realizar a coleta dos dados, além de realizar sessões de coletas de teste. Tais atividades são necessárias pois garantem que a coleta possa ser feita com o mínimo de chances de que erros humanos possam afetar a coleta final.
+
+* Realizar a coleta dos dados: 
 
 
 
