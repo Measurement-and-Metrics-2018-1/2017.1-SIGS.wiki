@@ -73,11 +73,12 @@
   *  [Folha de Estilo](Folha-de-Estilo)
 * [Gerenciamento de Custos](Plano-de-Gerenciamento-de-Custo)
   * [Relatório de Custos](Relatorio-de-Custos)
-* [Gerenciamento de Qualidade](Plano-de-Gerenciamento-de-Qualidade)
-  *  [Processo de medição]
+* Medição e análise
+  *  [Processo de medição](Processo-de-medição)
   *  [Plano GQM](Plano-GQM)
   *  [GQM - Usabilidade](GQM-Usabilidade)
-  *  [GQM - Perfomance](GQM-Performance)
+  *  [GQM - Performance](GQM-Performance)
+* [Gerenciamento de Qualidade](Plano-de-Gerenciamento-de-Qualidade)
 * [Gerenciamento das Partes Interessadas](Plano-de-Gerenciamento-de-Partes-Interessadas)
 * [Gerenciamento de Recursos Humanos](Plano-de-Gerenciamento-de-Recursos-Humanos)
   *  [Plano de Treinamento](Plano-de-Treinamento)
