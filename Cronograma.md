@@ -2,27 +2,31 @@
 
 | Data | Versão | Descrição | Autor(es) |
 | :---: | :---: | --- | :---: |
-| **23/04/2018** | 1.0 | Elaboração do Documento | Gabriel Ziegler |
+| **23/04/2018** | 0.1 | Elaboração do Documento | Gabriel Ziegler |
+| **23/04/2018** | 0.2 | Documento com responáveis e percentual de execução | Gabriel Ziegler |
 
 ## 2018
 
 ### 14 e 15 Abril
 
-* Definir o processo de medição que será utilizado
-* Iniciar documento GQM de usabilidade
-* Iniciar documento GQM de performance
-* Levantar métricas a serem utilizadas nos GQMs
+* Definir o processo de medição que será utilizado - Francisco Wallacy - **0%**
+* GQM de usabilidade - Gabriel Ziegler, Carlos Aragon, Bruno Mathias, Thiago Ferreira - **20%**
+* GQM de performance - Gabriel Ziegler, Carlos Aragon, Bruno Mathias, Thiago Ferreira - **20%**
+* Levantar métricas a serem utilizadas nos GQMs - Gabriel Ziegler, Carlos Aragon, Bruno Mathias, Thiago Ferreira - **40%**
 
 ### 21 e 22 de Abril
 
-* Finalizar documento de processo de medição
-* Finalizar todas métricas levantadas
-* Finalizar documentos GQM de usabilidade
-* Finalizar documentos GQM de performance
+* Documento de processo de medição - Francisco Wallacy - **100%**
+* Métricas levantadas - Gabriel Ziegler, Carlos Aragon, Bruno Mathias, Thiago Ferreira - **100%**
+* Documentos GQM de usabilidade - Gabriel Ziegler, Carlos Aragon, Bruno Mathias, Thiago Ferreira - **80%**
+* Documentos GQM de performance - Gabriel Ziegler, Carlos Aragon, Bruno Mathias, Thiago Ferreira - **80%**
+* Levantar ferramentas de análise das métricas levantadas - Gabriel Ziegler, Bruno Mathias - **10%**
+* Cronograma - Gabriel Ziegler - **0%**
 
 ### 23 de Abril
 
-* Revisar documentos
+* Revisar documentos - Gabriel Ziegler - **60%**
+* Cronograma - Gabriel Ziegler - **80%**
 
 ### 24 de Abril
 
