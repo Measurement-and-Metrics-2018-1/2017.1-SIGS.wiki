@@ -11,7 +11,7 @@
 * Definir o processo de medição que será utilizado
 * Iniciar documento GQM de usabilidade
 * Iniciar documento GQM de performance
-* Levantar métricas a serem utilizadas
+* Levantar métricas a serem utilizadas nos GQMs
 
 ### 21 e 22 de Abril
 

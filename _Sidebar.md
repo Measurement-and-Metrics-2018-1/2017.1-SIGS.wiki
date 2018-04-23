@@ -73,10 +73,10 @@
   * [Folha de Estilo](Folha-de-Estilo)
 * [Gerenciamento de Custos](Plano-de-Gerenciamento-de-Custo)
   * [Relatório de Custos](Relatorio-de-Custos)
+* [Plano GQM](Plano-GQM)
 * Medição e análise
   * [Cronograma](Cronograma)
   * [Processo de medição](Processo-de-medição)
-  * [Plano GQM](Plano-GQM)
   * [GQM - Usabilidade](GQM-Usabilidade)
   * [GQM - Performance](GQM-Performance)
 * [Gerenciamento de Qualidade](Plano-de-Gerenciamento-de-Qualidade)
