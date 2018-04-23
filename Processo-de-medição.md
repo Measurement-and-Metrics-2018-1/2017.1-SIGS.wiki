@@ -5,6 +5,7 @@
 | **22/04/2018** | 0.1 | Elaboração do Documento | Francisco Wallacy Coutinho Braz |
 |**23/04/2018**| 0.2 | Fases de planejamento e definição adicionados | Francisco Wallacy Coutinho Braz |
 |**23/04/2018**| 0.3 | Fases de coleta e interpretação adicionados | Francisco Wallacy Coutinho Braz |
+|**24/04/2018**| 0.4 | Revisão do documento | Gabriel Ziegler |
 
 # 1. Introdução
 
@@ -12,12 +13,12 @@
 O presente documento tem a finalidade de estabelecer as diretrizes que deverão ser seguidas para a execução do processo de medição do SISTEMA SIGS. O processo geral foi divido em quatro subprocessos e descritos em cada uma de suas sessões.
 </p>
 
-### 1.1 Processo de medição
+## 1.1 Processo de medição
 
 <p align="justify">
 O processo de medição para o presente projeto foi desenvolvido tendo como base a abordagem GQM(Basili,1994) . A priori projetou-se um processo majoritário abrangendo todas as fases especificas por (Solingin,1999), sendo elas: Planejamento, Definição, Coleta de dados e interpretação. Tal processo pode ser visualizado no diagrama a seguir.
 
-![Processo Geral](/images/processo_geral.png)
+[[/images/processo_geral.png]Processo Geral]
 </p>
 
 # 2. Fases do processo
