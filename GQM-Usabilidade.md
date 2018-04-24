@@ -67,7 +67,7 @@ o objetivo.</p>
 Essa seção descreve as métricas que serão aplicadas ao projeto como padrão de qualidade.<br/>Para cada métrica será dada uma descrição do que é a métrica, seus respectivos indicadores interpretativos, os resultados esperados para o projeto e as melhorias propostas para reverter quadros desfavoráveis, isto é, possíveis medidas que a equipe deve tomar para obter índices positivos quando estes estiverem comprometidos.
 </p>
 
-![alt=diagrama-gqm](GQM-Usabilidade.png)
+![diagrama-gqm](images/GQM-Usabilidade.jpg)
 
 ***
 
