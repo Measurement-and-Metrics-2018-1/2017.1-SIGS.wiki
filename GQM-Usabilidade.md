@@ -109,20 +109,7 @@ Essa seção descreve as métricas que serão aplicadas ao projeto como padrão 
 
 ***
 
-|Métrica|M.1.3.1 - Operabilidade do sistema|
-|---|---|
-|**Objetivo da Medição**|Garantir que o _software_ tenha boa operabilidade|
-|**Descrição**|Em que proporção de condição de erros, o usuário propoẽ a ação de recuperação adequada?|
-|**Fórmula**|A = Numéro de condições de erros para qual o usuário propoẽ a ação de recuperação adequada<br>Número de condições de erro testada<br>X=A/B|
-|**Escala da Medição**|Racional|
-|**Coleta**|Responsável: Equipe de gerência e usuário.<br>Periodicidade ou Evento: A cada iteração.|
-|**Procedimentos**|Será colocado um usário em frente as condições de erro, será tomada as respostas dele com relação aos erros e será coletado a quantidade de erros totais|
-|**Análise**|Quanto maior o X, melhor o resultado|
-|**Providências**|Será analisada a capacidade de recuperação com relação aos erros apresentados no sistema por parte do usuário, dependendo do resultado, o sistema terá que ser reestruturado, ou de forma a impossibilitar os erros ou tornar mais intuitivo a recuperação.|
-
-***
-
-|Métrica|M.1.3.2 - Clareza de mensagem|
+|Métrica|M.1.3.1 - Clareza de mensagem|
 |---|---|
 |**Objetivo da Medição**|Medir a facilidade de assimilação das mensagens do sistema|
 |**Descrição**|Quão facilmente podem mensagem de um sistema serem assimiladas?|
@@ -135,7 +122,7 @@ Essa seção descreve as métricas que serão aplicadas ao projeto como padrão 
 
 ***
 
-|Métrica|M.1.3.3 - Possibilidade de customização|
+|Métrica|M.1.3.2 - Possibilidade de customização|
 |---|---|
 |**Objetivo da Medição**|Medir capacidade de customização de funcionalidades|
 |**Descrição**|Quantas Funções e operações procedurais pode um usuário, customizar para sua preferência?|
@@ -148,7 +135,7 @@ Essa seção descreve as métricas que serão aplicadas ao projeto como padrão 
 
 ***
 
-|Métrica|M.1.3.4 - Consistência Operacional|
+|Métrica|M.1.3.3 - Consistência Operacional|
 |---|---|
 |**Objetivo da Medição**|Medir a consistência de execução de operações similares|
 |**Descrição**|O quão consistente, é a  execução de operações similares?|
