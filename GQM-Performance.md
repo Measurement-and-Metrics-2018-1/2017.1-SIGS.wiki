@@ -55,6 +55,8 @@ Dado que o sistema proposto deverá alocar turmas para a universidade de brasíl
 Essa seção descreve as métricas que serão aplicadas ao projeto como padrão de qualidade.<br/>Para cada métrica será dada uma descrição do que é a métrica, seus respectivos indicadores interpretativos, os resultados esperados para o projeto e as melhorias propostas para reverter quadros desfavoráveis, isto é, possíveis medidas que a equipe deve tomar para obter índices positivos quando estes estiverem comprometidos.
 </p>
 
+[https://github.com/Measurement-and-Metrics-2018-1/2017.1-SIGS/images/GQM-Performace.png]
+
 ***
 
 |Métrica|M.1.1.1 - Tempo de resposta|
