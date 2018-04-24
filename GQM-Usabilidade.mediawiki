@@ -67,7 +67,7 @@ o objetivo.</p>
 Essa seção descreve as métricas que serão aplicadas ao projeto como padrão de qualidade.<br/>Para cada métrica será dada uma descrição do que é a métrica, seus respectivos indicadores interpretativos, os resultados esperados para o projeto e as melhorias propostas para reverter quadros desfavoráveis, isto é, possíveis medidas que a equipe deve tomar para obter índices positivos quando estes estiverem comprometidos.
 </p>
 
-![Diagrama GQM](https://github.com/Measurement-and-Metrics-2018-1/2017.1-SIGS/wiki/GQM-Usabilidade/images/GQM-Usabilidade.png)
+(https://github.com/Measurement-and-Metrics-2018-1/2017.1-SIGS/wiki/GQM-Usabilidade/images/GQM-Usabilidade.png)
 
 ***
 
