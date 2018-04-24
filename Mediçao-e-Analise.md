@@ -30,7 +30,7 @@ O paradigma primordialmente concebido por Victor Basili e Weiss que tem sua orie
 ## ISO/IEC 25023:2016:
 <p align='justify'>
 A norma que define medidas de qualidade para avaliar quantitativamente a qualidade do sistema e do software em termos de características e subcaracterísticas definidas na ISO / IEC 25010. Que consiste em:</p>
-<p align='justify'>- Um conjunto básico de medidas de qualidade para cada característica e subcaracterística apresentada na ISO / ISEC 25010;</p>
-<p align='justify'>- Uma explicação de como aplicar medidas de qualidade de produtos e sistemas de software.</p>
+<p align='justify'>* Um conjunto básico de medidas de qualidade para cada característica e subcaracterística apresentada na ISO / ISEC 25010;</p>
+<p align='justify'>* Uma explicação de como aplicar medidas de qualidade de produtos e sistemas de software.</p>
 <p align='justify'>Porém não atribui faixas de valores das medidas a níveis nominais ou a graus de conformidade, porque esses valores são definidos com base na natureza do sistema, produto ou parte do produto e, dependendo de fatores como categoria do software, nível de integridade e necessidades dos usuários. Alguns atributos podem ter um intervalo desejável de valores, o que não depende de necessidades específicas do usuário, mas depende de fatores genéricos; por exemplo, fatores cognitivos humanos. Visto que as medidas de qualidade propostas destinam-se principalmente a ser usadas para garantia de qualidade e melhoria de produtos de sistema e software durante ou após o processo de ciclo de vida de desenvolvimento.
 </p>
