@@ -20,14 +20,16 @@
 * Métricas levantadas - Gabriel Ziegler, Carlos Aragon, Bruno Matias, Thiago Ferreira - **100%**
 * Documentos GQM de usabilidade - Gabriel Ziegler, Carlos Aragon, Bruno Matias, Thiago Ferreira - **80%**
 * Documentos GQM de performance - Gabriel Ziegler, Carlos Aragon, Bruno Matias, Thiago Ferreira - **80%**
-* Levantar ferramentas de análise das métricas levantadas - Gabriel Ziegler, Bruno Matias - **10%**
+* Levantar ferramentas de análise de usabilidade - Francisco Wallacy, Bruno Matias - **10%**
+* Levantar ferramentas de análise de performance - Gabriel Ziegler - **10%**
 * Cronograma - Gabriel Ziegler - **0%**
 
 ### 23 de Abril
 
 * Documentos GQM de usabilidade - Gabriel Ziegler, Carlos Aragon, Bruno Matias, Thiago Ferreira - **90%**
 * Documentos GQM de performance - Gabriel Ziegler, Carlos Aragon, Bruno Matias, Thiago Ferreira - **90%**
-* Levantar ferramentas de análise das métricas levantadas - Gabriel Ziegler, Bruno Matias, Francisco Wallacy - **30%**
+* Levantar ferramentas de análise de usabilidade - Francisco Wallacy, Bruno Matias - **30%**
+* Levantar ferramentas de análise de performance - Gabriel Ziegler - **50%**
 * Revisar documentos - Gabriel Ziegler, Carlos Aragon - **60%**
 * Cronograma - Gabriel Ziegler - **100%**
 
