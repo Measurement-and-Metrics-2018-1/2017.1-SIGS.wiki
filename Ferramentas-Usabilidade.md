@@ -3,6 +3,7 @@
 | Data | Versão | Descrição | Autor(es) |
 | :---: | :---: | --- | :---: |
 | **23/04/2018** | 0.1 | V1 | Bruno Matias Casas e Francisco Wallacy |
+| **24/04/2018** | 1.0 | Revisão | Carlos Aragon |
 
 ## Ferramentas
 
