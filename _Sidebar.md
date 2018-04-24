@@ -89,7 +89,8 @@
   * [GQM - Usabilidade](GQM-Usabilidade)
   * [Ferramentas - Usabilidade](Ferramentas-Usabilidade)
   * [GQM - Performance](GQM-Performance)
-
+  * [Ferramentas - Performance](Ferramentas-Performance)
+  
 #### Desenvolvimento do _Software_
 * [Documento de Visão](Documento-de-Vis%C3%A3o)
 * [Documento de Arquitetura](Documento-de-Arquitetura)
