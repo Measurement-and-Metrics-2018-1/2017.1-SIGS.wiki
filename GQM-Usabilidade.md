@@ -114,10 +114,10 @@ Essa seção descreve as métricas que serão aplicadas ao projeto como padrão 
 |---|---|
 |**Objetivo da Medição**|Medir a facilidade de assimilação das mensagens do sistema|
 |**Descrição**|Quão facilmente podem mensagem de um sistema serem assimiladas?|
-|**Fórmula**|A= número de mensagens que assimiladas<br>B = Número total de mensagens implementadas<br>X = A/B|
+|**Fórmula**|A= número de mensagens assimiladas<br>B = Número total de mensagens implementadas<br>X = A/B|
 |**Escala da Medição**|Racional|
 |**Coleta**|Responsável: Equipe de gerência.<br>Periodicidade ou Evento: A cada iteração.|
-|**Procedimentos**|Avaliadores levantam a quantidade de mensagens compreendidas pela equipe, do total de mensagens enviadas pelo software|
+|**Procedimentos**|Avaliadores levantam a quantidade de mensagens compreendidas, do total de mensagens enviadas pelo software|
 |**Análise**|Quanto mais próximo X estiver de 1 melhor.|
 |**Providências**|Caso X seja baixo, há necessidade de reavaliação e reconstrução das mensagens enviadas pelo o sistema, para melhoria da usabilidade do sistema|
 
