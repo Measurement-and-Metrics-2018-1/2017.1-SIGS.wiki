@@ -74,11 +74,6 @@
 * [Gerenciamento de Custos](Plano-de-Gerenciamento-de-Custo)
   * [Relatório de Custos](Relatorio-de-Custos)
 * [Plano GQM](Plano-GQM)
-* [Medição e análise](Mediçao-e-analise)
-  * [Cronograma](Cronograma)
-  * [Processo de medição](Processo-de-medição)
-  * [GQM - Usabilidade](GQM-Usabilidade)
-  * [GQM - Performance](GQM-Performance)
 * [Gerenciamento de Qualidade](Plano-de-Gerenciamento-de-Qualidade)
 * [Gerenciamento das Partes Interessadas](Plano-de-Gerenciamento-de-Partes-Interessadas)
 * [Gerenciamento de Recursos Humanos](Plano-de-Gerenciamento-de-Recursos-Humanos)
@@ -86,6 +81,13 @@
 * [Gerenciamento de Requisitos](Plano-de-Gerenciamento-de-Requisitos)
 * [Controle das Mudanças](controle-das-mudancas)
 * [Coleta Métricas](Execu%C3%A7%C3%A3o-do-Plano-de-Qualidade)
+
+#### Medição e Análise
+* [Medição e análise](Mediçao-e-analise)
+  * [Cronograma](Cronograma)
+  * [Processo de medição](Processo-de-medição)
+  * [GQM - Usabilidade](GQM-Usabilidade)
+  * [GQM - Performance](GQM-Performance)
 
 #### Desenvolvimento do _Software_
 * [Documento de Visão](Documento-de-Vis%C3%A3o)
@@ -103,3 +105,5 @@
 * [_Postmortem_](Postmortem)
 * [Release Notes](https://github.com/fga-gpp-mds/2017.1-SIGS/releases)
 * [Slide da Apresentação](apresentacao.pdf)
+
+
