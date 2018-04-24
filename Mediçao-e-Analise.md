@@ -20,8 +20,12 @@ O SIGS é um projeto de um website para UnB (Universidade de Brasília). O proje
 <p align='justify'>
 Com o propósito de estabelecer a base teórica em que esse trabalho será construído buscamos nos questionar sobre alguns pontos como: Quais as etapas de um processo de medição?Como definir o que será medido?</p>
 <p align='justify'>Na busca das respostas desses questionamentos, durante o decorrer deste trabalho, o grupo se baseou nos seguintes referenciais.</p>
+
+## Goal Question Metric (GQM):
 <p align='justify'>
-## Goal Question Metric (GQM): o paradigma primordialmente concebido por Victor Basili e Weiss com a ideia de derivar métricas de software a partir de perguntas e objetivos.</p>
+O paradigma primordialmente concebido por Victor Basili e Weiss com a ideia de derivar métricas de software a partir de perguntas e objetivos.</p>
+
+## ISO/IEC 25023:2016:
 <p align='justify'>
-## ISO/IEC 25023:2016: a norma que define medidas de qualidade para avaliar quantitativamente a qualidade do sistema e do software em termos de características e subcaracterísticas definidas na ISO / IEC 25010
+A norma que define medidas de qualidade para avaliar quantitativamente a qualidade do sistema e do software em termos de características e subcaracterísticas definidas na ISO / IEC 25010
 </p>
