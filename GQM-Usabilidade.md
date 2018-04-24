@@ -6,12 +6,14 @@
 | **15/04/2018** | 0.2 | Contextualização das Questões | Carlos Aragon |
 | **15/04/2018** | 0.3 | Contextualização das métricas | Gabriel Ziegler |
 | **15/04/2018** | 0.4 | Métrica M.1.1.5 | Bruno Matias Casas |
-| **22/04/2018** | 0.5 | Métricas M.1.4.1, M.1.5.1 | Gabriel Ziegler |
-| **22/04/2018** | 0.6 | Métricas M.1.2.1, M.1.6.1 e Ajeitar objetivo 1 | Bruno Matias Casas |
-| **22/04/2018** | 0.7 | Hipóteses e impactos de Baseline | Bruno Matias Casas |
-| **22/04/2018** | 0.8 | Métricas M.1.3.1, M.1.3.2, M.1.3.3, M.1.3.4 e Hipóteses de Baseline | Thiago Ferreira |
-| **22/04/2018** | 0.9 | Alterando procedimentos nas métricas | Bruno Matias Casas |
-| **22/04/2018** | 1.0 | Retirando métrica 1.3.1 | Bruno Matias Casas |
+| **22/04/2018** | 0.5 | Métricas M.1.1.1, M.1.1.2 | Carlos Aragon |
+| **22/04/2018** | 0.6 | Métricas M.1.4.1, M.1.5.1 | Gabriel Ziegler |
+| **22/04/2018** | 0.7 | Métricas M.1.2.1, M.1.6.1 e Ajeitar objetivo 1 | Bruno Matias Casas |
+| **22/04/2018** | 0.8 | Hipóteses e impactos de Baseline | Bruno Matias Casas |
+| **22/04/2018** | 0.9 | Métricas M.1.3.1, M.1.3.2, M.1.3.3, M.1.3.4 e Hipóteses de Baseline | Thiago Ferreira |
+| **22/04/2018** | 0.9.1 | Alterando procedimentos nas métricas | Bruno Matias Casas |
+| **22/04/2018** | 0.9.2 | Retirando métrica 1.3.1 | Bruno Matias Casas |
+| **24/04/2018** | 1.0 | Revisão e adição do diagrama GQM | Carlos Aragon |
 
 
 # GQM (_Goal, Question, Metric_)
