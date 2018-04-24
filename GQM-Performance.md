@@ -47,7 +47,6 @@ Dado que o sistema proposto deverá alocar turmas para a universidade de brasíl
 |-O tempo de duração que o sistema leva desde iniciar um conjunto de tarefas até receber o primeira resposta é alto | -Baixa Performance|
 |-O número de requisições que podem ser processadas em um intervalo de tempo é baixo | -Baixa Performance|
 
-
 ***
 
 ## MÉTRICAS
@@ -83,18 +82,6 @@ Essa seção descreve as métricas que serão aplicadas ao projeto como padrão 
 |**Procedimentos**| Verificar espaço total de memória utilizado e quanto de memória foi gasta para uma dada tarefa |
 |**Análise**| Quanto mais próximo X estiver de 1 melhor |
 |**Providências**| Caso X seja próximo ao valor alocado para determinada tarefa, um valor acima da metade, deve-se tomar providencias para otimizar o espaço de memória alocado e depois executar a medição novamente. |
-***
-
-### Ferramentas de utilização de memória
-
-1. [Sensu-plugins](https://github.com/sensu-plugins/sensu-plugins-memory-checks)
-Sensu-plugins ...
-
-2. [Benchmark Memory](https://github.com/michaelherold/benchmark-memory)
-Benchmark Memory...
-
-3. [Memory Profiler](https://github.com/SamSaffron/memory_profiler)
-Memory Profiler...
 
 ***
 
@@ -123,3 +110,9 @@ Memory Profiler...
 |**Procedimentos**|Executar máximo número de possível de uma requisição em um intervalo de tempo e pegar esse valor máximo|
 |**Análise**|Quanto maior X for, maior a capacidade do sistema de processar um grande número de requisições|
 |**Providências**|Checar o resultado da medição e se o sistema não possuir boa capacidade para lidar com o número de requisições que deveria lidar, mudar formas com que as requisições são processadas e/ou sistemas utilizados para processá-las e depois executar a medição novamente.|
+
+## Ferramentas para medição de performance
+
+### Ferramentas de utilização de memória
+
+1. [Memory Profiler](https://github.com/SamSaffron/memory_profiler):

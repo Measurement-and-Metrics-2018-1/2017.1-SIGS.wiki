@@ -29,7 +29,7 @@
 * Documentos GQM de usabilidade - Gabriel Ziegler, Carlos Aragon, Bruno Matias, Thiago Ferreira - **90%**
 * Documentos GQM de performance - Gabriel Ziegler, Carlos Aragon, Bruno Matias, Thiago Ferreira - **90%**
 * Levantar ferramentas de análise de usabilidade - Francisco Wallacy, Bruno Matias - **30%**
-* Levantar ferramentas de análise de performance - Gabriel Ziegler - **50%**
+* Levantar ferramentas de análise de performance - Gabriel Ziegler, Thiago Ferreira - **50%**
 * Revisar documentos - Gabriel Ziegler, Carlos Aragon - **60%**
 * Cronograma - Gabriel Ziegler - **100%**
 
