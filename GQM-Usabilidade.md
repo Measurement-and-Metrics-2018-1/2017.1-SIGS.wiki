@@ -103,7 +103,7 @@ Essa seção descreve as métricas que serão aplicadas ao projeto como padrão 
 |**Fórmula**|X = A/B|
 |**Escala da Medição**|Racional|
 |**Coleta**|Responsável: Equipe de gerência. Periodicidade ou Evento: A cada iteração.|
-|**Procedimentos**|Avaliadores selecionados, em um teste de usabilidade, descrevem as funções feitas e seu entendimento sobre, para a equipe de gerência, assim as descrições são analisadas.|
+|**Procedimentos**|Para cada avaliador selecionado é apresentado funcionalidades, e os avaliadores vão dizer se a descrição referente a função está correta para a equipe de gerenciamento analisar|
 |**Análise**|Quanto mais próximo X estiver de 1.0 melhor.|
 |**Providências**|Caso X seja um valor baixo, identifique as funções que foram menos compreendidas pelos avaliadores analisando suas descrições, melhore a descrição destas funções e aplique a métrica novamente.|
 
