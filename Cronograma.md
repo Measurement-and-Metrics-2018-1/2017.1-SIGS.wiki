@@ -4,6 +4,7 @@
 | :---: | :---: | --- | :---: |
 | **23/04/2018** | 0.1 | Elaboração do Documento | Gabriel Ziegler |
 | **23/04/2018** | 0.2 | Documento com responáveis e percentual de execução | Gabriel Ziegler |
+| **23/04/2018** | 1.0 |Revisão  | Carlos Aragon |
 
 ## 2018
 
@@ -35,4 +36,5 @@
 
 ### 24 de Abril
 
+* Revisar documentos - Gabriel Ziegler, Carlos Aragon - **100%**
 * Checkpoint - 1ª apresentação
