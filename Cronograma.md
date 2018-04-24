@@ -17,8 +17,8 @@
 
 ### 21 e 22 de Abril
 
-* Documento de processo de medição - Francisco Wallacy - **100%**
-* Métricas levantadas - Gabriel Ziegler, Carlos Aragon, Bruno Matias, Thiago Ferreira - **100%**
+* Documento de processo de medição - Francisco Wallacy - <span style="color:green; font-weight: bold">100%</span>
+* Métricas levantadas - Gabriel Ziegler, Carlos Aragon, Bruno Matias, Thiago Ferreira - <span style="color:green; font-weight: bold">100%</span>
 * Documentos GQM de usabilidade - Gabriel Ziegler, Carlos Aragon, Bruno Matias, Thiago Ferreira - **80%**
 * Documentos GQM de performance - Gabriel Ziegler, Carlos Aragon, Bruno Matias, Thiago Ferreira - **80%**
 * Levantar ferramentas de análise de usabilidade - Francisco Wallacy, Bruno Matias - **10%**
@@ -27,16 +27,16 @@
 
 ### 23 de Abril
 
-* Documentos GQM de usabilidade - Gabriel Ziegler, Carlos Aragon, Bruno Matias, Thiago Ferreira - **100%**
-* Documentos GQM de performance - Gabriel Ziegler, Carlos Aragon, Bruno Matias, Thiago Ferreira - **100%**
-* Levantar ferramentas de análise de usabilidade - Francisco Wallacy, Bruno Matias - **30%**
-* Levantar ferramentas de análise de performance - Gabriel Ziegler, Thiago Ferreira - **50%**
-* Revisar documentos - Gabriel Ziegler, Carlos Aragon - **100%**
-* Cronograma - Gabriel Ziegler - **100%**
+* Documentos GQM de usabilidade - Gabriel Ziegler, Carlos Aragon, Bruno Matias, Thiago Ferreira - <span style="color:green; font-weight: bold">100%</span>
+* Documentos GQM de performance - Gabriel Ziegler, Carlos Aragon, Bruno Matias, Thiago Ferreira - <span style="color:green; font-weight: bold">100%</span>
+* Levantar ferramentas de análise de usabilidade - Francisco Wallacy, Bruno Matias - <span style="color:green; font-weight: bold">100%</span>
+* Levantar ferramentas de análise de performance - Gabriel Ziegler, Thiago Ferreira - **30%**
+* Revisar documentos - Gabriel Ziegler, Carlos Aragon - **80%**
+* Cronograma - Gabriel Ziegler - **60%**
 
 ### 24 de Abril
 
-* Revisar documentos - Gabriel Ziegler, Carlos Aragon - **100%**
+* Revisar documentos - Gabriel Ziegler, Carlos Aragon - <span style="color:green; font-weight: bold">100%</span>
 * 1ª Checkpoint
 
 ### 10 de Maio
