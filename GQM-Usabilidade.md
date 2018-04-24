@@ -10,6 +10,7 @@
 | **22/04/2018** | 0.6 | Métricas M.1.2.1, M.1.6.1 e Ajeitar objetivo 1 | Bruno Matias Casas |
 | **22/04/2018** | 0.7 | Hipóteses e impactos de Baseline | Bruno Matias Casas |
 | **22/04/2018** | 0.8 | Métricas M.1.3.1, M.1.3.2, M.1.3.3, M.1.3.4 e Hipóteses de Baseline | Thiago Ferreira |
+| **22/04/2018** | 0.7 | Alterando procedimentos nas metricas | Bruno Matias Casas |
 
 
 # GQM (_Goal, Question, Metric_)
@@ -102,7 +103,7 @@ Essa seção descreve as métricas que serão aplicadas ao projeto como padrão 
 |**Fórmula**|X = A/B|
 |**Escala da Medição**|Racional|
 |**Coleta**|Responsável: Equipe de gerência. Periodicidade ou Evento: A cada iteração.|
-|**Procedimentos**|Avaliadores selecionados descrevem as funções para a equipe de gerência, assim as descrições são analisadas.|
+|**Procedimentos**|Avaliadores selecionados, em um teste de usabilidade, descrevem as funções feitas e seu entendimento sobre para a equipe de gerência, assim as descrições são analisadas.|
 |**Análise**|Quanto mais próximo X estiver de 1.0 melhor.|
 |**Providências**|Caso X seja um valor baixo, identifique as funções que foram menos compreendidas pelos avaliadores analisando suas descrições, melhore a descrição destas funções e aplique a métrica novamente.|
 
