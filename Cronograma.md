@@ -27,14 +27,28 @@
 
 ### 23 de Abril
 
-* Documentos GQM de usabilidade - Gabriel Ziegler, Carlos Aragon, Bruno Matias, Thiago Ferreira - **90%**
-* Documentos GQM de performance - Gabriel Ziegler, Carlos Aragon, Bruno Matias, Thiago Ferreira - **90%**
+* Documentos GQM de usabilidade - Gabriel Ziegler, Carlos Aragon, Bruno Matias, Thiago Ferreira - **100%**
+* Documentos GQM de performance - Gabriel Ziegler, Carlos Aragon, Bruno Matias, Thiago Ferreira - **100%**
 * Levantar ferramentas de análise de usabilidade - Francisco Wallacy, Bruno Matias - **30%**
 * Levantar ferramentas de análise de performance - Gabriel Ziegler, Thiago Ferreira - **50%**
-* Revisar documentos - Gabriel Ziegler, Carlos Aragon - **60%**
+* Revisar documentos - Gabriel Ziegler, Carlos Aragon - **100%**
 * Cronograma - Gabriel Ziegler - **100%**
 
 ### 24 de Abril
 
 * Revisar documentos - Gabriel Ziegler, Carlos Aragon - **100%**
-* Checkpoint - 1ª apresentação
+* 1ª Checkpoint
+
+### 10 de Maio
+
+### 15 de Maio
+
+### 20 de Maio
+
+### 25 de Maio
+
+### 10 de Junho
+
+### 14 de Junho
+
+* 2ª Checkpoint
