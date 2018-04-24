@@ -6,6 +6,7 @@
 |**23/04/2018**| 0.2 | Fases de planejamento e definição adicionados | Francisco Wallacy Coutinho Braz |
 |**23/04/2018**| 0.3 | Fases de coleta e interpretação adicionados | Francisco Wallacy Coutinho Braz |
 |**23/04/2018**| 0.4 | Revisão do documento | Gabriel Ziegler |
+|**24/04/2018**| 1.0 | Revisão final | Carlos Aragon |
 
 # 1. Introdução
 
