@@ -23,10 +23,12 @@ Com o propósito de estabelecer a base teórica em que esse trabalho será const
 
 ## Goal Question Metric (GQM):
 <p align='justify'>
-O paradigma primordialmente concebido por Victor Basili e Weiss que tem sua orientação baseada em definir objetivos que guiam o processo de derivar métricas de software a partir de perguntas.</p>
+Uma abordagem top-down que foi primordialmente concebido por Victor Basili e Weiss. Tem sua orientação baseada em definir objetivos que guiam o processo de derivar métricas de software a partir de perguntas.</p>
 
-![GQM](images/gqm-diagram.png)
+![GQM](images/gqm_image.png)
 
+É composto por 3 níveis, conceitual(objetivo), operacional(questão), quantitativo(métrica). Primeiramente para o nível conceitual são definidos os objetivos da organização, ou seja, as metas a serem atingidas pelo programa de medição. Para o objetivo é especificado o propósito da medição, objeto a ser medido, foco e o ponto de vista ao qual a medição será obtida. Já o nível operacional é definido um conjunto de perguntas que são elaboradas com relação a cada objetivo identificado no nível anterior. Por ultimo o nível quantitativo, um conjunto de métricas (objetivas e subjetivas) é estabelecido, de maneira a atender a cada pergunta elaborada no nível anterior.
+ 
 ## ISO/IEC 25023:2016:
 <p align='justify'>
 A norma que define medidas de qualidade para avaliar quantitativamente a qualidade do sistema e do software em termos de características e subcaracterísticas definidas na ISO / IEC 25010. Que consiste em:</p>
