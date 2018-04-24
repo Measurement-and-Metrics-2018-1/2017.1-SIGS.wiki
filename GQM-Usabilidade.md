@@ -63,7 +63,9 @@ o objetivo.</p>
 ## MÉTRICAS
 
 <p align="justify">
-Essa seção descreve as métricas que serão aplicadas ao projeto como padrão de qualidade.<br/>Para cada métrica será dada uma descrição do que é a métrica, seus respectivos indicadores interpretativos, os resultados esperados para o projeto e as melhorias propostas para reverter quadros desfavoráveis, isto é, possíveis medidas que a equipe deve tomar para obter índices positivos quando estes estiverem comprometidos.
+Essa seção descreve as métricas que serão aplicadas ao projeto como padrão de qualidade. Estas são definidas e analisadas com base na
+<a href="https://www.iso.org/standard/35747.html">ISO/IEC 25023:2016</a>
+<br/>Para cada métrica será dada uma descrição do que é a métrica, seus respectivos indicadores interpretativos, os resultados esperados para o projeto e as melhorias propostas para reverter quadros desfavoráveis, isto é, possíveis medidas que a equipe deve tomar para obter índices positivos quando estes estiverem comprometidos.
 </p>
 
 ![diagrama-gqm](images/GQM-Usabilidade.jpg)
