@@ -25,7 +25,7 @@ Com o propósito de estabelecer a base teórica em que esse trabalho será const
 <p align='justify'>
 O paradigma primordialmente concebido por Victor Basili e Weiss que tem sua orientação baseada em definir objetivos que guiam o processo de derivar métricas de software a partir de perguntas.</p>
 
-![](https://github.com/Measurement-and-Metrics-2018-1/2017.1-SIGS.wiki.git/images/gqm-diagram.png)
+![GQM](https://github.com/Measurement-and-Metrics-2018-1/2017.1-SIGS.wiki.git/images/gqm-diagram.png)
 
 ## ISO/IEC 25023:2016:
 <p align='justify'>
