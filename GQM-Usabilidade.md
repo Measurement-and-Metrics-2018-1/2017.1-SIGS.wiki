@@ -88,7 +88,7 @@ Essa seção descreve as métricas que serão aplicadas ao projeto como padrão 
 |**Fórmula**|X = A/B|
 |**Escala da Medição**|Racional|
 |**Coleta**|Responsável: Equipe de gerência <br> Periodicidade ou Evento: A cada iteração|
-|**Procedimentos**|Avaliadores relatam o número de funções que possem demonstração, assim os resultados serão analisados|
+|**Procedimentos**|Avaliadores relatam o número de funções que possuem demonstração, assim os resultados serão analisados|
 |**Análise**|Quanto mais próximo X está de 1.0, melhor o resultado.|
 |**Providências**|Caso X seja um valor baixo(abaixo de 0.7), deve-se tomar providências para torná-lo mais alto e depois executar a medição novamente.|
 
