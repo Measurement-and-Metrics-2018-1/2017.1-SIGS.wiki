@@ -1,3 +1,9 @@
+### Histórico de Revisão
+
+| Data | Versão | Descrição | Autor(es) |
+| :---: | :---: | --- | :---: |
+| **23/04/2018** | 0.1 | V1 | Bruno Matias Casas e Francisco Wallacy |
+
 ## Ferramentas
 
 **Justificativa da forma/ferramenta utilizada:**
