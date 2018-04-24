@@ -12,7 +12,6 @@
 | **23/04/2018** | 0.8 | Revisão, Métrica M.1.2.2 e Hipótese 1.2.2 | Gabriel Ziegler |
 | **23/04/2018** | 0.9 | Ferramentas de mémoria | Gabriel Ziegler|
 
-
 # GQM (_Goal, Question, Metric_)
 
 ## OBJETIVOS ESTRATÉGICOS
@@ -55,7 +54,7 @@ Dado que o sistema proposto deverá alocar turmas para a universidade de brasíl
 Essa seção descreve as métricas que serão aplicadas ao projeto como padrão de qualidade.<br/>Para cada métrica será dada uma descrição do que é a métrica, seus respectivos indicadores interpretativos, os resultados esperados para o projeto e as melhorias propostas para reverter quadros desfavoráveis, isto é, possíveis medidas que a equipe deve tomar para obter índices positivos quando estes estiverem comprometidos.
 </p>
 
-![Performace](images/GQM-Performance.jpg))
+![Performace](images/GQM-Performance.jpg)
 
 ***
 

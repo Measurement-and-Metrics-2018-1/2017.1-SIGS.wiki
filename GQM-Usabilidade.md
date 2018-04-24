@@ -13,8 +13,7 @@
 | **22/04/2018** | 0.9 | Métricas M.1.3.1, M.1.3.2, M.1.3.3, M.1.3.4 e Hipóteses de Baseline | Thiago Ferreira |
 | **22/04/2018** | 0.9.1 | Alterando procedimentos nas métricas | Bruno Matias Casas |
 | **22/04/2018** | 0.9.2 | Retirando métrica 1.3.1 | Bruno Matias Casas |
-| **24/04/2018** | 1.0 | Revisão e adição do diagrama GQM | Carlos Aragon |
-
+| **24/04/2018** | 1.0 | Revisão e adição do diagrama GQM | Carlos Aragon, Gabriel Ziegler |
 
 # GQM (_Goal, Question, Metric_)
 
@@ -22,7 +21,7 @@
 
 1.0 - Melhorar Usabilidade
 
-<p align="justify">Dado que o sistema proposto deverá alocar turmas para a universidade de brasília(UnB) e por esse fato tem-se uma certa criticidade, deve-se garantir a satisfação do cliente em relação a sua interface. O software será mantido pela equipe do CPD - Centro de Informática da UnB, e existe a necessidade de se assegurar questões a respeito da usabilidade, para que o cliente não tenha problemas com a sua utilização. Isto é, uma interface adequada ao contexto do sistema, possui rápida curva de aprendizagem, boa operabilidade, alto grau de proteção de erros, acessibilidade e uma interface agradável ao usuário. Os objetivos do GQM são:</p>
+<p align="justify">Dado que o sistema proposto será utilizado por funcionários da UnB que não necessariamente possuem grande conhecimento e experiência com informática na tarefa de alocação de turmas na Universidade de Brasília(UnB), tem-se uma certa criticidade de garantir a satisfação do cliente em relação a sua interface e usabilidade. O software será mantido pela equipe do CPD - Centro de Informática da UnB, e existe a necessidade de se assegurar questões a respeito da usabilidade, para que o cliente não tenha problemas com a sua utilização. Isto é, uma interface adequada ao contexto do sistema, rápida curva de aprendizagem, boa operabilidade, alto grau de proteção de erros e acessibilidade. Os objetivos do GQM são:</p>
 
 |**Analisar**|Interface do sistema SIGS|
 |:---:|:---:|
