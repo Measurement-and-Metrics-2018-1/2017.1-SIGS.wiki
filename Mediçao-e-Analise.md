@@ -23,7 +23,8 @@ Com o propósito de estabelecer a base teórica em que esse trabalho será const
 
 ## Goal Question Metric (GQM):
 <p align='justify'>
-O paradigma primordialmente concebido por Victor Basili e Weiss com a ideia de derivar métricas de software a partir de perguntas e objetivos.</p>
+O paradigma primordialmente concebido por Victor Basili e Weiss que tem sua orientação baseada em definir objetivos que guiam o processo de derivar métricas de software a partir de perguntas.</p>
+![](http://www.leadingagile.com/wp-content/uploads/2014/05/gqm-diagram.png)
 
 ## ISO/IEC 25023:2016:
 <p align='justify'>
