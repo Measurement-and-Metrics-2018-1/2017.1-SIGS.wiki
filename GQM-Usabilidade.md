@@ -73,7 +73,7 @@ Essa seção descreve as métricas que serão aplicadas ao projeto como padrão 
 |**Elementos de Medição**|A = Numero funções (ou tipos de função) descritas de forma compreensível <br> B = Número total de funções (ou tipos de função) <br> X = Resultado|
 |**Fórmula**|X = A/B|
 |**Escala da Medição**|Racional|
-|**Coleta**|Responsável: Equipe de gerência <br> Periodicidade ou Evento: A cada iteração|
+|**Coleta**|Responsável: Equipe de gerência <br> Periodicidade ou Evento: A cada iteração <br>Ferramenta: Checklist|
 |**Procedimentos**|Avaliadores relatam o número de funções que são descritas de forma compreensível na documentação, assim os resultados serão analisados|
 |**Análise**|Quanto mais próximo X está de 1.0, melhor o resultado.|
 |**Providências**|Caso X seja um valor baixo(abaixo de 0.7), deve-se tomar providências para torná-lo mais alto e depois executar a medição novamente.|
@@ -87,8 +87,8 @@ Essa seção descreve as métricas que serão aplicadas ao projeto como padrão 
 |**Elementos de Medição**|A = Número de funções implementadas com capacidade de demosntração <br> B = Número total de funções que necessitam de capacidade de demonstração <br> X = Resultado|
 |**Fórmula**|X = A/B|
 |**Escala da Medição**|Racional|
-|**Coleta**|Responsável: Equipe de gerência <br> Periodicidade ou Evento: A cada iteração|
-|**Procedimentos**|Avaliadores relatam o número de funções que possuem demonstração, assim os resultados serão analisados|
+|**Coleta**|Responsável: Equipe de gerência <br> Periodicidade ou Evento: A cada iteração <br>Ferramenta: Checklist|
+|**Procedimentos**|Avaliadores relatam o número de funções que necessitam de demonstração, assim será analisado pela equipe de gerencia|
 |**Análise**|Quanto mais próximo X está de 1.0, melhor o resultado.|
 |**Providências**|Caso X seja um valor baixo(abaixo de 0.7), deve-se tomar providências para torná-lo mais alto e depois executar a medição novamente.|
 
@@ -102,7 +102,7 @@ Essa seção descreve as métricas que serão aplicadas ao projeto como padrão 
 |**Elementos de Medição**|A= Números de funções descritas corretamente<br>B= Total de função implementadas<br>X=  Proporção de funções está corretamente descrita|
 |**Fórmula**|X = A/B|
 |**Escala da Medição**|Racional|
-|**Coleta**|Responsável: Equipe de gerência. Periodicidade ou Evento: A cada iteração.|
+|**Coleta**|Responsável: Equipe de gerência.<br> Periodicidade ou Evento: A cada iteração.<br>Ferramenta: Checklist|
 |**Procedimentos**|Para cada avaliador selecionado é apresentado funcionalidades. Os avaliadores vão dizer se a descrição referente a funções estão corretas para a equipe de gerenciamento analisar.|
 |**Análise**|Quanto mais próximo X estiver de 1.0 melhor.|
 |**Providências**|Caso X seja um valor baixo, identifique as funções que foram menos compreendidas pelos avaliadores analisando suas descrições, melhore a descrição destas funções e aplique a métrica novamente.|
