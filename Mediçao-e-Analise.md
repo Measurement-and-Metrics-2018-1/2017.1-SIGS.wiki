@@ -15,7 +15,7 @@ O SIGS é um projeto de um website para UnB (Universidade de Brasília). O proje
 <p align='justify'> A escolha deste projeto como objeto de análise para o trabalho de medição se justifica quando vamos mais a fundo no que o sistema se propõe. O SIGS tem a pretensão de   inovar e automatizar o processo de alocação de salas dentro da Universidade de Brasília .  O grupo acredita que para que sua implantação seja justificada e tenha sucesso deve-se garantir alguns quesitos em relação ao funcionamento do mesmo.</p>
 <p align='justify'>Os pontos vistos como críticos pelo grupo são a usabilidade e a performance. </p><p align='justify'>A usabilidade justificados pela necessidade de o sistema ser amigável a pessoas com diferentes aptidões e familiaridade com softwares .</p>
 <p align='justify'>A performance se justifica pela necessidade de que dado o contexto as atividades realizadas pelo software devem ser mais rápidas e eficientes do que a forma como eram executadas antes de sua utilização.</p>
-# 2. Referencial Teórico
+# 2. Referencial
 <p align='justify'>Com o propósito de estabelecer a base teórica em que esse trabalho será construído buscamos nos questionar sobre alguns pontos como: Quais as etapas de um processo de medição?Como definir o que será medido?</p>
 <p align='justify'>Na busca das respostas desses questionamentos, durante o decorrer deste trabalho, o grupo se baseou nos seguintes referenciais.</p>
 <p align='justify'>**Goal Question Metric (GQM):** o paradigma primordialmente concebido por Victor Basili e Weiss com a ideia de derivar métricas de software a partir de perguntas e objetivos.</p>
