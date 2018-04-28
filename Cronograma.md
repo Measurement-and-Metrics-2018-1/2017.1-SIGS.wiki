@@ -5,7 +5,7 @@
 | **23/04/2018** | 0.1 | Elaboração do Documento | Gabriel Ziegler |
 | **23/04/2018** | 0.2 | Documento com responáveis e percentual de execução | Gabriel Ziegler |
 | **24/04/2018** | 0.3 | Revisão  | Carlos Aragon |
-| **28/04/2018** | 1.0 | Adicionar introdução e referencial  | Bruno Matias Casas |
+| **28/04/2018** | 1.0 | Adicionar introdução e referencial teórico | Bruno Matias Casas |
 
 ## 2018
 
