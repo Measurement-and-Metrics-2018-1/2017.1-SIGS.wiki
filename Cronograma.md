@@ -11,7 +11,7 @@
 
 ### 14 e 15 Abril
 
-* Definir a introdução e referencial teórico - Bruno Matias, Carlos Aragon - **0%**
+* Introdução e referencial teórico - Bruno Matias, Carlos Aragon - **0%**
 * Definir o processo de medição que será utilizado - Francisco Wallacy - **0%**
 * GQM de usabilidade - Gabriel Ziegler, Carlos Aragon, Bruno Matias, Thiago Ferreira - **20%**
 * GQM de performance - Gabriel Ziegler, Carlos Aragon, Bruno Matias, Thiago Ferreira - **20%**
@@ -19,7 +19,7 @@
 
 ### 21 e 22 de Abril
 
-* Definir a introdução e referencial teórico - Bruno Matias, Carlos Aragon - **60%**
+* Introdução e referencial teórico - Bruno Matias, Carlos Aragon - **60%**
 * Documento de processo de medição - Francisco Wallacy - **100%**
 * Métricas levantadas - Gabriel Ziegler, Carlos Aragon, Bruno Matias, Thiago Ferreira - **100%**
 * Documentos GQM de usabilidade - Gabriel Ziegler, Carlos Aragon, Bruno Matias, Thiago Ferreira - **80%**
@@ -30,7 +30,7 @@
 
 ### 23 de Abril
 
-* Definir a introdução e referencial teórico - Bruno Matias, Carlos Aragon - **100%**
+* Introdução e referencial teórico - Bruno Matias, Carlos Aragon - **100%**
 * Documentos GQM de usabilidade - Gabriel Ziegler, Carlos Aragon, Bruno Matias, Thiago Ferreira - **100%**
 * Documentos GQM de performance - Gabriel Ziegler, Carlos Aragon, Bruno Matias, Thiago Ferreira - **100%**
 * Levantar ferramentas de análise de usabilidade - Francisco Wallacy, Bruno Matias - **100%**
