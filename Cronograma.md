@@ -6,6 +6,7 @@
 | **23/04/2018** | 0.2 | Documento com responáveis e percentual de execução | Gabriel Ziegler |
 | **24/04/2018** | 0.3 | Revisão  | Carlos Aragon |
 | **28/04/2018** | 1.0 | Adicionar introdução e referencial teórico | Bruno Matias Casas |
+| **28/05/2018** | 1.1 | Adição de atividades para trabalho 2 | Gabriel Ziegler |
 
 ## 2018
 
@@ -45,13 +46,44 @@
 
 ### 10 de Maio
 
+* Execução das medições planejadas de Usabilidade - Carlos Aragon, Bruno Matias, Wallacy Coutinho **0%**
+* Execução das medições planejadas de Perfomance - Thiago Ferreira **0%**
+* Criação dos artefatos de coletas de métricas - Gabriel Ziegler **0%**
+* Criação dos artefatos de análise de resultados - Gabriel Ziegler **0%**
+
 ### 15 de Maio
+
+* Execução das medições planejadas de Usabilidade - Carlos Aragon, Bruno Matias, Wallacy Coutinho **0%**
+* Execução das medições planejadas de Perfomance - Thiago Ferreira **0%**
+* Criação dos artefatos de coletas de métricas - Gabriel Ziegler **0%**
+* Criação dos artefatos de análise de resultados - Gabriel Ziegler **0%**
 
 ### 20 de Maio
 
+* Execução das medições planejadas de Usabilidade - Carlos Aragon, Bruno Matias, Wallacy Coutinho **0%**
+* Execução das medições planejadas de Perfomance - Thiago Ferreira **0%**
+* Criação dos artefatos de coletas de métricas - Gabriel Ziegler **0%**
+* Criação dos artefatos de análise de resultados - Gabriel Ziegler **0%**
+
 ### 25 de Maio
 
-### 10 de Junho
+* Execução das medições planejadas de Usabilidade - Carlos Aragon, Bruno Matias, Wallacy Coutinho **0%**
+* Execução das medições planejadas de Perfomance - Thiago Ferreira **0%**
+* Criação dos artefatos de coletas de métricas - Gabriel Ziegler **100%**
+* Criação dos artefatos de análise de resultados - Gabriel Ziegler **100%**
+* Análise dos resultados obtidos nas medições de performance - Gabriel Ziegler **0%**
+* Decisão de providências a serem tomadas (Performance) - Gabriel Ziegler **0%**
+
+### 1 de Junho
+
+* Execução das medições planejadas de Usabilidade - Carlos Aragon, Bruno Matias, Wallacy Coutinho **0%**
+* Execução das medições planejadas de Perfomance - Thiago Ferreira **0%**
+* Análise dos resultados obtidos nas medições de performance - Gabriel Ziegler **0%**
+* Decisão de providências a serem tomadas (Performance) - Gabriel Ziegler **0%**
+
+### 5 de Junho
+
+* **Entrega 2 trabalho**
 
 ### 14 de Junho
 
