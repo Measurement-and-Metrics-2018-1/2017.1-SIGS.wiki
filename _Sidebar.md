@@ -90,7 +90,8 @@
   * [Ferramentas - Usabilidade](Ferramentas-Usabilidade)
   * [GQM - Performance](GQM-Performance)
   * [Ferramentas - Performance](Ferramentas-Performance)
-  
+  * [Coletando as Métricas](Coleta-de-Métricas)
+  * [Análise das Métricas](Análise-das-Métricas)  
 #### Desenvolvimento do _Software_
 * [Documento de Visão](Documento-de-Vis%C3%A3o)
 * [Documento de Arquitetura](Documento-de-Arquitetura)
