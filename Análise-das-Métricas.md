@@ -25,7 +25,7 @@ As medições apresentadas a seguir seguem os planejamentos levantados no [GQM d
 
 ## Análise dos resultados
 
-A análise dos resultados foi feita utilizando em [notebooks](data-analysis/latency-request-test.ipynb) do Jupyter IPython.
+A análise dos resultados foi feita utilizando em [notebooks](data-analysis/latency-request-test.html) do Jupyter IPython.
 
 Um gráfico apresentado foi o de latência por requisições executadas pela ferramenta de teste.
 
