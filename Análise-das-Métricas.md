@@ -2,7 +2,8 @@
 | :---: | :---: | --- | :---: |
 | **27/05/2018** | 0.1 | Criação do Documento | Gabriel Ziegler |
 | **01/06/2018** | 0.2 | Elaboração da estrutura do artefato | Gabriel Ziegler |
-| **02/06/2018** | 0.3 | Análise dos resultados das medições de performance| Gabriel Ziegler |
+| **02/06/2018** | 0.3 | Adição dos gráficos do teste de estresse com 50, 500 e 2500 requisições| Gabriel Ziegler |
+| **03/06/2018** | 0.3 | Análise dos resultados das medições do teste de estresse| Gabriel Ziegler |
 
 # Usabilidade
 
@@ -35,6 +36,9 @@ Um gráfico apresentado foi o de latência por requisições executadas pela fer
     <a href="https://plot.ly/~GabrielZiegler/16/?share_key=bIqaV50RJZdyGa5HilXGpX" target="_blank" title="request-test-50" style="display: block; text-align: center;"><img src="https://plot.ly/~GabrielZiegler/16.png?share_key=bIqaV50RJZdyGa5HilXGpX" alt="request-test-50" style="max-width: 100%;width: 600px;"  width="600" onerror="this.onerror=null;this.src='https://plot.ly/404.png';" /></a>
 </div>
 
+#### Análise
+
+Comportamento do sistema homogêneo entre duas faixas predominantes de latência. Mínimos casa dos 200. Máximas entre 350 e 400 de latência. Comportamento OK.
 
 ### Gráfico com 500 requisições
 
@@ -42,11 +46,18 @@ Um gráfico apresentado foi o de latência por requisições executadas pela fer
     <a href="https://plot.ly/~GabrielZiegler/18/?share_key=caNmnCX7sHZSszz6PnIi0O" target="_blank" title="request-test-500" style="display: block; text-align: center;"><img src="https://plot.ly/~GabrielZiegler/18.png?share_key=caNmnCX7sHZSszz6PnIi0O" alt="request-test-500" style="max-width: 100%;width: 600px;"  width="600" onerror="this.onerror=null;this.src='https://plot.ly/404.png';" /></a>
 </div>
 
+#### Análise
+
+Comportamento do sistema com mais divergências. Mínimos entre 200 e 250, com alguns *outliers* ultrapassando 250. Máximas entre 350 e 450 de latência. Comportamento já com algumas discrepâncias.
 
 ### Gráfico com 2500 requisições
 
 <div>
     <a href="https://plot.ly/~GabrielZiegler/14/?share_key=eCMfwno2qfC8fhvZuXBMVc" target="_blank" title="request-test-2500" style="display: block; text-align: center;"><img src="https://plot.ly/~GabrielZiegler/14.png?share_key=eCMfwno2qfC8fhvZuXBMVc" alt="request-test-2500" style="max-width: 100%;width: 600px;"  width="600" onerror="this.onerror=null;this.src='https://plot.ly/404.png';" /></a>
 </div>
+
+#### Análise
+
+Comportamento equilibrado em duas faixas predominantes. Mínimos aproximadamente em 200, com alguns *outliers* ultrapassando 250. Máximas entre 350 e 450 de latência com alguns *outliers* ultrapassando 500 e um ponto perto de 1000 de latência. O sistema mostrou-se mais vulnerável nesse teste, onde o *estresse* gerado ao sistema foi maior.
 
 ## Providências a serem tomadas
