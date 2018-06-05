@@ -35,6 +35,7 @@ Um gráfico apresentado foi o de latência por requisições executadas pela fer
     <a href="https://plot.ly/~GabrielZiegler/16/?share_key=bIqaV50RJZdyGa5HilXGpX" target="_blank" title="request-test-50" style="display: block; text-align: center;"><img src="https://plot.ly/~GabrielZiegler/16.png?share_key=bIqaV50RJZdyGa5HilXGpX" alt="request-test-50" style="max-width: 100%;width: 600px;"  width="600" onerror="this.onerror=null;this.src='https://plot.ly/404.png';" /></a>
     
 <script data-plotly="GabrielZiegler:16" sharekey-plotly="bIqaV50RJZdyGa5HilXGpX" src="https://plot.ly/embed.js" async></script>
+
 </div>
 
 
@@ -43,7 +44,7 @@ Um gráfico apresentado foi o de latência por requisições executadas pela fer
 <div>
     <a href="https://plot.ly/~GabrielZiegler/18/?share_key=caNmnCX7sHZSszz6PnIi0O" target="_blank" title="request-test-500" style="display: block; text-align: center;"><img src="https://plot.ly/~GabrielZiegler/18.png?share_key=caNmnCX7sHZSszz6PnIi0O" alt="request-test-500" style="max-width: 100%;width: 600px;"  width="600" onerror="this.onerror=null;this.src='https://plot.ly/404.png';" /></a>
 
-    <script data-plotly="GabrielZiegler:18" sharekey-plotly="caNmnCX7sHZSszz6PnIi0O" src="https://plot.ly/embed.js" async></script>
+<script data-plotly="GabrielZiegler:18" sharekey-plotly="caNmnCX7sHZSszz6PnIi0O" src="https://plot.ly/embed.js" async></script>
 
 </div>
 
