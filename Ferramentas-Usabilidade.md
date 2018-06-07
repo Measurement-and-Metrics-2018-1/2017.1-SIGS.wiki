@@ -27,6 +27,23 @@ O(s) Formulário(s) deverão conter todas as funcionalidades implementadas do si
 
 O(s) Formulário(s) deverão conter a lista de todas as mensagens que o sistema mostra ao usuário, e para cada uma delas, deverão ser verificados se as mesmas se encontram inteligíveis segundo a perspectiva do coordenador.
 
+**M.1.3.2 - Ferramenta de coleta: Checklist.**
+
+O(s) Formulário(s) deverão conter a lista de todas as funcionalidades que são passíveis de customização pelo usuário, e para cada uma delas, deverá ser verificado se tal customização está implementada segundo a visão do coordenador.
+
+**M.1.3.3 - Ferramenta de coleta: Checklist.**
+
+O(s) Formulários(s) deverão conter a lista de todas as funcionalidades que que se comportam de maneira semelhante, e para cada uma delas, deverá ser verificado se existe comportamento inconsistente segundo a visão do coordenador.
+
+**M.1.4.1 Ferramenta de coleta: Checklist.**
+
+O(s) Formulário(s) deverão conter a listas de funcionalidades que possuem campos de entrada de dados, e para cada uma delas deverá ser verificado se tal campo possui checagem de validade.
+
+**M.1.5.1 - Ferramenta de coleta : Checklist.**
+
+O(s) Formulário(s) deverão conter a listas de todas as funcionalidades implementadas do sistema, e para cada uma delas deverá ser verificado se existe acessibilidade associada. 
+
+
 **M.1.6.1 - Ferramenta de coleta : Checklist.**
 
 O(s) Formulário(s) deverão conter todos os elementos da interface, e para cada uma deles, deverão ser verificados se podem ser personalizados,segundo a visão do avaliador(coordenador).
