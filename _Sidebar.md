@@ -92,6 +92,8 @@
   * [Ferramentas - Performance](Ferramentas-Performance)
   * [Coletando as Métricas](Coleta-de-Métricas)
   * [Análise das Métricas](Análise-das-Métricas)
+  * [Relatos de Experiências](Relatos-Experiencia)
+  * [Conclusão das Medições](Conclusao-Medicoes)
 
 #### Desenvolvimento do _Software_
 * [Documento de Visão](Documento-de-Vis%C3%A3o)
