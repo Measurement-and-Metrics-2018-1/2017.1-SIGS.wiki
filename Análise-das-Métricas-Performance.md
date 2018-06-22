@@ -84,7 +84,7 @@ ____
 ### Análise
 Durante a execução dos testes, no plano de teste, estabeleceu-se um aumento de threads para atuarem no sistema, evantando o número de usuários virtuais por 1 a cada 7,2 segundos, durante 12 minutos, totalizando um total de 100 ramp-ups/threads.<br>
 Fazendo uma relação com os demais gráficos gerados, pode-se observar que, mesmo elevando o número de usuários para 100, gradativamente, não houve uma diferença considerável se tomado em conta os demais resultados.
-
+_____
 ### Local Performance
 
 ![Local Performance](Metrics/Performance/data/graphs/LocalPerfMon.png)
