@@ -1,0 +1,297 @@
+{
+  "version" : "v2",
+  "resultSummary" : {
+    "testStarted" : 1529088876459,
+    "testEnded" : 1529089668670,
+    "totalHits" : 11627,
+    "totalErrors" : 3020,
+    "maxVUsers" : 100,
+    "durationInSeconds" : 792
+  },
+  "scriptName" : "sigs-medicao-2018-1",
+  "properties" : { },
+  "samplerSummaries" : {
+    "Failed_Requests_Summary.csv" : {
+      "name" : "Failed_Requests_Summary.csv",
+      "header" : [ {
+        "key" : "sampler_label",
+        "name" : "Label",
+        "index" : 0
+      }, {
+        "key" : "aggregate_report_count",
+        "name" : "#Samples",
+        "index" : 1
+      }, {
+        "key" : "average",
+        "name" : "Average [ms]",
+        "index" : 2
+      }, {
+        "key" : "aggregate_report_median",
+        "name" : "Median [ms]",
+        "index" : 3
+      }, {
+        "key" : "aggregate_report_90%_line",
+        "name" : "90% line [ms]",
+        "index" : 4
+      }, {
+        "key" : "aggregate_report_95%_line",
+        "name" : "95% line [ms]",
+        "index" : 5
+      }, {
+        "key" : "aggregate_report_99%_line",
+        "name" : "99% line [ms]",
+        "index" : 6
+      }, {
+        "key" : "aggregate_report_min",
+        "name" : "Minimum [ms]",
+        "index" : 7
+      }, {
+        "key" : "aggregate_report_max",
+        "name" : "Maximum [ms]",
+        "index" : 8
+      }, {
+        "key" : "aggregate_report_error%",
+        "name" : "Error Rate",
+        "index" : 9
+      }, {
+        "key" : "aggregate_report_rate",
+        "name" : "Hits per Second",
+        "index" : 10
+      }, {
+        "key" : "aggregate_report_bandwidth",
+        "name" : "Avg. Bandwidth [KB/s]",
+        "index" : 11
+      }, {
+        "key" : "aggregate_report_stddev",
+        "name" : "Std. Deviation",
+        "index" : 12
+      } ],
+      "data" : [ {
+        "label" : "001_SIGS",
+        "metrics" : {
+          "average" : 29140.0,
+          "aggregate_report_max" : 35434.0,
+          "aggregate_report_rate" : 2.0,
+          "aggregate_report_95%_line" : 32573.0,
+          "aggregate_report_99%_line" : 33469.0,
+          "aggregate_report_stddev" : 170734.0,
+          "aggregate_report_90%_line" : 31271.0,
+          "aggregate_report_error%" : 100.0,
+          "aggregate_report_min" : 26677.0,
+          "aggregate_report_bandwidth" : 1059.0,
+          "aggregate_report_median" : 28796.0,
+          "aggregate_report_count" : 151.0
+        }
+      } ],
+      "total" : {
+        "label" : "TOTAL",
+        "metrics" : {
+          "average" : 29140.0,
+          "aggregate_report_max" : 35434.0,
+          "aggregate_report_rate" : 2.0,
+          "aggregate_report_95%_line" : 32573.0,
+          "aggregate_report_99%_line" : 33469.0,
+          "aggregate_report_stddev" : 170734.0,
+          "aggregate_report_90%_line" : 31271.0,
+          "aggregate_report_error%" : 100.0,
+          "aggregate_report_min" : 26677.0,
+          "aggregate_report_bandwidth" : 1059.0,
+          "aggregate_report_median" : 28796.0,
+          "aggregate_report_count" : 151.0
+        }
+      }
+    },
+    "Successful_Requests_Summary.csv" : {
+      "name" : "Successful_Requests_Summary.csv",
+      "header" : [ {
+        "key" : "sampler_label",
+        "name" : "Label",
+        "index" : 0
+      }, {
+        "key" : "aggregate_report_count",
+        "name" : "#Samples",
+        "index" : 1
+      }, {
+        "key" : "average",
+        "name" : "Average [ms]",
+        "index" : 2
+      }, {
+        "key" : "aggregate_report_median",
+        "name" : "Median [ms]",
+        "index" : 3
+      }, {
+        "key" : "aggregate_report_90%_line",
+        "name" : "90% line [ms]",
+        "index" : 4
+      }, {
+        "key" : "aggregate_report_95%_line",
+        "name" : "95% line [ms]",
+        "index" : 5
+      }, {
+        "key" : "aggregate_report_99%_line",
+        "name" : "99% line [ms]",
+        "index" : 6
+      }, {
+        "key" : "aggregate_report_min",
+        "name" : "Minimum [ms]",
+        "index" : 7
+      }, {
+        "key" : "aggregate_report_max",
+        "name" : "Maximum [ms]",
+        "index" : 8
+      }, {
+        "key" : "aggregate_report_error%",
+        "name" : "Error Rate",
+        "index" : 9
+      }, {
+        "key" : "aggregate_report_rate",
+        "name" : "Hits per Second",
+        "index" : 10
+      }, {
+        "key" : "aggregate_report_bandwidth",
+        "name" : "Avg. Bandwidth [KB/s]",
+        "index" : 11
+      }, {
+        "key" : "aggregate_report_stddev",
+        "name" : "Std. Deviation",
+        "index" : 12
+      } ],
+      "data" : [ ],
+      "total" : {
+        "label" : "TOTAL",
+        "metrics" : {
+          "average" : 0.0,
+          "aggregate_report_max" : -9.223372036854776E18,
+          "aggregate_report_rate" : 0.0,
+          "aggregate_report_95%_line" : 0.0,
+          "aggregate_report_99%_line" : 0.0,
+          "aggregate_report_stddev" : 0.0,
+          "aggregate_report_90%_line" : 0.0,
+          "aggregate_report_error%" : 0.0,
+          "aggregate_report_min" : 9.223372036854776E18,
+          "aggregate_report_bandwidth" : 0.0,
+          "aggregate_report_median" : 0.0,
+          "aggregate_report_count" : 0.0
+        }
+      }
+    },
+    "Requests_Summary.csv" : {
+      "name" : "Requests_Summary.csv",
+      "header" : [ {
+        "key" : "sampler_label",
+        "name" : "Label",
+        "index" : 0
+      }, {
+        "key" : "aggregate_report_count",
+        "name" : "#Samples",
+        "index" : 1
+      }, {
+        "key" : "average",
+        "name" : "Average [ms]",
+        "index" : 2
+      }, {
+        "key" : "aggregate_report_median",
+        "name" : "Median [ms]",
+        "index" : 3
+      }, {
+        "key" : "aggregate_report_90%_line",
+        "name" : "90% line [ms]",
+        "index" : 4
+      }, {
+        "key" : "aggregate_report_95%_line",
+        "name" : "95% line [ms]",
+        "index" : 5
+      }, {
+        "key" : "aggregate_report_99%_line",
+        "name" : "99% line [ms]",
+        "index" : 6
+      }, {
+        "key" : "aggregate_report_min",
+        "name" : "Minimum [ms]",
+        "index" : 7
+      }, {
+        "key" : "aggregate_report_max",
+        "name" : "Maximum [ms]",
+        "index" : 8
+      }, {
+        "key" : "aggregate_report_error%",
+        "name" : "Error Rate",
+        "index" : 9
+      }, {
+        "key" : "aggregate_report_rate",
+        "name" : "Hits per Second",
+        "index" : 10
+      }, {
+        "key" : "aggregate_report_bandwidth",
+        "name" : "Avg. Bandwidth [KB/s]",
+        "index" : 11
+      }, {
+        "key" : "aggregate_report_stddev",
+        "name" : "Std. Deviation",
+        "index" : 12
+      } ],
+      "data" : [ {
+        "label" : "001_SIGS",
+        "metrics" : {
+          "average" : 29140.0,
+          "aggregate_report_max" : 35434.0,
+          "aggregate_report_rate" : 2.0,
+          "aggregate_report_95%_line" : 32573.0,
+          "aggregate_report_99%_line" : 33469.0,
+          "aggregate_report_stddev" : 170734.0,
+          "aggregate_report_90%_line" : 31271.0,
+          "aggregate_report_error%" : 100.0,
+          "aggregate_report_min" : 26677.0,
+          "aggregate_report_bandwidth" : 1059.0,
+          "aggregate_report_median" : 28796.0,
+          "aggregate_report_count" : 151.0
+        }
+      } ],
+      "total" : {
+        "label" : "TOTAL",
+        "metrics" : {
+          "average" : 29140.0,
+          "aggregate_report_max" : 35434.0,
+          "aggregate_report_rate" : 2.0,
+          "aggregate_report_95%_line" : 32573.0,
+          "aggregate_report_99%_line" : 33469.0,
+          "aggregate_report_stddev" : 170734.0,
+          "aggregate_report_90%_line" : 31271.0,
+          "aggregate_report_error%" : 100.0,
+          "aggregate_report_min" : 26677.0,
+          "aggregate_report_bandwidth" : 1059.0,
+          "aggregate_report_median" : 28796.0,
+          "aggregate_report_count" : 151.0
+        }
+      }
+    }
+  },
+  "responseCodes" : {
+    "001_SIGS-rc-422" : 151
+  },
+  "criteria" : {
+    "status" : "FAIL",
+    "criteria" : [ {
+      "name" : "EXAMPLE Criterion Response < 2 sec",
+      "status" : "FAIL"
+    }, {
+      "name" : "EXAMPLE Criterion CPU < 75",
+      "status" : "PASS"
+    }, {
+      "name" : "EXAMPLE Criterion No Errors",
+      "status" : "FAIL"
+    } ]
+  },
+  "testConfiguration" : {
+    "testPlanComment" : "",
+    "threadGroups" : [ {
+      "name" : "VirtualUsers",
+      "implementation" : "DistributedConcurrencyThreadGroup",
+      "maxVirtualUsers" : 100,
+      "rampUp" : "12",
+      "duration" : "2",
+      "timeUnit" : "MINUTES"
+    } ]
+  },
+  "samplerSummaryPath" : "csv/Requests_Summary.csv"
+}
