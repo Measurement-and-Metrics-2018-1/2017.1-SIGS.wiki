@@ -4,15 +4,18 @@
 | **01/06/2018** | 0.2 | Elaboração da estrutura do artefato | Gabriel Ziegler |
 | **02/06/2018** | 0.3 | Adição dos gráficos do teste de estresse com 50, 500 e 2500 requisições| Gabriel Ziegler |
 | **03/06/2018** | 0.4 | Análise dos resultados das medições do teste de estresse| Gabriel Ziegler |
+| **22/06/2018** | 0.5 | Linking Smartmeter to tools, linking coleta |
 
 # Performance
 
 As medições apresentadas a seguir seguem os planejamentos levantados no [GQM de Performance](GQM-Performance).
 
 ## Ferramenta utilizada para a coleta
-
-[Apache JMeter](http://jmeter.apache.org/download_jmeter.cgi?Preferred=ftp%3A%2F%2Fapache.mirrors.tds.net%2Fpub%2Fapache.org%2F)
-
+<img src=https://jmeter.apache.org/images/jmeter.png><br>
+[Apache JMeter](http://jmeter.apache.org/download_jmeter.cgi?Preferred=ftp%3A%2F%2Fapache.mirrors.tds.net%2Fpub%2Fapache.org%2F)<br>
+[SmartMeter](https://www.smartmeter.io)
+## A Coleta
+Para uma análise mais aprofundada do processo de coleta das métricas de performance, [clique aqui](https://github.com/Measurement-and-Metrics-2018-1/2017.1-SIGS/wiki/Coleta-de-M%C3%A9tricas)
 ## Análise dos resultados
 
 A análise dos resultados foi feita utilizando de ferramentas como [Jupyter](http://jupyter.org/) e [Plotly](https://plot.ly/) como recursos de visualização de dados em cima das métricas geradas com as [ferramentas de medição](Ferramentas-Performance).
