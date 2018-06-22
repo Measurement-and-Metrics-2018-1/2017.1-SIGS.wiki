@@ -5,16 +5,6 @@
 | **02/06/2018** | 0.3 | Adição dos gráficos do teste de estresse com 50, 500 e 2500 requisições| Gabriel Ziegler |
 | **03/06/2018** | 0.4 | Análise dos resultados das medições do teste de estresse| Gabriel Ziegler |
 
-# Usabilidade
-
-As medições apresentadas a seguir seguem os planejamentos levantados no [GQM de Usabilidade](GQM-Usabilidade).
-
-## Ferramenta utilizada para a coleta
-
-## Análise dos resultados
-
-## Providências a serem tomadas
-
 # Performance
 
 As medições apresentadas a seguir seguem os planejamentos levantados no [GQM de Performance](GQM-Performance).
