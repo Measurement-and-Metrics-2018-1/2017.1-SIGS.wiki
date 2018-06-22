@@ -55,6 +55,25 @@ ____
 
 ## Análise
 
+<p align="justify">
+Os testes realizados acima possuem resultados com alto grau de correlação, isto é, os procedimentos efetuados durante o teste do sistema afetaram de forma congruente todos os setores acima analisados. Os gráficos apresentados acima apresentam <b>três etapas</b> principais mais acentuadas que devemos analisar. Essas três etapas se dão pelas diferentes funcionalidades que foram estressadas ao longo do teste de uso. Podemos definir essas três etapas da seguinte maneira.
+
+* Primeira etapa:
+
+<b>Cenário</b>: Usuário conhecendo o sistema e navegando por páginas que aparecem no menu principal.
+
+Nessa etapa, o sistema não apresenta alta demanda de recursos computacionais localmente e nem dos servidores.
+
+* Segunda etapa:
+
+<b>Cenário</b>: Usuário usando de funcionalidades que usam de requisições HTTP, leitura e escrita no disco rígido, etc. 
+	
+	* Ex: Gerar Relatórios
+
+Esta etapa se caracteriza por tem uma alta demanda de recursos computacionais. Os picos nos gráficos, que representam alto número de requisições de diversos usuários diferentes acompanha uma crescente de aumento na latência das respostas do servidor e aumento também no número de requisições falha.
+
+</p>
+
 ____
 
 ### Threads State Over time
