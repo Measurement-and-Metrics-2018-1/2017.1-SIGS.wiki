@@ -1,3 +1,8 @@
 | Data | Versão | Descrição | Autor(es) |
 | :---: | :---: | --- | :---: |
 | **27/05/2018** | 0.1 | Criação do Documento | Gabriel Ziegler |
+
+
+## Relatos
+## Thiago Ferreira
+A disciplina de medição para mim, a princípio me afastou um pouco, minhas primeiras experiências, nos TBL's #1 e #2 foram bem frustrantes, principalmente no primeiro, que, mesmo tendo lido as 70 páginas de texto, obtive um resultado bem abaixo do esperado, provavelmente porque, o primeiro tbl foi feito com a intenção dos alunos fazerem apelações, entretanto, isso acabou me desmotivando bastante, em uma matéria que eu havia acabado de começar, isso resultando em uma negligência quanto à leitura do segundo TBL, que mesmo assim, tive que ler depois de tirar outra nota baixa na parte individual do tbl, para que fosse possível fazer o GQM do projeto de medição. <br> Entretanto, apesar dos dois primeiros tbls terem me desmotivado, me vi em uma situação melhor nos TBL's 3 e 4, onde eu consegui um bom desempenho. Na primeira parte do trabalho de medição, eu senti que não só eu mas toda a turma estava meio perdida, por falta de orientação de um objetivo final, eu acredito que isso poderia ser melhorado. Caso, tivesse ocorrido, uma preparação melhor, que fosse além da leitura e houvesse uma orientação melhor para o trabalho, eu acredito que este, poderia ser um ponto muito positivo na disciplina. Eu gostei muito de poder aprender a fazer medições, poder fazer análises desses resultados e principalmente da coleta de métricas de performance, que foram as quais eu fiquei responsável por fazer, o que acabou sendo um ponto muito positivo na disciplina. Também achei que a parte de responder as perguntas do TBL em grupo foi um ponto bem positivo.
