@@ -6,6 +6,7 @@
 | **03/06/2018** | 0.4 | Análise dos resultados das medições do teste de estresse| Gabriel Ziegler |
 | **22/06/2018** | 0.5 | Linking Smartmeter to tools, linking coleta |
 | **22/06/2018** | 0.6 | Adição de gráficos dos testes de **Server Hits**, **Transactions/Seconds**, **Controller Byter Over Time**, **Response Codes/Seconds**, **Threads Over Time**, **Response Times Percentiles**, **Local Performance** | Gabriel Ziegler|
+| **22/06/2018** | 0.7 | Adição de análise dos resultados dos testes de uso | Gabriel Ziegler|
 
 # Performance
 
@@ -67,8 +68,8 @@ Nessa etapa, o sistema não apresenta alta demanda de recursos computacionais lo
 * Segunda etapa:
 
 <b>Cenário</b>: Usuário usando de funcionalidades que usam de requisições HTTP, leitura e escrita no disco rígido, etc. 
-	
-	* Ex: Gerar Relatórios
+
+<b>Ex: Gerar Relatórios</b>
 
 Esta etapa se caracteriza por tem uma alta demanda de recursos computacionais. Os picos nos gráficos, que representam alto número de requisições de diversos usuários diferentes acompanha uma crescente de aumento na latência das respostas do servidor e aumento também no número de requisições falha.
 
