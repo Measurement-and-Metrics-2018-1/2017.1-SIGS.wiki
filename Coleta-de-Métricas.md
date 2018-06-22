@@ -14,8 +14,9 @@ Para a medição do teste do consumo de RAM e CPU, foi decidido que seria realiz
 Com o problema da ferramenta agora solucionado, partiu-se para a medição, onde, primeiramente, foi realizado uma tentativa de coleta, listando os urls do site para que fossem testados, mas logo depois foi descoberto o modo de recorder do SmartMeter, onde posteriormente, seria realizada uma navegação no site utilizando o browser do recorder, onde que, foram executadas, todas as funcionalidades aparentes do aplicativo e, simultaneamente, foram gravados esses dados, para que, estes fossem aplicados ao plano de testes e retornassem métricas e resultados da medição. Estes gráficos, com a seguinte análise podem ser vistos no link disponibilizado ao final da página.
 
 ## Plano de Testes SmartMeter final
-<img src=https://imgur.com/9spKl0U>
-<img src=https://imgur.com/qfesM4G>
+<img src=https://i.imgur.com/9spKl0U.jpg><br>
+<img src=https://i.imgur.com/qfesM4G.jpg>
+
 
 #### [Clique aqui para visualizar os resultados](https://github.com/Measurement-and-Metrics-2018-1/2017.1-SIGS/wiki/An%C3%A1lise-das-M%C3%A9tricas#performance)
 
