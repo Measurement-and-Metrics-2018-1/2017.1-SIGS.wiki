@@ -4,9 +4,10 @@
 | **01/06/2018** | 0.2 | Elaboração da estrutura do artefato | Gabriel Ziegler |
 | **02/06/2018** | 0.3 | Adição dos gráficos do teste de estresse com 50, 500 e 2500 requisições| Gabriel Ziegler |
 | **03/06/2018** | 0.4 | Análise dos resultados das medições do teste de estresse| Gabriel Ziegler |
-| **22/06/2018** | 0.5 | Linking Smartmeter to tools, linking coleta |
+| **22/06/2018** | 0.5 | Linking Smartmeter to tools, linking coleta |Thiago Ferreira|
 | **22/06/2018** | 0.6 | Adição de gráficos dos testes de **Server Hits**, **Transactions/Seconds**, **Controller Byter Over Time**, **Response Codes/Seconds**, **Threads Over Time**, **Response Times Percentiles**, **Local Performance** | Gabriel Ziegler|
 | **22/06/2018** | 0.7 | Adição de análise dos resultados dos testes de uso | Gabriel Ziegler|
+| **22/06/2018** | 0.8 | Adição de análise dos resultados dos testes de desempenho local e aumento de threads | Thiago Ferreira|
 
 # Performance
 
@@ -85,15 +86,16 @@ ____
 ### Threads State Over time
 
 ![Threads State Over time](Metrics/Performance/data/graphs/ThreadsStateOverTime.png)
-
-### Response Times Percentiles
-
-![Response Times Percentiles](Metrics/Performance/data/graphs/ResponseTimesPercentiles.png)
-
+### Análise
+Durante a execução dos testes, no plano de teste, estabeleceu-se um aumento de threads para atuarem no sistema, evantando o número de usuários virtuais por 1 a cada 7,2 segundos, durante 12 minutos, totalizando um total de 100 ramp-ups/threads.<br>
+Fazendo uma relação com os demais gráficos gerados, pode-se observar que, mesmo elevando o número de usuários para 100, gradativamente, não houve uma diferença considerável se tomado em conta os demais resultados.
+_____
 ### Local Performance
 
 ![Local Performance](Metrics/Performance/data/graphs/LocalPerfMon.png)
-
+### Análise
+O gráfico de desempenho local, derivado do teste realizado, representa a quantidade de memória RAM e CPU que o uso contínuo do sistema, durante a realização do teste,consumia.<br> 
+Com o gráfico gerado, pode-se observar que, o sistema testado não gerou um impacto de consumo muito grande no sistema testante, tendo um uso de memória RAM fortemente constante e um consumo de CPU baixo com exceção da primeira instância, provavelmente devido ao ínicio do teste e a instância final que consistia da etapa de geração de relatórios, analisada anteriormente.
 ___
 
 ## Análise
