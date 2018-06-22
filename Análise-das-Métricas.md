@@ -3,7 +3,7 @@
 | **27/05/2018** | 0.1 | Criação do Documento | Gabriel Ziegler |
 | **01/06/2018** | 0.2 | Elaboração da estrutura do artefato | Gabriel Ziegler |
 | **02/06/2018** | 0.3 | Adição dos gráficos do teste de estresse com 50, 500 e 2500 requisições| Gabriel Ziegler |
-| **03/06/2018** | 0.3 | Análise dos resultados das medições do teste de estresse| Gabriel Ziegler |
+| **03/06/2018** | 0.4 | Análise dos resultados das medições do teste de estresse| Gabriel Ziegler |
 
 # Usabilidade
 
@@ -15,7 +15,6 @@ As medições apresentadas a seguir seguem os planejamentos levantados no [GQM d
 
 ## Providências a serem tomadas
 
-
 # Performance
 
 As medições apresentadas a seguir seguem os planejamentos levantados no [GQM de Performance](GQM-Performance).
@@ -26,7 +25,7 @@ As medições apresentadas a seguir seguem os planejamentos levantados no [GQM d
 
 ## Análise dos resultados
 
-A análise dos resultados foi feita utilizando em notebooks do Jupyter IPython.
+A análise dos resultados foi feita utilizando de ferramentas como [Jupyter](http://jupyter.org/) e [Plotly](https://plot.ly/) como recursos de visualização de dados em cima das métricas geradas com as [ferramentas de medição](Ferramentas-Performance).
 
 Um gráfico apresentado foi o de latência por requisições executadas pela ferramenta de teste.
 
