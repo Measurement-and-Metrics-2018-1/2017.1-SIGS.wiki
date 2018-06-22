@@ -5,17 +5,68 @@
 | **02/06/2018** | 0.3 | Adição dos gráficos do teste de estresse com 50, 500 e 2500 requisições| Gabriel Ziegler |
 | **03/06/2018** | 0.4 | Análise dos resultados das medições do teste de estresse| Gabriel Ziegler |
 | **22/06/2018** | 0.5 | Linking Smartmeter to tools, linking coleta |
+| **22/06/2018** | 0.6 | Adição de gráficos dos testes de **Server Hits**, **Transactions/Seconds**, **Controller Byter Over Time**, **Response Codes/Seconds**, **Threads Over Time**, **Response Times Percentiles**, **Local Performance** | Gabriel Ziegler|
 
 # Performance
 
+## Testes do sistema em uso
+
+### Server Hits Per Second
+
+![Hits Per Second](Metrics/Performance/data/graphs/HitsPerSecond.png)
+
+### Transactions Per Second
+
+![Transactions Per Second](Metrics/Performance/data/graphs/TransactionsPerSecond.png)
+
+### Controller Bytes Through put OverTime
+
+![Controller Bytes Through put OverTime](Metrics/Performance/data/graphs/ControllerBytesThroughputOverTime.png)
+
+### Response Codes Per Second
+
+![Response Codes Per Second](Metrics/Performance/data/graphs/ResponseCodesPerSecond.png)
+
+____
+
+## Análise
+
+____
+
+### Threads State Over time
+
+![Threads State Over time](Metrics/Performance/data/graphs/ThreadsStateOverTime.png)
+
+### Response Times Percentiles
+
+![Response Times Percentiles](Metrics/Performance/data/graphs/ResponseTimesPercentiles.png)
+
+### Local Performance
+
+![Local Performance](Metrics/Performance/data/graphs/LocalPerfMon.png)
+
+___
+
+## Análise
+
+____
+
 As medições apresentadas a seguir seguem os planejamentos levantados no [GQM de Performance](GQM-Performance).
 
-## Ferramenta utilizada para a coleta
-<img src=https://jmeter.apache.org/images/jmeter.png><br>
-[Apache JMeter](http://jmeter.apache.org/download_jmeter.cgi?Preferred=ftp%3A%2F%2Fapache.mirrors.tds.net%2Fpub%2Fapache.org%2F)<br>
+## Ferramentas utilizada para a coleta de métricas
+
+<img src=https://jmeter.apache.org/images/jmeter.png>
+
+<br><br>
+
+[Apache JMeter](http://jmeter.apache.org/download_jmeter.cgi?Preferred=ftp%3A%2F%2Fapache.mirrors.tds.net%2Fpub%2Fapache.org%2F)
+
 [SmartMeter](https://www.smartmeter.io)
+
 ## A Coleta
+
 Para uma análise mais aprofundada do processo de coleta das métricas de performance, [clique aqui](https://github.com/Measurement-and-Metrics-2018-1/2017.1-SIGS/wiki/Coleta-de-M%C3%A9tricas)
+
 ## Análise dos resultados
 
 A análise dos resultados foi feita utilizando de ferramentas como [Jupyter](http://jupyter.org/) e [Plotly](https://plot.ly/) como recursos de visualização de dados em cima das métricas geradas com as [ferramentas de medição](Ferramentas-Performance).
