@@ -13,5 +13,9 @@ A equipe utilizou da ferramenta para elaborar um plano de testes, onde, este ser
 Para a medição do teste do consumo de RAM e CPU, foi decidido que seria realizada a mudança da ferramenta que estavamos utilizando. Durante o teste, encontrou-se certa dificuldade em elaborar, com o JMeter puro, um plano de testes efetivo e para realizar o teste do aplicativo, devido a isto, a equipe fez uma análise das ferramentas que tinham sido levantadas, vendo, qual tinha a melhor usabilidade e proporcionaria uma melhor coleta para a medição.<br> Após análise, a equipe fez uso da versão de testes do [SmartMeter](https://www.smartmeter.io/), que, ao final, é uma versão modificada do JMeter, com funcionalidades extras e maior adequação para a coleta de métricas de performance, tendo, além disso tudo, um modo de navegação, que acabaria por solucionar o impecílio de realizar o login no sistema.<br>
 Com o problema da ferramenta agora solucionado, partiu-se para a medição, onde, primeiramente, foi realizado uma tentativa de coleta, listando os urls do site para que fossem testados, mas logo depois foi descoberto o modo de recorder do SmartMeter, onde posteriormente, seria realizada uma navegação no site utilizando o browser do recorder, onde que, foram executadas, todas as funcionalidades aparentes do aplicativo e, simultaneamente, foram gravados esses dados, para que, estes fossem aplicados ao plano de testes e retornassem métricas e resultados da medição. Estes gráficos, com a seguinte análise podem ser vistos no link disponibilizado ao final da página.
 
-[Clique aqui para visualizar os resultados](https://github.com/Measurement-and-Metrics-2018-1/2017.1-SIGS/wiki/An%C3%A1lise-das-M%C3%A9tricas#performance)
+## Plano de Testes SmartMeter final
+![](https://imgur.com/9spKl0U) 
+![](https://imgur.com/qfesM4G)
+
+#### [Clique aqui para visualizar os resultados](https://github.com/Measurement-and-Metrics-2018-1/2017.1-SIGS/wiki/An%C3%A1lise-das-M%C3%A9tricas#performance)
 
