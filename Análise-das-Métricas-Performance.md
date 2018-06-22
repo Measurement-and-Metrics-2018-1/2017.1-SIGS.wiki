@@ -9,6 +9,30 @@
 
 # Performance
 
+As medições apresentadas a seguir seguem os planejamentos levantados no [GQM de Performance](GQM-Performance).
+
+## Ferramentas utilizada para a coleta de métricas
+
+<img src=https://jmeter.apache.org/images/jmeter.png>
+
+<br><br>
+
+[Apache JMeter](http://jmeter.apache.org/download_jmeter.cgi?Preferred=ftp%3A%2F%2Fapache.mirrors.tds.net%2Fpub%2Fapache.org%2F)
+
+[SmartMeter](https://www.smartmeter.io)
+
+## A Coleta
+
+Para uma análise mais aprofundada do processo de coleta das métricas de performance, [clique aqui](https://github.com/Measurement-and-Metrics-2018-1/2017.1-SIGS/wiki/Coleta-de-M%C3%A9tricas)
+
+## Análise dos resultados
+
+A análise dos resultados foi feita utilizando de ferramentas como [Jupyter](http://jupyter.org/) e [Plotly](https://plot.ly/) como recursos de visualização de dados em cima das métricas geradas com as [ferramentas de medição](Ferramentas-Performance).
+
+Um gráfico apresentado foi o de latência por requisições executadas pela ferramenta de teste.
+
+___
+
 ## Testes do sistema em uso
 
 ### Server Hits Per Second
@@ -51,27 +75,7 @@ ___
 
 ____
 
-As medições apresentadas a seguir seguem os planejamentos levantados no [GQM de Performance](GQM-Performance).
-
-## Ferramentas utilizada para a coleta de métricas
-
-<img src=https://jmeter.apache.org/images/jmeter.png>
-
-<br><br>
-
-[Apache JMeter](http://jmeter.apache.org/download_jmeter.cgi?Preferred=ftp%3A%2F%2Fapache.mirrors.tds.net%2Fpub%2Fapache.org%2F)
-
-[SmartMeter](https://www.smartmeter.io)
-
-## A Coleta
-
-Para uma análise mais aprofundada do processo de coleta das métricas de performance, [clique aqui](https://github.com/Measurement-and-Metrics-2018-1/2017.1-SIGS/wiki/Coleta-de-M%C3%A9tricas)
-
-## Análise dos resultados
-
-A análise dos resultados foi feita utilizando de ferramentas como [Jupyter](http://jupyter.org/) e [Plotly](https://plot.ly/) como recursos de visualização de dados em cima das métricas geradas com as [ferramentas de medição](Ferramentas-Performance).
-
-Um gráfico apresentado foi o de latência por requisições executadas pela ferramenta de teste.
+## Testes de *stress*
 
 ### Gráfico com 50 requisições
 
