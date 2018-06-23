@@ -18,3 +18,7 @@ A disciplina de medição para mim, a princípio me afastou um pouco, minhas pri
 
 <b>Relato do trabalho:</b> Achei que poderia ter mais explicações sobre tomadas de decisão a partir das métricas encontradas, como proceder em cada cenário.
 </p>
+
+## Bruno Matias
+
+Referente a metodologia da disciplina(TBL), como ponto positivo isentiva os alunos a buscarem conhecimento, e isso é algo que soma muito na vida acadêmica, mas por outro lado, deixar inteiramente muito conteúdo a cargo do estudante pode ser ruim. Em relação ao trabalho, proporcionou bastante experiencia prática no conteúdo da disciplina, o que é, para mim, de suma importância para a formação. 
