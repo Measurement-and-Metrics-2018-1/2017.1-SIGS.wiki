@@ -77,7 +77,7 @@ Para a métrica 1.3.1 - Clareza de mensagem, feita separadamente, foram listadas
 
 |  | |
 | --- | --- |
-| **M 1.3.1** | A= Número de mensagens assimiladas<br>B = Número total de mensagens implementadas A = 33<br>B = 38 <br>Formula: X = A/B<br>Resultado: 0.86 |
+| **M 1.3.1** | A= Número de mensagens assimiladas<br>B = Número total de mensagens implementadas<br> A = 33<br>B = 38 <br>Formula: X = A/B<br>Resultado: 0.86 |
 
 ## Análise dos resultados
 
