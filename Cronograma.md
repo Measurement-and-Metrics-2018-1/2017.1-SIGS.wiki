@@ -7,6 +7,7 @@
 | **24/04/2018** | 0.3 | Revisão  | Carlos Aragon |
 | **28/04/2018** | 1.0 | Adicionar introdução e referencial teórico | Bruno Matias Casas |
 | **28/05/2018** | 1.1 | Adição de atividades para trabalho 2 | Gabriel Ziegler |
+| **23/06/2018** | 1.2 | Atualização de atividades para trabalho 2 | Gabriel Ziegler |
 
 ## 2018
 
@@ -81,10 +82,27 @@
 * Análise dos resultados obtidos nas medições de performance - Gabriel Ziegler **0%**
 * Decisão de providências a serem tomadas (Performance) - Gabriel Ziegler **0%**
 
-### 5 de Junho
-
-* **Entrega 2 trabalho**
-
 ### 14 de Junho
 
 * 2ª Checkpoint
+
+### 20 de Junho
+
+* Execução das medições planejadas de Usabilidade - Carlos Aragon, Bruno Matias, Wallacy Coutinho **0%**
+* Análise dos resultados obtidos nas medições de usabilidade - Carlos Aragon, Bruno Matias, Wallacy Coutinho **0%**
+* Decisão de providências a serem tomadas (Usabilidade) - Carlos Aragon, Bruno Matias, Wallacy Coutinho **0%**
+* Execução das medições planejadas de Perfomance - Thiago Ferreira **100%**
+* Análise dos resultados obtidos nas medições de performance - Gabriel Ziegler, Thiago Ferreira **50%**
+* Decisão de providências a serem tomadas (Performance) - Gabriel Ziegler, Thiago Ferreira **50%**
+* Relatos do trabalho - Gabriel Ziegler, Thiago Ferreira, Carlos Aragon, Bruno Matias, Wallacy Coutinho **0%**
+
+### 23 de Junho
+
+* Execução das medições planejadas de Usabilidade - Carlos Aragon, Bruno Matias, Wallacy Coutinho **100%**
+* Análise dos resultados obtidos nas medições de usabilidade - Carlos Aragon, Bruno Matias, Wallacy Coutinho **100%**
+* Decisão de providências a serem tomadas (Usabilidade) - Carlos Aragon, Bruno Matias, Wallacy Coutinho **100%**
+* Execução das medições planejadas de Perfomance - Thiago Ferreira **100%**
+* Análise dos resultados obtidos nas medições de performance - Gabriel Ziegler, Thiago Ferreira **100%**
+* Decisão de providências a serem tomadas (Performance) - Gabriel Ziegler, Thiago Ferreira **100%**
+* Relatos do trabalho - Gabriel Ziegler, Thiago Ferreira, Carlos Aragon, Bruno Matias, Wallacy Coutinho **100%**
+* Entrega final.
