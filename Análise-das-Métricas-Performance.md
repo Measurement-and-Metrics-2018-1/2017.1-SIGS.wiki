@@ -94,21 +94,22 @@ ____
 ### Threads State Over time
 
 ![Threads State Over time](Metrics/Performance/data/graphs/ThreadsStateOverTime.png)
+
 ### Análise
+
 Durante a execução dos testes, no plano de teste, estabeleceu-se um aumento de threads para atuarem no sistema, evantando o número de usuários virtuais por 1 a cada 7,2 segundos, durante 12 minutos, totalizando um total de 100 ramp-ups/threads.<br>
 Fazendo uma relação com os demais gráficos gerados, pode-se observar que, mesmo elevando o número de usuários para 100, gradativamente, não houve uma diferença considerável se tomado em conta os demais resultados.
 _____
+
 ### Local Performance
 
 ![Local Performance](Metrics/Performance/data/graphs/LocalPerfMon.png)
+
 ### Análise
+
 O gráfico de desempenho local, derivado do teste realizado, representa a quantidade de memória RAM e CPU que o uso contínuo do sistema, durante a realização do teste,consumia.<br> 
 Com o gráfico gerado, pode-se observar que, o sistema testado não gerou um impacto de consumo muito grande no sistema testante, tendo um uso de memória RAM fortemente constante e um consumo de CPU baixo com exceção da primeira instância, provavelmente devido ao ínicio do teste e a instância final que consistia da etapa de geração de relatórios, analisada anteriormente.
 ___
-
-## Análise
-
-____
 
 ## Testes de *stress*
 
@@ -142,4 +143,16 @@ Comportamento do sistema com mais divergências. Mínimos entre 200 e 250, com a
 
 Comportamento equilibrado em duas faixas predominantes. Mínimos aproximadamente em 200, com alguns *outliers* ultrapassando 250. Máximas entre 350 e 450 de latência com alguns *outliers* ultrapassando 500 e um ponto perto de 1000 de latência. O sistema mostrou-se mais vulnerável nesse teste, onde o *estresse* gerado ao sistema foi maior.
 
+## Conclusões
+
+Quanto as análises das métricas coletadas nos testes de performance e a análise dessas comparando com as baselines propostas no plano de medição, vemos que as baselines, apesar de darem uma ideia um tanto quanto abstrata, batem com os resultados dos testes realizados.
+
+O sistema no quesíto **performance**, apresenta um rendimento sólido com uma quantidade reduzida de usuários (50 usuários por vez), algumas requisições começam a ter latências maiores e maior índice de falhas quando o número de usuários cresce. Isso pode se dar pelo sistema de hospedagem utilizado, pela modelagem do banco de dados, pela complexidade de código, número de APIs utilizadas, quantidade de requisições por tarefas, etc.
+
 ## Providências a serem tomadas
+
+Uma vez que concluída as medições, o time de medição analisa que o sistema, caso vir a ser utilizado por um número maior que o atual de usuários (mais que 50 usuários em paralelo), deverá atualizar os hardwares e serviços que o mantém ativo, como: servidor de hospedagem do sistema.
+
+Além disso, os códigos fonte do sistema devem ser reavalidos visando: número de APIs utilizadas, complexidade de funções e modelagem do banco de dados.
+
+Uma vez que essas etapas forem solucionadas, deverá-se gerar um novo plano de medição e novas métricas para analisar a evolução da baseline.
