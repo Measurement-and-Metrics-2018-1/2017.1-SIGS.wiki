@@ -8,6 +8,8 @@
 | **22/06/2018** | 0.6 | Adição de gráficos dos testes de **Server Hits**, **Transactions/Seconds**, **Controller Byter Over Time**, **Response Codes/Seconds**, **Threads Over Time**, **Response Times Percentiles**, **Local Performance** | Gabriel Ziegler|
 | **22/06/2018** | 0.7 | Adição de análise dos resultados dos testes de uso | Gabriel Ziegler|
 | **22/06/2018** | 0.8 | Adição de análise dos resultados dos testes de desempenho local e aumento de threads | Thiago Ferreira|
+| **22/06/2018** | 0.9 | Adição de análise das etapas do teste realizado | Gabriel Ziegler |
+| **23/06/2018** | 1.0 | Conclusão e providências a serem tomadas | Gabriel Ziegler |
 
 # Performance
 
@@ -78,6 +80,12 @@ Nessa etapa, o sistema não apresenta alta demanda de recursos computacionais lo
 <b>Ex: Gerar Relatórios</b>
 
 Esta etapa se caracteriza por tem uma alta demanda de recursos computacionais. Os picos nos gráficos, que representam alto número de requisições de diversos usuários diferentes acompanha uma crescente de aumento na latência das respostas do servidor e aumento também no número de requisições falha.
+
+### Terceira etapa:
+
+<b>Cenário</b>: Usuário usando de funcionalidades que usam de requisições HTTP, leitura e escrita no disco rígido, etc.
+
+Essa etapa compreende as ações que o usuário produziria após a geração de relatórios, essas ações geram demanda computacional assim como a etapa 2, porém uma demanda de menor esforço para o sistema processar.
 
 </p>
 
