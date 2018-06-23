@@ -15,8 +15,9 @@ Na entrevista, pedimos que o entrevistado entrasse no link da aplicação, e exe
 
 O checklist foi montado seguindo um conjunto de funcionalidades acessíveis pelo coordenador, que são elas:
 
-| F02 - Manter Sessão de Usuário |
+|  |
 | --- |
+| F02 - Manter Sessão de Usuário |
 | F03 - Solicitar Cadastro |
 | F06 - Manter Turma |
 | F07 - Manter Alocações |
@@ -49,32 +50,34 @@ obs: Devido a imprevisto ocorrido durante a entrevista, algumas questões do che
 
 Com isso é possível coletar as informações necessárias para obtenção das métricas:
 
-| **M 1.1.1** | A = Numero funções (ou tipos de função) descritas de forma compreensívelB = Número total de funções (ou tipos de função) A = 4B = 8Formula: X = A/BResultado: 0.5 |
+|  | |
 | --- | --- |
-| **M 1.1.2** | A = Número de funções implementadas com capacidade de demonstração B = Número total de funções que necessitam de capacidade de demonstração A = 0B = 4Formula: X = A/BResultado: 0 |
-| **M 1.2.1** | A= Números de funções descritas corretamenteB= Total de função implementadasA = 2B = 8Formula: X = A/BResultado: 0.25 |
-| **M 1.3.2** | A = Número de funções implementadas que podem ser customizadas durante a operaçãoB = Número de funções que requerem a capacidade de customizaçãoA = 4B = 7Formula: X = A/BResultado: 0.57 |
-| **M 1.3.3** | A = Número de operações que se comportam de forma inconsistenteB = Número total de operações que se comportam de forma similarA = 0B = 1Formula: X = A/BResultado: 0 |
-| **M 1.4.1** | A = Número de itens de entrada checados para a validação dos dados B = Número de itens de entrada que necessitam de checagem para a validação de dados A = 7B = 7Formula: X = A/BResultado: 1 |
-| **M 1.5.1** | A = Número de funções acessíveis à pessoas com algum tipo de deficiênciaB = Número total de funções implementadas A = 0B = 8Formula: X = A/BResultado: |
-| **M 1.6.1** | A = Número de tipos de elementos de interface que podem ser personalizados.B = Número total de tipos de elementos de interface A = 14B = 87Formula: X = A/BResultado: 0.16 |
+| **M 1.1.1** | A = Numero funções (ou tipos de função) descritas de forma compreensível<br>B = Número total de funções (ou tipos de função)<br> A = 4<br>B = 8<br>Formula: X = A/B<br>Resultado: 0.5 |
+| **M 1.1.2** | A = Número de funções implementadas com capacidade de demonstração <br>B = Número total de funções que necessitam de capacidade de demonstração<br> A = 0<br>B = 4<br>Formula: X = A/B<br>Resultado: 0 |
+| **M 1.2.1** | A= Números de funções descritas corretamente<br>B= Total de função implementadas<br>A = 2<br>B = 8<br>Formula: X = A/B<br>Resultado: 0.25 |
+| **M 1.3.2** | A = Número de funções implementadas que podem ser customizadas durante a operação<br>B = Número de funções que requerem a capacidade de customização<br>A = 4<br>B = 7<br>Formula: X = A/B<br>Resultado: 0.57 |
+| **M 1.3.3** | A = Número de operações que se comportam de forma inconsistente<br>B = Número total de operações que se comportam de forma similar<br>A = 0<br>B = 1<br>Formula: X = A/B<br>Resultado: 0 |
+| **M 1.4.1** | A = Número de itens de entrada checados para a validação dos dados <br>B = Número de itens de entrada que necessitam de checagem para a validação de dados <br>A = 7<br>B = 7<br>Formula: X = A/B<br>Resultado: 1 |
+| **M 1.5.1** | A = Número de funções acessíveis à pessoas com algum tipo de deficiência<br>B = Número total de funções implementadas <br>A = 0<br>B = 8<br>Formula: X = A/B<br>Resultado: 0|
+| **M 1.6.1** | A = Número de tipos de elementos de interface que podem ser personalizados.<br>B = Número total de tipos de elementos de interface<br> A = 14<br>B = 87<br>Formula: X = A/B<br>Resultado: 0.16 |
 
 Observações por funcionalidade referente a métrica 1.6.1:
 
-| **F03** | 1.Registro unb na verdade é matrícula fub2.Checkbox e nome no campo de tipo de usuário3. Possibilidade de retornar a página de login4.Mensagem para o usuário deveria aparecer na mesma página |
+|  | |
 | --- | --- |
-| **F06** | 1.Informação sobre qual turma será deletada2.Possibilidade de voltar para página de listagem de turmas na criação |
-| **F07** | 1.Posição do campo de selecionar sala2.mudar os termo da deslocação, seguir padrão3.liberdade do usuário de voltar para a página anterior |
-| **F08** | 1.Possibilidade de visualizar turmas já alocadas na página de alocação2.Liberdade do usuário de voltar para a página anterior |
-| **F10** | 1.As solicitações de espaço comum recusadas não apresenta histórico2.Na listagem de solicitações há &quot;lixo&quot; em sua apresentação |
+| **F03** | 1.Registro unb na verdade é matrícula fub2.Checkbox e nome no campo de tipo de usuário3. Possibilidade de retornar a página de login4.Mensagem para o usuário deveria aparecer na mesma página |
+| **F06** | 1.Informação sobre qual turma será deletada<br>2.Possibilidade de voltar para página de listagem de turmas na criação |
+| **F07** | 1.Posição do campo de selecionar sala<br>2.mudar os termo da deslocação, seguir padrão<br>3.liberdade do usuário de voltar para a página anterior |
+| **F08** | 1.Possibilidade de visualizar turmas já alocadas na página de alocação<br>2.Liberdade do usuário de voltar para a página anterior |
+| **F10** | 1.As solicitações de espaço comum recusadas não apresenta histórico<br>2.Na listagem de solicitações há &quot;lixo&quot; em sua apresentação |
 | **F11** | 1.O tipo de relatório pode ser personalizado por meio dos campos de filtragem e disposição em uma mesma tela |
 
 Para a métrica 1.3.1 - Clareza de mensagem, feita separadamente, foram listadas todas as mensagens do sistema, assim sendo feita uma revisão, verificando se cada mensagem se encontra compreensível. Com isso foi possível obter dados para obtenção da métrica:
 
 
-
-| **M 1.3.1** | A= Número de mensagens assimiladasB = Número total de mensagens implementadas A = 33B = 38 Formula: X = A/BResultado: 0.86 |
+|  | |
 | --- | --- |
+| **M 1.3.1** | A= Número de mensagens assimiladas<br>B = Número total de mensagens implementadas<br> A = 33<br>B = 38 <br>Formula: X = A/B<br>Resultado: 0.86 |
 
 ## Análise dos resultados
 
@@ -90,13 +93,13 @@ M.1.3.2 - Possibilidade de customização. Referente a esta métrica cuja pontua
 
 M.1.3.3 - Consistência Operacional. Como foi constatado durante a coleta que somente uma das funcionalidades possuíam duas formas de ser acessada, e essas duas formas eram consistentes, pode-se concluir então que o sistema não possui nenhuma inconsistência nesse sentido.
 
- M 1.4.1 - Validação de entrada de dados. Referente a esta métrica cuja pontuação foi de 1, é possível constatar que no contexto de validação de entrada de dados, todos os campos possuem algum tipo de validação.
+M 1.4.1 - Validação de entrada de dados. Referente a esta métrica cuja pontuação foi de 1, é possível constatar que no contexto de validação de entrada de dados, todos os campos possuem algum tipo de validação.
 
- M 1.5.1 - Acessibilidade física. Referente a esta métrica cuja pontuação foi de 0, é possível constatar que o sistema não lida de forma nenhuma com questões de acessibilidade.
+M 1.5.1 - Acessibilidade física. Referente a esta métrica cuja pontuação foi de 0, é possível constatar que o sistema não lida de forma nenhuma com questões de acessibilidade.
 
- M 1.6.1 - Customização estética da interface do usuário - Para esta métrica, cuja pontuação foi de 0.16, mostra que nesse quesito de personalização, o sistema encontra-se dentro de um valor aceitável de qualidade.
+M 1.6.1 - Customização estética da interface do usuário - Para esta métrica, cuja pontuação foi de 0.16, mostra que nesse quesito de personalização, o sistema encontra-se dentro de um valor aceitável de qualidade.
 
- Em suma, baseando-se que os resultados da maioria das métricas coletadas refletem um baixo grau de qualidade nos seus respectivos elementos de usabilidade, é possível concluir que o atual estado da qualidade da  usabilidade do sistema SIGS encontra-se de baixo e portanto passível de melhoria. Tal melhoria pode ser executada segundo a perspectiva dos resultados obtidos.
+Em suma, baseando-se que os resultados da maioria das métricas coletadas refletem um baixo grau de qualidade nos seus respectivos elementos de usabilidade, é possível concluir que o atual estado da qualidade da  usabilidade do sistema SIGS encontra-se de baixo e portanto passível de melhoria. Tal melhoria pode ser executada segundo a perspectiva dos resultados obtidos.
 
 
 
