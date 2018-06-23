@@ -131,7 +131,7 @@ Comportamento do sistema homogêneo entre duas faixas predominantes de latência
 
 #### Análise
 
-Comportamento do sistema com mais divergências. Mínimos entre 200 e 250, com alguns *outliers* ultrapassando 250. Máximas entre 350 e 450 de latência. Comportamento já com algumas discrepâncias.
+Comportamento do sistema com mais divergências. Mínimos entre 200 e 250, com alguns <b>outliers</b>  ultrapassando 250. Máximas entre 350 e 450 de latência. Comportamento já com algumas discrepâncias.
 
 ### Gráfico com 2500 requisições
 
@@ -142,7 +142,7 @@ Comportamento do sistema com mais divergências. Mínimos entre 200 e 250, com a
 #### Análise
 
 <p align="justify">
-Comportamento equilibrado em duas faixas predominantes. Mínimos aproximadamente em 200, com alguns *outliers* ultrapassando 250. Máximas entre 350 e 450 de latência com alguns *outliers* ultrapassando 500 e um ponto perto de 1000 de latência. O sistema mostrou-se mais vulnerável nesse teste, onde o *estresse* gerado ao sistema foi maior.
+Comportamento equilibrado em duas faixas predominantes. Mínimos aproximadamente em 200, com alguns <b>outliers</b>  ultrapassando 250. Máximas entre 350 e 450 de latência com alguns <b>outliers</b>  ultrapassando 500 e um ponto perto de 1000 de latência. O sistema mostrou-se mais vulnerável nesse teste, onde o <b>estresse</b>  gerado ao sistema foi maior.
 </p>
 
 ## Conclusões
