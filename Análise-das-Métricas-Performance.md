@@ -9,7 +9,7 @@
 | **22/06/2018** | 0.7 | Adição de análise dos resultados dos testes de uso | Gabriel Ziegler|
 | **22/06/2018** | 0.8 | Adição de análise dos resultados dos testes de desempenho local e aumento de threads | Thiago Ferreira|
 | **22/06/2018** | 0.9 | Adição de análise das etapas do teste realizado | Gabriel Ziegler |
-| **23/06/2018** | 1.0 | Conclusão e providências a serem tomadas | Gabriel Ziegler |
+| **23/06/2018** | 1.0 | Conclusão e providências a serem tomadas | Gabriel Ziegler e Thiago Ferrreira |
 
 # Performance
 
@@ -139,7 +139,7 @@ Comportamento do sistema com mais divergências. Mínimos entre 200 e 250, com a
     <a href="https://plot.ly/~GabrielZiegler/14/?share_key=eCMfwno2qfC8fhvZuXBMVc" target="_blank" title="request-test-2500" style="display: block; text-align: center;"><img src="https://plot.ly/~GabrielZiegler/14.png?share_key=eCMfwno2qfC8fhvZuXBMVc" alt="request-test-2500" style="max-width: 100%;width: 600px;"  width="600" onerror="this.onerror=null;this.src='https://plot.ly/404.png';" /></a>
 </div>
 
-#### Análise
+#### Análise Uma vez que concluída as medições, o time de medição analisa que o sistema, caso vir a ser utilizado por um número maior que o atual de usuários (mais que 50 usuários em paralelo), deverá atualizar os hardwares e serviços que o mantém ativo, como: servidor de hospedagem do sistema. 
 
 <p align="justify">
 Comportamento equilibrado em duas faixas predominantes. Mínimos aproximadamente em 200, com alguns <b>outliers</b>  ultrapassando 250. Máximas entre 350 e 450 de latência com alguns <b>outliers</b>  ultrapassando 500 e um ponto perto de 1000 de latência. O sistema mostrou-se mais vulnerável nesse teste, onde o <b>estresse</b>  gerado ao sistema foi maior.
@@ -151,12 +151,14 @@ Comportamento equilibrado em duas faixas predominantes. Mínimos aproximadamente
 Quanto as análises das métricas coletadas nos testes de performance e a análise dessas comparando com as baselines propostas no plano de medição, vemos que as baselines, apesar de darem uma ideia um tanto quanto abstrata, batem com os resultados dos testes realizados.
 
 O sistema no quesíto **performance**, apresenta um rendimento sólido com uma quantidade reduzida de usuários (50 usuários por vez), algumas requisições começam a ter latências maiores e maior índice de falhas quando o número de usuários cresce. Isso pode se dar pelo sistema de hospedagem utilizado, pela modelagem do banco de dados, pela complexidade de código, número de APIs utilizadas, quantidade de requisições por tarefas, etc.
+
+Com Relação ao desempenho local do sistema, foi possível observar resultados bons, trazendo que, não houve uma elevada demanda nem variação de desempenho tanto no processador quanto na memória.
 </p>
 
 ## Providências a serem tomadas
 
 <p align="justify">
-Uma vez que concluída as medições, o time de medição analisa que o sistema, caso vir a ser utilizado por um número maior que o atual de usuários (mais que 50 usuários em paralelo), deverá atualizar os hardwares e serviços que o mantém ativo, como: servidor de hospedagem do sistema.
+Uma vez que concluída as medições, o time de medição analisa que o sistema, caso vir a ser utilizado por um número maior que o atual de usuários (mais que 50 usuários em paralelo), deverá atualizar os hardwares e serviços que o mantém ativo, como: servidor de hospedagem do sistema. Também conclui-se que, para melhorar a latência do site, seria necessário trocar a hospedagem do aplicativo, que hoje, é hospedada pelo Heroku, servidor que, localiza-se a uma distância considerável da região de uso do site.
 
 Além disso, os códigos fonte do sistema devem ser reavalidos visando: número de APIs utilizadas, complexidade de funções e modelagem do banco de dados.
 
