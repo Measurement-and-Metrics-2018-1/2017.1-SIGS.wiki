@@ -27,14 +27,14 @@ O checklist foi montado seguindo um conjunto de funcionalidades acessíveis pelo
 
 Dessa forma para cada funcionalidade há um conjunto de questões que são diretamente direcionadas para coletar dados das métricas. Tais métricas foram obtidas do padrão ISO/IEC 25023:2016(SQuaRE) ,que dentre outras especificações, definem algumas métricas de usabilidade. As questões são:
 
-| **M 1.1.1 -** É Descrita de forma compreensível na documentação do produto? | **M 1.1.2**** - **Necessita de capacidade de demonstração?Se sim, está implementado com essa capacidade? |** M 1.2.1 - **Descrição sobre a funcionalidade na documentação do usuário e / ou facilitação de ajuda se encontra de forma correta? |** M 1.3.2 - **Funcionalidade requer a capacidade de customização?Se sim, está implementado? |** M 1.3.3 -**Referente ao(s) caminho(s) de tal funcionalidade,quantos são inconsistente(s)? |**M 1.4.1 ****-** Campos de entrada referente a funcionalidade necessita de checagem de validade? Se sim, está implementado? | **M 1.5.1**** - **É acessível à pessoas com algum tipo de deficiência? |** M 1.6.1 -** Elementos de interface referente a funcionalidade podem ser personalizados (se sim, quais na observação)? |
+| **M 1.1.1** - É Descrita de forma compreensível na documentação do produto? | **M 1.1.2** - Necessita de capacidade de demonstração? Se sim, está implementado com essa capacidade?|**M 1.2.1** - Descrição sobre a funcionalidade na documentação do usuário e / ou facilitação de ajuda se encontra de forma correta? |**M 1.3.2** - Funcionalidade requer a capacidade de customização? Se sim, está implementado? |**M 1.3.3**- Referente ao(s) caminho(s) de tal funcionalidade,quantos são inconsistente(s)? |**M 1.4.1** - Campos de entrada referente a funcionalidade necessita de checagem de validade? Se sim, está implementado? | **M 1.5.1** - É acessível à pessoas com algum tipo de deficiência? |**M 1.6.1** - Elementos de interface referente a funcionalidade podem ser personalizados (se sim, quais na observação)? |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 
 Para as métricas que necessitam de quantidades de componentes atrelados às questões, foram previamente coletadas para facilitação da coleta(Dados objetivos, interno) . Em particular a métrica 1.6.1 referente aos elementos de interface, há a anotação de cada elemento descrito pelo coordenador que necessita de personalização.
 
 Feita a entrevista com o coordenador André Barros, obteve-se as seguintes respostas:
 
-|   | **M 1.1.1 -** | **M 1.1.2**** - **|** M 1.2.1 - **|** M 1.3.2 - **|** M 1.3.3 - **|** M 1.4.1 ****-** | **M 1.5.1**** - **|** M 1.6.1 -** |
+|   | **M 1.1.1** | **M 1.1.2**|**M 1.2.1**|**M 1.3.2**|**M 1.3.3**|**M 1.4.1**|**M 1.5.1**|**M 1.6.1**|
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **F02** | sim | não | sim | não | 1 - 0 | sim, sim | não | 9 - 0 |
 | **F03** | sim | não | sim | sim, sim | 1 - 0 | sim, sim | não | 14 - 4 |
