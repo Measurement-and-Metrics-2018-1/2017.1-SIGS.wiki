@@ -141,18 +141,24 @@ Comportamento do sistema com mais divergências. Mínimos entre 200 e 250, com a
 
 #### Análise
 
+<p align="justify">
 Comportamento equilibrado em duas faixas predominantes. Mínimos aproximadamente em 200, com alguns *outliers* ultrapassando 250. Máximas entre 350 e 450 de latência com alguns *outliers* ultrapassando 500 e um ponto perto de 1000 de latência. O sistema mostrou-se mais vulnerável nesse teste, onde o *estresse* gerado ao sistema foi maior.
+</p>
 
 ## Conclusões
 
+<p align="justify">
 Quanto as análises das métricas coletadas nos testes de performance e a análise dessas comparando com as baselines propostas no plano de medição, vemos que as baselines, apesar de darem uma ideia um tanto quanto abstrata, batem com os resultados dos testes realizados.
 
 O sistema no quesíto **performance**, apresenta um rendimento sólido com uma quantidade reduzida de usuários (50 usuários por vez), algumas requisições começam a ter latências maiores e maior índice de falhas quando o número de usuários cresce. Isso pode se dar pelo sistema de hospedagem utilizado, pela modelagem do banco de dados, pela complexidade de código, número de APIs utilizadas, quantidade de requisições por tarefas, etc.
+</p>
 
 ## Providências a serem tomadas
 
+<p align="justify">
 Uma vez que concluída as medições, o time de medição analisa que o sistema, caso vir a ser utilizado por um número maior que o atual de usuários (mais que 50 usuários em paralelo), deverá atualizar os hardwares e serviços que o mantém ativo, como: servidor de hospedagem do sistema.
 
 Além disso, os códigos fonte do sistema devem ser reavalidos visando: número de APIs utilizadas, complexidade de funções e modelagem do banco de dados.
 
 Uma vez que essas etapas forem solucionadas, deverá-se gerar um novo plano de medição e novas métricas para analisar a evolução da baseline.
+</p>
