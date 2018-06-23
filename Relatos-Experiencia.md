@@ -26,3 +26,8 @@ Referente a metodologia da disciplina(TBL), como ponto positivo isentiva os alun
 ## Francisco Wallacy
 
 Como a metodologia da disciplina dividiu a sua execução em duas abordagens diferentes, TBL e trabalho prático é válido separar as experiências segundo essa divisão. A proposta do TBL é interessante e em teoria soa bastante eficaz em sua operação. Mas no meu caso, devido a grande quantidade de conteúdo que deveria ser assimilado e intervalos de pouca duração entre os tbls, me fez apenas tentar decorar os conceitos para os testes de verificação de prontidão, de forma que eram facilmente esquecidos. Já na parte prática houve um grande aproveitamento pois foi possível ver em execução alguns dos conceitos vistos durante os tbls.
+
+## Carlos Aragon
+
+Apos a experiência de uma disciplina baseada em um modelo diferente de aprendizagem como o TBL posso relatar minhas considerações pessoais no que diz respeito a sua forma de execução, a metodologia e desenvolvimento do TBL me agradou, porem o único ponto de ressalva seria o valor que é dado ao trabalho em grupo, que na minha opinião deveria ser a atividade com maior peso na nota do TBL.
+Em relação ao trabalho final da disciplina a execução dos processos de medição foi muito produtiva uma vez que por meio dela tive um esclarecimento aos processos de como avaliar qualidades e defeitos de uma aplicação.
