@@ -22,3 +22,7 @@ A disciplina de medição para mim, a princípio me afastou um pouco, minhas pri
 ## Bruno Matias
 
 Referente a metodologia da disciplina(TBL), como ponto positivo isentiva os alunos a buscarem conhecimento, e isso é algo que soma muito na vida acadêmica, mas por outro lado, deixar inteiramente muito conteúdo a cargo do estudante pode ser ruim. Em relação ao trabalho, proporcionou bastante experiencia prática no conteúdo da disciplina, o que é, para mim, de suma importância para a formação. 
+
+## Francisco Wallacy
+
+Como a metodologia da disciplina dividiu a sua execução em duas abordagens diferentes, TBL e trabalho prático é válido separar as experiências segundo essa divisão. A proposta do TBL é interessante e em teoria soa bastante eficaz em sua operação. Mas no meu caso, devido a grande quantidade de conteúdo que deveria ser assimilado e intervalos de pouca duração entre os tbls, me fez apenas tentar decorar os conceitos para os testes de verificação de prontidão, de forma que eram facilmente esquecidos. Já na parte prática houve um grande aproveitamento pois foi possível ver em execução alguns dos conceitos vistos durante os tbls.
