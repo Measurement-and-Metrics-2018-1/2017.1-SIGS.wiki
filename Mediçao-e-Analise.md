@@ -8,6 +8,18 @@
 |Carlos Enrique Rodrigues Aragon|carlosaragon3@hotmail.com|[@carlosaragon](https://github.com/carlosaragon)| 
 |Francisco Wallacy Coutinho Braz|z.wallacy@gmail.com|[@wallacybraz](https://github.com/wallacybraz)|
 
+### Atividades Realizadas
+
+* [Cronograma](Cronograma)
+* [Processo de medição](Processo-de-medição)
+* [GQM - Usabilidade](GQM-Usabilidade)
+* [Ferramentas - Usabilidade](Ferramentas-Usabilidade)
+* [GQM - Performance](GQM-Performance)
+* [Ferramentas - Performance](Ferramentas-Performance)
+* [Coletando as Métricas](Coleta-de-Métricas)
+* [Análise das Métricas](Análise-das-Métricas)
+* [Relatos de Experiências](Relatos-Experiencia)
+* [Conclusão das Medições](Conclusao-Medicoes)
 # 1. Introdução
 <p align="justify">
 O SIGS é um projeto de um website para UnB (Universidade de Brasília). O projeto tem como finalidade facilitar e automatizar o processo de alocação de salas da universidade pelos funcionários da prefeitura, coordenadores e demais interessados.</p>
